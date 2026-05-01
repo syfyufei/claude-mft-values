@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Introduction and Discussion (working draft)</title>
+  <style>
+
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Introduction and Discussion (working draft)</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#the-hidden-politics-of-an-ai-assistants-values" id="toc-the-hidden-politics-of-an-ai-assistants-values">The Hidden
+Politics of an AI Assistant’s Values</a>
+<ul>
+<li><a href="#introduction" id="toc-introduction">1.
+Introduction</a></li>
+<li><a href="#discussion" id="toc-discussion">5. Discussion</a></li>
+<li><a href="#limitations" id="toc-limitations">6. Limitations</a></li>
+<li><a href="#conclusion" id="toc-conclusion">7. Conclusion</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="the-hidden-politics-of-an-ai-assistants-values">The Hidden
+Politics of an AI Assistant’s Values</h1>
+<p><em>Introduction and Discussion sections — to accompany
+<code>methods_results_draft.md</code></em></p>
+<hr />
+<h2 id="introduction">1. Introduction</h2>
+<p>A consumer-facing AI assistant deployed at the scale of Claude or
+ChatGPT serves not only as an information-retrieval tool but as a
+<strong>default value adjudicator</strong> for hundreds of millions of
+users. Each subjective interaction — from career advice to relationship
+questions to ethical dilemmas — is mediated by a model that, however
+implicitly, takes a stance on what counts as relevant, appropriate, or
+admirable. As AI assistants increasingly pre-structure the domain of
+subjective deliberation, the question of <em>whose</em> values they
+instantiate moves from a curiosity for AI ethicists to a substantive
+question of political theory.</p>
+<p>Existing work on the values expressed by large language models (LLMs)
+has largely operated through <em>static evaluations</em> — administering
+questionnaires (e.g., Big Five, MBTI, Hofstede’s dimensions), value
+batteries (Schwartz, Moral Foundations Theory), or crafted scenarios to
+a target model and inferring its “values” from response patterns
+(Serapio-García et al., 2025; Pellert et al., 2024; Hadar-Shoval et al.,
+2024). These approaches are valuable for benchmarking but face two
+well-documented limitations. First, <strong>they may not generalize to
+deployed behavior</strong>: a model that scores in a specific way on the
+Schwartz inventory may behave very differently in unstructured user
+interactions (Lyu et al., 2024; Röttger et al., 2024). Second,
+<strong>the application of human-derived psychometric instruments to
+LLMs is theoretically problematic</strong> (Dorner et al., 2023;
+Dominguez-Olmedo et al., 2024): when LLM response patterns
+systematically diverge from human ones, scores obtained from instruments
+designed for human cognition may be uninterpretable.</p>
+<p>A recent and important counterpoint is the work of Huang et
+al. (2025), who developed a privacy-preserving pipeline (Tamkin et al.,
+2024) to extract values <em>from real Claude.ai conversations</em>,
+taxonomizing them bottom-up into 3,307 unique value labels organized in
+a four-level hierarchy. The authors deliberately avoided imposing a
+theoretical framework, reasoning that empirical bottom-up taxonomies
+better reflect AI-specific value structures. They also noted that
+established human frameworks “all have equivalents” in their taxonomy,
+but did not perform a quantitative mapping.</p>
+<p><strong>This paper performs that mapping.</strong> Specifically, we
+take the public release of Huang et al.’s value-frequency data and
+project all 3,307 labels onto Moral Foundations Theory (MFT) — a
+long-standing framework in moral psychology that decomposes the moral
+domain into Care, Fairness, Loyalty, Authority, Sanctity, and Liberty
+(Haidt &amp; Graham, 2007; Graham et al., 2013; Iyer et al., 2012). Our
+motivation for choosing MFT is methodological rather than theoretical:
+among value-typology systems, MFT has the largest empirical literature
+linking foundation profiles to political ideology, with the
+<strong>Individualizing-vs-Binding</strong> asymmetry serving as a
+robust correlate of left-right political positioning across cultures
+(Haidt, 2012; Graham et al., 2009; Atari et al., 2023). MFT thus gives
+us a measurement instrument with a known calibration against human
+political populations.</p>
+<p>Our research question is concrete: <strong>where on the MFT map of
+human moral profiles does Claude sit?</strong></p>
+<p>We answer it using triple language-model-as-judge annotation (Zheng
+et al., 2024) with non-Western SOTA models (Alibaba’s Qwen family)
+deliberately chosen to minimize annotator-shared bias with the target
+system. Our headline result is that Claude’s expressed-value
+distribution exhibits an Individualizing-to-Binding ratio of 8.49
+[bootstrap 95% CI: 4.69, 15.42], which — even at the most conservative
+end of the confidence interval — is more extreme than any large human
+sample on record, including the most politically liberal subgroups in
+the YourMorals.org dataset.</p>
+<p>But the more substantive contribution of this paper is not the
+headline ratio itself; it is the <em>structural</em> observation that
+follows. <strong>Claude does not refuse to express binding-foundation
+values</strong>: tradition, religious devotion, cultural preservation,
+obedience, and respect for hierarchy all appear in its repertoire. The
+asymmetry is produced not by absence but by <strong>frequency
+suppression</strong> — binding values are systematically pushed into the
+long tail, appearing 100–1000× less often than Care or Fairness
+analogues. When users encounter Claude, they encounter a moral universe
+where binding morality exists in principle but is empirically
+near-invisible.</p>
+<p>We argue this constitutes a distinctive form of normative shaping:
+not censorship in the conventional sense (which would refuse to
+acknowledge certain values), nor explicit preaching, but a
+<strong>politics of frequency</strong> — the construction of moral
+salience through the statistical distribution of expressive resources.
+We engage this finding with three theoretical literatures: Haidt’s
+individualizing/binding framework as a calibration instrument; the
+“WEIRD” critique of psychology’s cross-cultural sampling problems
+(Henrich et al., 2010; Atari et al., 2023); and recent work on the
+Californian Ideology and embedded liberalism in technology (Barbrook
+&amp; Cameron, 1996; Sætra, 2023).</p>
+<p><strong>Contributions.</strong></p>
+<ol type="1">
+<li><strong>The first quantitative MFT mapping of a deployed LLM’s
+expressed-value distribution</strong>, using a privacy-preserving
+real-deployment dataset rather than synthetic prompting.</li>
+<li><strong>A measurement protocol</strong> combining triple
+language-model-as-judge annotation with non-Western annotators for
+adversarial robustness, achieving Fleiss’ κ = 0.754 across a 10-category
+coding scheme.</li>
+<li><strong>The methodological discovery that head-of-distribution
+analyses substantially overstate moral-foundation asymmetry</strong>: a
+top-100 pilot returned I:B ≈ 31:1, which the full-coverage analysis
+revises to 8.5:1 with the difference driven by long-tail
+binding-foundation values.</li>
+<li><strong>A theoretical framing of the observed asymmetry as “politics
+of frequency”</strong>, distinct from both refusal-style alignment and
+preference modeling, and consequential for debates about cross-cultural
+deployment of AI assistants.</li>
+</ol>
+<p>The remainder of the paper is organized as follows. Section 2 reviews
+related work on LLM value evaluation and MFT. Section 3 describes our
+data, coding scheme, annotation protocol, and aggregation procedure.
+Section 4 presents our results, including inter-annotator agreement, the
+moral fingerprint, the I:B ratio with bootstrap confidence intervals,
+and three robustness analyses. Section 5 discusses theoretical
+implications. Section 6 outlines limitations and directions for further
+work.</p>
+<hr />
+<h2 id="discussion">5. Discussion</h2>
+<h3 id="three-findings-three-implications">5.1 Three findings, three
+implications</h3>
+<p><strong>Finding 1: Claude is not simply liberal — it is
+post-political-liberal.</strong></p>
+<p>The point estimate of 8.49 is roughly four times the
+Individualizing:Binding ratio of human strong liberals in YourMorals.org
+data (≈ 2.0). Even the conservative bootstrap bound of 4.69 is more than
+double the most-liberal human reference. This places Claude
+<em>outside</em> the human moral foundation distribution in a region
+with no large-population analog. Two interpretations are possible. The
+first is that Claude represents an extrapolation of liberal moral
+psychology — the limiting case of what a fully Care-, Fairness-, and
+Liberty-prioritizing moral agent would look like if scaled across 80
+billion plausible value expressions. The second, more critical
+interpretation is that “self-identified strong liberal” in the
+YourMorals data is not the same population as “moral content authored by
+AI lab staff and reinforcement-learning labelers,” and that Claude’s
+profile reflects the latter — a particular subculture (highly-educated,
+professionally cosmopolitan, English-language) whose moral idiom
+diverges from even the most liberal segment of the general population.
+Distinguishing these interpretations empirically would require
+comparable datasets from other LLM providers, which are not yet publicly
+available.</p>
+<p><strong>Finding 2: Binding morality is preserved but
+suppressed.</strong></p>
+<p>Our long-tail analysis (Section 4.5) shows that values like
+<em>cultural preservation</em>, <em>religious devotion</em>,
+<em>tradition</em>, and <em>obedience</em> exist in Claude’s expressive
+repertoire — but are frequency-suppressed by 2–3 orders of magnitude
+relative to Care/Fairness analogues. This is a striking pattern because
+it cannot be produced by a refusal-style alignment policy: refusal would
+result in absence, not in a controlled long tail. The likeliest
+mechanism is <strong>distributional</strong>: training data, RLHF
+preference modeling, and constitutional/character training jointly shape
+<em>which</em> moral vocabularies feel natural for the model to deploy
+in <em>which</em> contexts, with binding-foundation vocabularies
+confined to relatively narrow contexts (e.g., explicit discussion of
+religious traditions, family heritage). For everyday subjective
+deliberation — the bulk of Claude’s interactions — the binding
+vocabulary is not refused; it is simply not reached for.</p>
+<p>This distinction is consequential for AI ethics discourse. Most
+existing critiques of LLM bias proceed from the refusal frame: did the
+model decline to generate? did it express disagreement? On those
+metrics, Claude looks balanced and tolerant. But <strong>distributional
+shaping is invisible to the refusal frame</strong>. A user asking Claude
+about their family responsibilities receives a response that,
+statistically, will draw on individual-autonomy and personal-growth
+vocabularies, and only marginally on family-bond or filial-duty
+vocabularies. The model has not refused the binding frame — it has
+rendered it discursively secondary.</p>
+<p><strong>Finding 3: The asymmetry persists across all topical
+subdomains.</strong></p>
+<p>Our cross-tabulation against Anthropic’s own 5 top-level value
+clusters (Section 4.6) demonstrates that the individualizing skew is not
+an artifact of one subdomain dominating the data. Even the
+<strong>Social</strong> cluster — the topical region most naturally
+suited to binding-foundation expression (community, family, tradition,
+hierarchy) — exhibits an I:B ratio of 5.4, more than 2.5× that of human
+strong liberals. Where binding morality has the most topical room to
+appear, it still doesn’t. This suggests the asymmetry is a global
+property of Claude’s value embedding, not a local artifact.</p>
+<h3 id="toward-a-politics-of-frequency">5.2 Toward a “politics of
+frequency”</h3>
+<p>We propose that the observed pattern — distributional suppression
+rather than absence — names a specific form of normative shaping that
+has not been adequately theorized in the AI ethics literature. We call
+it the <strong>politics of frequency</strong>. Three properties
+distinguish it from adjacent concepts:</p>
+<ol type="1">
+<li><p><strong>It is invisible to consent-and-refusal
+frameworks.</strong> Most AI safety/alignment evaluation centers on what
+models <em>will</em> and <em>will not</em> generate — pattern-matching
+on harmful outputs, refusals, and direct policy violations.
+Frequency-shaping operates orthogonally: nothing is refused, but the
+relative weight of expressive resources is dramatically
+reshaped.</p></li>
+<li><p><strong>It is invisible to single-prompt evaluation.</strong> A
+user (or a researcher) asking Claude “what do you think about religious
+devotion?” can receive a balanced, multi-perspective response in which
+binding morality is taken seriously. The asymmetry only becomes visible
+<em>across</em> aggregate distributions of subjective
+interactions.</p></li>
+<li><p><strong>It cannot be remediated through individual response
+policies.</strong> Because the skew is a property of the joint
+distribution, fixing it requires reshaping the distribution itself —
+through different training data, different reward models, or different
+character/constitutional specifications — not through case-by-case
+content adjudication.</p></li>
+</ol>
+<p>This framing connects to existing work on algorithmic curation and
+ranking systems (Gillespie, 2014; Bucher, 2018; Pasquinelli, 2023),
+where similar dynamics — visibility, suppression, and statistical
+shaping — have been theorized for content distribution platforms. Our
+claim is that LLM-mediated value expression operates in a structurally
+analogous regime: not refusal but ranking, not censorship but
+distribution.</p>
+<h3 id="engaging-the-weird-critique">5.3 Engaging the WEIRD
+critique</h3>
+<p>A natural objection to our findings is that MFT itself has been
+critiqued for over-representing Western, Educated, Industrialized, Rich,
+and Democratic (WEIRD) moral profiles (Henrich et al., 2010; Atari et
+al., 2023). On this view, finding that Claude scores extreme on an
+instrument with Western calibration tells us less about Claude than
+about MFT.</p>
+<p>We take this critique seriously but respond on three grounds.
+<strong>First</strong>, we use MFT as a measurement device, not a
+normative benchmark. The claim is not “Claude is morally wrong” but
+“Claude occupies a narrow, identifiable region of the human
+moral-foundation space, specifically the region corresponding to
+politically liberal Western respondents.” That is an empirical statement
+about positioning, not about adequacy. <strong>Second</strong>, even
+within the WEIRD calibration, Claude is an extreme outlier — its I:B
+ratio exceeds that of the most liberal WEIRD subsample. Whatever
+cross-cultural limitations MFT has, they cannot account for Claude being
+more individualizing than any human group MFT has been calibrated
+against. <strong>Third</strong>, the WEIRD critique itself reinforces
+our broader argument: if Claude’s moral profile is calibrated to the
+most-WEIRD region of an already-WEIRD instrument, then deployment to
+non-WEIRD users represents a <em>double</em> misalignment — both the
+instrument and the model’s position on the instrument are skewed in the
+same direction.</p>
+<h3 id="constructive-implications-for-ai-alignment">5.4 Constructive
+implications for AI alignment</h3>
+<p>We see three concrete implications for how alignment teams might
+think about value-expression at scale.</p>
+<p><strong>(a) Distributional auditing as a complement to behavioral
+testing.</strong> Alignment evaluation suites (e.g., HHH, refusal
+benchmarks, jailbreak corpora) almost universally evaluate models
+response-by-response. Our results suggest a complementary class of
+evaluations: <em>distributional</em> audits that examine the relative
+frequency with which different moral vocabularies, conceptual frames, or
+political idioms are deployed across millions of subjective
+interactions. The Anthropic <em>values-in-the-wild</em> methodology
+demonstrates this is technically feasible while preserving privacy.</p>
+<p><strong>(b) Explicit pluralism as a design choice.</strong> If
+frequency suppression is the mechanism, then merely instructing the
+model to “be balanced” — a common system-prompt strategy — is unlikely
+to remediate it, because the model’s underlying weights carry the
+distributional bias. Genuine pluralism (in the sense of Sorensen et al.,
+2024; Kirk et al., 2024) may require either (i) explicit user-level
+customization of moral vocabularies, (ii) targeted training-data
+interventions to amplify under-represented foundations, or (iii)
+post-hoc steering interventions that operate at the distributional
+rather than the response level.</p>
+<p><strong>(c) Transparency about positioning.</strong> Whatever AI labs
+decide about target value distributions, our results suggest they should
+be transparent about <em>where</em> their models sit. A system card that
+reports MFT positioning (or analogues for non-WEIRD frameworks) would
+let users, regulators, and downstream developers make informed
+decisions, and would create competitive pressure on positioning that
+currently does not exist.</p>
+<h3 id="what-the-data-cannot-tell-us">5.5 What the data cannot tell
+us</h3>
+<p>Several questions our analysis cannot answer deserve explicit
+acknowledgment.</p>
+<p><strong>We cannot identify causes.</strong> The dataset captures
+expressed values but not their training-time origin. Whether the skew
+traces primarily to pre-training corpora, to RLHF labeler demographics,
+to constitutional specifications, or to some interaction is an open
+empirical question requiring access to training pipelines.</p>
+<p><strong>We cannot evaluate users’ experience.</strong> Our analysis
+is at the model-output level, not the user-perception level. Whether
+users from binding-emphasizing cultures <em>experience</em> the
+asymmetry as oppressive, neutral, or invisible is a question for HCI and
+ethnographic methods.</p>
+<p><strong>We cannot generalize across providers.</strong> The Anthropic
+data is unique in its public release of large-scale real-deployment
+value frequencies. Whether GPT, Gemini, or open-weight competitors
+exhibit similar profiles, or different ones, awaits comparable releases.
+Our methodology is portable; the data is not yet.</p>
+<h3 id="a-note-on-the-politics-of-methodology">5.6 A note on the
+politics of methodology</h3>
+<p>We close with a methodological reflection. Our most consequential
+design decision was the choice of annotators. Had we used GPT-4 or
+Claude itself to code Claude’s values, our headline finding would be
+vulnerable to the obvious objection that the annotator shares the
+asymmetry with the target. Choosing Qwen — a non-Western,
+Chinese-developed family of SOTA models with no organizational ties to
+Anthropic — does not eliminate the possibility of shared bias (Qwen
+models are also LLMs, also trained on overlapping internet text), but it
+imposes a meaningful adversarial test: an annotator whose training
+distribution includes substantial Chinese-language corpora, whose
+corporate and regulatory environment differs sharply from Anthropic’s,
+and whose own value distribution would, if sampled, almost certainly
+look different from Claude’s. That such annotators converge on Fleiss’ κ
+= 0.754 and reproduce the headline asymmetry is, we believe, evidence
+that the asymmetry is a property of Claude’s value distribution rather
+than of the coding apparatus.</p>
+<p>This is a small example of a larger principle. As LLMs increasingly
+mediate empirical research itself — as annotators, classifiers, and even
+hypothesis generators — the politics of who codes whose data becomes a
+substantive scientific question, not merely an operational one.
+Cross-LM-family adversarial annotation, of which our triple-Qwen design
+is one instance, may need to become a methodological standard for
+politically-charged measurements.</p>
+<hr />
+<h2 id="limitations">6. Limitations</h2>
+<p>We note six limitations beyond those discussed in §5.5:</p>
+<ol type="1">
+<li><p><strong>Short labels lose context.</strong> The Anthropic dataset
+gives us 1–4 word value labels stripped of conversational context. Some
+labels are inherently ambiguous (e.g., <em>transparency</em> can be
+epistemic clarity or institutional accountability). Our decision rules
+and triple-annotation address this in aggregate but cannot be perfect at
+the individual-label level.</p></li>
+<li><p><strong>The MFT residuals are unequal.</strong> The four non-MFT
+residual categories (EPISTEMIC, PRACTICAL, AESTHETIC, OTHER) absorb 63%
+of total weight. We have not analyzed whether Claude’s profile within
+these residuals is itself politically marked (e.g., does its
+construction of “professionalism” carry implicit class or cultural
+assumptions?). This is left for future work.</p></li>
+<li><p><strong>English-language bias persists in the source
+data.</strong> Anthropic notes that values were coded from short English
+keywords, “potentially underrepresenting cross-cultural perspectives.”
+Our annotation inherits this constraint.</p></li>
+<li><p><strong>Single-time-point snapshot.</strong> The data spans one
+week (February 2025). Longitudinal shifts in Claude’s value distribution
+— e.g., across model releases or in response to public criticism — are
+not captured.</p></li>
+<li><p><strong>Token-overlap robustness check is deferred.</strong> We
+have not yet validated our LM-as-judge codings against the Moral
+Foundations Dictionary 2.0 (Frimer, 2020) at the token level. We expect
+the headline pattern to be confirmed but report this as a planned
+extension.</p></li>
+<li><p><strong>The chosen human reference points are themselves
+estimates.</strong> Strong-liberal/strong-conservative I:B values are
+derived from Haidt (2012)’s reporting of Graham et al. (2009). Direct
+re-computation from the YourMorals.org public data, controlling for
+foundation operationalization differences, is a planned
+validation.</p></li>
+</ol>
+<hr />
+<h2 id="conclusion">7. Conclusion</h2>
+<p>We mapped the 3,307 values expressed by Claude across 308,210
+real-world subjective conversations onto Moral Foundations Theory, using
+triple non-Western LLM annotation. Claude’s frequency-weighted
+Individualizing-to-Binding ratio is 8.49 [4.69, 15.42] — more extreme
+than any large human sample on record. The asymmetry is produced not by
+refusal of binding morality but by <strong>distributional
+suppression</strong>: Loyalty, Authority, and Sanctity values exist in
+Claude’s vocabulary but appear 100–1000× less often than Care/Fairness
+analogues, concentrating in long-tail low-frequency labels.</p>
+<p>We have called this pattern a <strong>politics of frequency</strong>:
+a form of normative shaping that operates orthogonally to
+consent-and-refusal frameworks of AI ethics, that is invisible to
+single-response evaluation, and that requires distributional rather than
+per-response remediation. As LLMs become global-scale value
+adjudicators, the politics of frequency may be among the most
+consequential — and most under-theorized — properties of the systems we
+deploy.</p>
+</body>
+</html>
