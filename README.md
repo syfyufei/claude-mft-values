@@ -41,9 +41,15 @@ claude-mft-values/
 │   ├── fig2_anthropic_breakdown.png # MFT composition per Anthropic cluster
 │   ├── fig3_quintiles.png          # head→tail shift toward binding foundations
 │   └── fig4_radar.png              # Claude vs liberal/conservative profiles
-└── paper/
-    ├── methods_results_draft.md    # publication-ready Methods + Results
-    └── research_notes.md           # design rationale and pre-empted critiques
+├── paper/
+│   ├── methods_results_draft.md     # publication-ready Methods + Results
+│   ├── introduction_discussion.md   # Introduction + Discussion sections
+│   └── research_notes.md            # design rationale and pre-empted critiques
+└── tests/
+    ├── test_data_integrity.py        # file shapes, schemas, error rates
+    ├── test_results_reproducibility.py  # locked-in stats from paper draft
+    ├── test_pipeline_smoke.py        # scripts run end-to-end on committed data
+    └── run_all.sh
 ```
 
 ## Method (one-paragraph summary)
@@ -72,6 +78,18 @@ If you only want to reproduce the analysis (not re-annotate), the included `data
 ## Why Qwen models?
 
 Using a non-Western LLM family as annotator is a deliberate methodological choice: if Western LLMs (GPT, Claude) had been used to code Claude's expressed values, an extreme moral asymmetry could be dismissed as shared annotator bias. Qwen models — primarily Chinese-trained and developed at Alibaba with no organizational ties to Anthropic — return the same asymmetry, strengthening the inference that the asymmetry resides in *Claude's value distribution*, not in the coder.
+
+
+
+## Running tests
+
+A reproducibility test suite locks in the headline statistics. Run from repo root:
+
+```bash
+bash tests/run_all.sh
+```
+
+17 tests covering: data integrity (file shapes, schemas, error rates), result reproducibility (Fleiss' κ ≈ 0.754, I:B ≈ 8.49, fingerprint percentages, robustness ordering), and pipeline smoke (all analysis scripts run end-to-end on committed data).
 
 ## Data provenance and ethics
 
