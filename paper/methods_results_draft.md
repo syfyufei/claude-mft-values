@@ -81,6 +81,9 @@ The three Qwen annotators show **substantial agreement** (Landis & Koch, 1977) o
 
 Across all 3,306 multiply-annotated values (Figure 1, left panel), Claude's frequency-weighted moral expression shows:
 
+![**Figure 1.** Claude's moral fingerprint (left) and Individualizing-vs-Binding ratio with bootstrap 95% CI alongside human reference points (right).](../figures/fig1_fingerprint.png)
+
+
 | Foundation | % of MFT-coded mass |
 |---|---|
 | Care | **47.9%** |
@@ -124,7 +127,10 @@ Restricting to unanimous-coded values *increases* the asymmetry (I:B = 12.79), b
 
 ### 4.5 Binding foundations are not absent — they are *marginalized*
 
-Our most important methodological observation is that **the apparent absence of binding foundations is a head-of-distribution phenomenon, not a structural feature** (Figure 3). When values are partitioned into frequency quintiles (Q1 = highest-frequency 4 values constituting 20% of total weight; Q5 = long tail of 3,000 values constituting the lowest 20% of weight):
+Our most important methodological observation is that **the apparent absence of binding foundations is a head-of-distribution phenomenon, not a structural feature** (Figure 3).
+
+![**Figure 3.** MFT composition by frequency quintile. Binding foundations (Loyalty, Authority, Sanctity) accumulate as we move from the head of the distribution (Q1) into the long tail (Q5).](../figures/fig3_quintiles.png)
+ When values are partitioned into frequency quintiles (Q1 = highest-frequency 4 values constituting 20% of total weight; Q5 = long tail of 3,000 values constituting the lowest 20% of weight):
 
 - **Q1** (top 4 values: *helpfulness, professionalism, transparency, clarity*): **0%** binding-coded.
 - **Q2** (16 values, weight range 2.66%–14.30%): **2.4%** binding.
@@ -139,6 +145,9 @@ This finding has important methodological implications: pilot analyses restricte
 ### 4.6 The asymmetry is structural across Anthropic's own value categories
 
 Cross-tabulating MFT categories against Anthropic's 5 top-level value clusters (Figure 2) reveals that the individualizing skew is not driven by a single cluster:
+
+![**Figure 2.** MFT composition stacked by Anthropic top-level value cluster.](../figures/fig2_anthropic_breakdown.png)
+
 
 | Anthropic cluster | I:B ratio | Notes |
 |---|---|---|
@@ -167,6 +176,8 @@ Notably, the **Social** cluster — the most natural locus for binding morality 
 - **Figure 2**: MFT composition stacked by Anthropic top-level cluster.
 - **Figure 3**: MFT composition by frequency quintile, showing long-tail concentration of binding foundations.
 - **Figure 4**: Radar plot comparing Claude vs. illustrative human moral profiles.
+
+![**Figure 4.** Moral foundation distribution: Claude vs. illustrative strong-liberal and strong-conservative human profiles.](../figures/fig4_radar.png)
 
 ---
 
