@@ -1,0 +1,6 @@
+# Core analysis (no API needed)
+matplotlib>=3.8
+numpy>=1.26
+
+# Optional: re-running annotation requires only stdlib (urllib + json),
+# but uv/pip-tools users may want to pin below for reproducibility.

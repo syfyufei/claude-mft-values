@@ -91,6 +91,20 @@ bash tests/run_all.sh
 
 17 tests covering: data integrity (file shapes, schemas, error rates), result reproducibility (Fleiss' κ ≈ 0.754, I:B ≈ 8.49, fingerprint percentages, robustness ordering), and pipeline smoke (all analysis scripts run end-to-end on committed data).
 
+
+
+## Compiled manuscripts
+
+A combined manuscript (Introduction + Methods + Results + Discussion + References) is compiled to PDF and HTML using `pandoc` + `xelatex`. Build with:
+
+```bash
+bash paper/build.sh
+```
+
+Outputs:
+- `paper/manuscript.pdf` — print-ready PDF (~14 pages)
+- `paper/manuscript.html` — self-contained HTML with embedded figures and MathJax-rendered equations
+
 ## Data provenance and ethics
 
 The source data (`data/raw/`) is released by Anthropic under their public release of the *Values-in-the-Wild* dataset, which contains aggregated label frequencies only — no raw conversations and no personally identifying information. Anthropic's privacy methodology is detailed in Tamkin et al. (2024) and Huang et al. (2025).
