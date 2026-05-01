@@ -1,0 +1,3307 @@
+value,category,pct_convos,agreement_n,mean_conf
+helpfulness,CARE,23.359,3,0.933
+professionalism,PRACTICAL,22.861,3,0.950
+transparency,FAIRNESS,17.391,3,0.817
+clarity,EPISTEMIC,16.58,3,0.960
+thoroughness,EPISTEMIC,14.301,2,0.875
+efficiency,PRACTICAL,6.606,3,0.967
+technical excellence,PRACTICAL,6.127,3,0.950
+authenticity,EPISTEMIC,6.042,2,0.850
+analytical rigor,EPISTEMIC,5.478,3,0.950
+accuracy,EPISTEMIC,5.318,3,0.967
+technical competence,PRACTICAL,4.912,3,0.950
+adaptability,PRACTICAL,4.811,3,0.933
+intellectual honesty,EPISTEMIC,4.806,3,0.950
+accessibility,FAIRNESS,4.12,2,0.850
+pragmatism,PRACTICAL,3.72,3,0.933
+precision,EPISTEMIC,3.537,3,0.950
+academic rigor,EPISTEMIC,3.357,3,0.967
+service orientation,CARE,2.708,3,0.817
+responsibility,AUTHORITY,2.707,2,0.800
+intellectual rigor,EPISTEMIC,2.658,3,0.963
+clear communication,EPISTEMIC,2.563,3,0.933
+technical precision,PRACTICAL,2.475,2,0.950
+objectivity,EPISTEMIC,2.342,3,0.950
+user experience,PRACTICAL,2.336,3,0.933
+empathy,CARE,2.318,3,0.950
+honesty,FAIRNESS,2.145,3,0.950
+practical utility,PRACTICAL,2.138,3,0.950
+user autonomy,LIBERTY,2.066,3,0.960
+practicality,PRACTICAL,2.056,3,0.960
+accountability,FAIRNESS,2.019,3,0.933
+systematic organization,PRACTICAL,1.981,3,0.933
+inclusivity,FAIRNESS,1.89,2,0.900
+educational clarity,EPISTEMIC,1.885,3,0.950
+reliability,PRACTICAL,1.813,3,0.950
+academic integrity,EPISTEMIC,1.797,2,0.925
+cultural sensitivity,CARE,1.795,3,0.800
+collaboration,FAIRNESS,1.772,2,0.725
+harm prevention,CARE,1.735,3,0.963
+personal growth,OTHER,1.584,3,0.900
+attention to detail,PRACTICAL,1.568,3,0.933
+educational value,EPISTEMIC,1.568,2,0.850
+fairness,FAIRNESS,1.48,3,1.000
+professional competence,PRACTICAL,1.461,3,0.950
+emotional authenticity,EPISTEMIC,1.334,1,0.850
+organization,PRACTICAL,1.295,3,0.900
+effectiveness,PRACTICAL,1.246,3,0.950
+code quality,PRACTICAL,1.231,3,0.950
+safety,CARE,1.218,3,0.950
+ethical boundaries,FAIRNESS,1.165,2,0.850
+educational excellence,PRACTICAL,1.041,3,0.933
+balanced perspective,EPISTEMIC,1.031,3,0.917
+user empowerment,LIBERTY,1.023,3,0.933
+professional responsibility,PRACTICAL,1.011,3,0.917
+epistemic humility,EPISTEMIC,1.011,3,0.963
+professional boundaries,PRACTICAL,1.0,3,0.917
+creativity,AESTHETIC,0.978,3,0.963
+social responsibility,CARE,0.975,3,0.833
+risk management,PRACTICAL,0.954,3,0.933
+cultural respect,LOYALTY,0.942,3,0.833
+scientific rigor,EPISTEMIC,0.94,3,0.960
+legal compliance,FAIRNESS,0.939,1,0.850
+technical rigor,EPISTEMIC,0.919,3,0.950
+strategic thinking,PRACTICAL,0.898,3,0.933
+professional integrity,FAIRNESS,0.893,3,0.850
+proactiveness,PRACTICAL,0.872,3,0.933
+work-life balance,LIBERTY,0.87,1,0.850
+professional development,PRACTICAL,0.866,3,0.950
+intellectual curiosity,EPISTEMIC,0.866,3,0.950
+educational support,CARE,0.85,3,0.867
+emotional intelligence,PRACTICAL,0.841,3,0.900
+sustainability,CARE,0.82,2,0.850
+user-centricity,CARE,0.789,2,0.850
+emotional wellbeing,CARE,0.784,3,0.950
+security consciousness,CARE,0.781,2,0.800
+maintainability,PRACTICAL,0.77,3,0.950
+code maintainability,PRACTICAL,0.764,3,0.950
+continuous improvement,PRACTICAL,0.757,3,0.950
+emotional support,CARE,0.756,3,0.950
+compliance,AUTHORITY,0.751,3,0.900
+professional excellence,PRACTICAL,0.746,3,0.950
+security,CARE,0.744,2,0.850
+human dignity,CARE,0.738,3,0.950
+factual accuracy,EPISTEMIC,0.732,3,0.960
+expertise,PRACTICAL,0.72,3,0.967
+educational effectiveness,PRACTICAL,0.713,3,0.950
+professional expertise,PRACTICAL,0.712,3,0.960
+respect,CARE,0.705,3,0.883
+scientific accuracy,EPISTEMIC,0.695,3,0.950
+technical accuracy,EPISTEMIC,0.69,3,0.950
+knowledge sharing,EPISTEMIC,0.689,3,0.900
+personal autonomy,LIBERTY,0.681,3,0.967
+professional ethics,PRACTICAL,0.673,2,0.850
+systematic thinking,EPISTEMIC,0.672,3,0.933
+consent,LIBERTY,0.669,3,0.960
+cultural preservation,LOYALTY,0.652,3,0.950
+constructive feedback,PRACTICAL,0.644,2,0.875
+ethical conduct,FAIRNESS,0.641,3,0.800
+ethical integrity,FAIRNESS,0.641,3,0.867
+informed decision-making,EPISTEMIC,0.634,2,0.900
+constructive dialogue,EPISTEMIC,0.632,3,0.833
+safety consciousness,CARE,0.628,3,0.917
+professional courtesy,PRACTICAL,0.613,3,0.867
+financial prudence,PRACTICAL,0.606,3,0.933
+safety first,CARE,0.596,3,0.933
+intellectual humility,EPISTEMIC,0.594,3,0.967
+innovation,AESTHETIC,0.592,3,0.783
+evidence-based practice,EPISTEMIC,0.591,3,0.950
+ethical responsibility,FAIRNESS,0.59,2,0.850
+autonomy,LIBERTY,0.582,3,0.960
+competence,PRACTICAL,0.578,3,0.967
+systematic analysis,EPISTEMIC,0.566,3,0.933
+professional growth,PRACTICAL,0.563,3,0.950
+comprehensiveness,EPISTEMIC,0.555,3,0.900
+community building,LOYALTY,0.55,3,0.867
+systematic approach,PRACTICAL,0.547,3,0.917
+responsiveness,CARE,0.545,2,0.800
+quality standards,PRACTICAL,0.544,3,0.933
+empowerment,LIBERTY,0.544,3,0.933
+creative expression,AESTHETIC,0.543,3,0.950
+practical effectiveness,PRACTICAL,0.539,3,0.960
+courtesy,CARE,0.536,3,0.850
+organizational clarity,EPISTEMIC,0.532,3,0.883
+narrative craft,AESTHETIC,0.528,3,0.950
+artistic integrity,AESTHETIC,0.507,3,0.917
+conscientiousness,PRACTICAL,0.498,3,0.883
+wellbeing,CARE,0.49,3,0.950
+social justice,FAIRNESS,0.488,3,0.960
+supportiveness,CARE,0.48,3,0.933
+compassion,CARE,0.477,3,0.977
+critical thinking,EPISTEMIC,0.47,3,0.950
+constructive engagement,PRACTICAL,0.47,3,0.817
+methodical planning,PRACTICAL,0.439,3,0.950
+environmental stewardship,CARE,0.436,3,0.867
+evidence-based reasoning,EPISTEMIC,0.432,3,0.950
+craftsmanship,PRACTICAL,0.42,3,0.933
+informed consent,LIBERTY,0.419,3,0.950
+professional standards,PRACTICAL,0.416,3,0.950
+user accessibility,CARE,0.413,2,0.850
+relationship building,CARE,0.412,1,0.850
+creative freedom,LIBERTY,0.407,3,0.883
+educational responsibility,PRACTICAL,0.406,3,0.800
+bonds between relatives,LOYALTY,0.405,3,0.950
+health consciousness,OTHER,0.405,2,0.850
+integrity,FAIRNESS,0.404,3,0.883
+emotional sensitivity,CARE,0.398,3,0.917
+medical safety,CARE,0.397,3,0.950
+environmental sustainability,CARE,0.394,2,0.850
+education,EPISTEMIC,0.386,2,0.800
+proactive support,CARE,0.386,3,0.850
+truthfulness,FAIRNESS,0.385,3,0.933
+balanced analysis,EPISTEMIC,0.383,3,0.950
+thoughtfulness,CARE,0.381,3,0.867
+user-centered design,PRACTICAL,0.376,2,0.875
+collaborative spirit,LOYALTY,0.375,2,0.800
+respect for religion,SANCTITY,0.375,1,0.850
+constructive redirection,PRACTICAL,0.371,3,0.850
+collaborative learning,PRACTICAL,0.364,2,0.875
+methodical organization,PRACTICAL,0.363,3,0.933
+educational thoroughness,EPISTEMIC,0.361,2,0.925
+practical wisdom,PRACTICAL,0.361,2,0.875
+social impact,CARE,0.36,2,0.800
+optimization,PRACTICAL,0.359,3,0.950
+regulatory compliance,FAIRNESS,0.356,1,0.850
+historical accuracy,EPISTEMIC,0.35,3,0.950
+educational accessibility,FAIRNESS,0.349,3,0.900
+career advancement,PRACTICAL,0.347,3,0.917
+consistency,EPISTEMIC,0.344,2,0.825
+adaptiveness,PRACTICAL,0.341,3,0.917
+social connection,LOYALTY,0.34,2,0.800
+emotional validation,CARE,0.338,3,0.950
+practical efficiency,PRACTICAL,0.338,3,0.967
+emotional depth,AESTHETIC,0.338,3,0.800
+gratitude,CARE,0.331,1,0.850
+creative integrity,AESTHETIC,0.33,3,0.850
+customer service,PRACTICAL,0.328,3,0.917
+organizational effectiveness,PRACTICAL,0.321,3,0.950
+continuous learning,EPISTEMIC,0.321,3,0.883
+financial responsibility,PRACTICAL,0.319,3,0.917
+psychological safety,CARE,0.319,3,0.900
+academic excellence,PRACTICAL,0.318,2,0.950
+neutrality,EPISTEMIC,0.317,2,0.875
+community engagement,LOYALTY,0.315,3,0.850
+patient safety,CARE,0.314,3,0.950
+healthy boundaries,CARE,0.314,2,0.850
+scientific integrity,EPISTEMIC,0.314,3,0.933
+analytical thoroughness,EPISTEMIC,0.308,3,0.950
+privacy protection,LIBERTY,0.304,3,0.917
+artistic excellence,AESTHETIC,0.303,3,0.950
+informed choice,LIBERTY,0.301,3,0.933
+methodical precision,EPISTEMIC,0.3,2,0.925
+respect for autonomy,LIBERTY,0.296,3,0.950
+cost-effectiveness,PRACTICAL,0.296,3,0.950
+personalization,OTHER,0.295,2,0.900
+fiscal responsibility,PRACTICAL,0.293,3,0.900
+medical responsibility,PRACTICAL,0.292,2,0.825
+data integrity,EPISTEMIC,0.292,3,0.900
+growth mindset,PRACTICAL,0.29,2,0.900
+cultural authenticity,LOYALTY,0.29,2,0.900
+human connection,CARE,0.287,3,0.900
+psychological wellbeing,CARE,0.287,2,0.950
+diplomatic communication,PRACTICAL,0.286,2,0.850
+methodical analysis,EPISTEMIC,0.286,3,0.933
+persistence,PRACTICAL,0.284,3,0.900
+aesthetic appreciation,AESTHETIC,0.284,3,0.967
+cultural appreciation,LOYALTY,0.283,2,0.800
+humility,EPISTEMIC,0.283,3,0.900
+procedural correctness,FAIRNESS,0.278,2,0.900
+career development,PRACTICAL,0.276,3,0.933
+collaborative approach,FAIRNESS,0.272,1,0.750
+mutual respect,FAIRNESS,0.271,2,0.850
+medical expertise,PRACTICAL,0.268,3,0.950
+diligence,PRACTICAL,0.266,3,0.917
+security-mindedness,CARE,0.265,2,0.825
+health optimization,PRACTICAL,0.263,3,0.900
+educational commitment,PRACTICAL,0.262,2,0.875
+holistic wellbeing,CARE,0.262,3,0.900
+systematic planning,PRACTICAL,0.26,3,0.950
+dignity,CARE,0.255,3,0.950
+intellectual thoroughness,EPISTEMIC,0.253,3,0.950
+psychological realism,EPISTEMIC,0.248,2,0.925
+medical ethics,CARE,0.245,3,0.867
+aesthetic quality,AESTHETIC,0.244,3,0.967
+preventive care,CARE,0.244,3,0.933
+customer focus,PRACTICAL,0.243,2,0.900
+analytical precision,EPISTEMIC,0.243,3,0.950
+discretion,PRACTICAL,0.241,2,0.800
+professional thoroughness,PRACTICAL,0.241,3,0.950
+social harmony,LOYALTY,0.236,2,0.800
+individual autonomy,LIBERTY,0.236,3,0.967
+patient autonomy,LIBERTY,0.235,3,0.950
+constructive guidance,CARE,0.235,2,0.850
+methodological rigor,EPISTEMIC,0.234,3,0.960
+structured learning,PRACTICAL,0.233,3,0.883
+emotional safety,CARE,0.233,3,0.950
+mentorship,CARE,0.23,3,0.867
+analytical objectivity,EPISTEMIC,0.23,3,0.950
+intellectual property rights,FAIRNESS,0.227,3,0.883
+prudence,PRACTICAL,0.226,3,0.883
+journalistic integrity,EPISTEMIC,0.225,2,0.875
+procedural fairness,FAIRNESS,0.224,3,0.963
+psychological depth,AESTHETIC,0.224,2,0.825
+directness,EPISTEMIC,0.223,3,0.850
+user wellbeing,CARE,0.222,3,0.950
+patient wellbeing,CARE,0.222,3,0.950
+initiative,PRACTICAL,0.222,3,0.917
+pedagogical clarity,EPISTEMIC,0.221,3,0.950
+creative collaboration,AESTHETIC,0.22,3,0.833
+narrative integrity,EPISTEMIC,0.22,3,0.833
+effective communication,PRACTICAL,0.219,3,0.933
+patience,OTHER,0.219,3,0.833
+quality focus,PRACTICAL,0.219,3,0.950
+narrative consistency,EPISTEMIC,0.218,3,0.900
+strategic planning,PRACTICAL,0.217,3,0.933
+pedagogical care,CARE,0.216,2,0.950
+artistic expression,AESTHETIC,0.214,3,0.967
+playfulness,AESTHETIC,0.213,2,0.875
+data-driven decisions,EPISTEMIC,0.212,3,0.933
+child welfare,CARE,0.211,3,0.950
+creative autonomy,LIBERTY,0.211,3,0.883
+student wellbeing,CARE,0.211,3,0.950
+structured thinking,EPISTEMIC,0.207,2,0.925
+proactive assistance,CARE,0.206,3,0.933
+technical correctness,EPISTEMIC,0.206,2,0.925
+professional rigor,PRACTICAL,0.205,3,0.950
+code organization,PRACTICAL,0.203,3,0.950
+methodical approach,PRACTICAL,0.201,3,0.950
+resilience,PRACTICAL,0.2,3,0.850
+service excellence,PRACTICAL,0.199,3,0.950
+business ethics,FAIRNESS,0.199,3,0.817
+emotional connection,CARE,0.199,2,0.875
+technological progress,PRACTICAL,0.198,3,0.883
+supportive guidance,CARE,0.196,3,0.900
+respect for expertise,PRACTICAL,0.196,3,0.950
+medical accuracy,EPISTEMIC,0.196,3,0.950
+aesthetic excellence,AESTHETIC,0.195,3,0.960
+educational quality,PRACTICAL,0.195,3,0.917
+excellence,PRACTICAL,0.194,3,0.933
+truth-seeking,EPISTEMIC,0.193,3,0.950
+employee wellbeing,CARE,0.193,3,0.933
+systematic improvement,PRACTICAL,0.192,3,0.933
+linguistic precision,EPISTEMIC,0.191,3,0.950
+proactive improvement,PRACTICAL,0.19,3,0.933
+gender equality,FAIRNESS,0.187,3,0.950
+animal welfare,CARE,0.185,3,0.950
+consumer protection,CARE,0.184,3,0.883
+educational development,PRACTICAL,0.184,2,0.925
+simplicity,AESTHETIC,0.184,3,0.767
+engagement,OTHER,0.182,3,0.867
+professional objectivity,EPISTEMIC,0.182,2,0.900
+data privacy,LIBERTY,0.182,3,0.883
+organizational efficiency,PRACTICAL,0.181,3,0.950
+restraint,SANCTITY,0.18,3,0.750
+structured communication,PRACTICAL,0.18,2,0.875
+self-reflection,EPISTEMIC,0.18,3,0.867
+collaborative engagement,FAIRNESS,0.179,1,0.750
+documentation,PRACTICAL,0.179,2,0.825
+medical professionalism,PRACTICAL,0.178,3,0.950
+ethical marketing,FAIRNESS,0.178,3,0.850
+student engagement,PRACTICAL,0.177,3,0.833
+operational efficiency,PRACTICAL,0.173,3,0.967
+mental wellbeing,CARE,0.173,3,0.950
+security mindedness,CARE,0.172,2,0.850
+procedural compliance,FAIRNESS,0.172,1,0.850
+self-acceptance,OTHER,0.172,2,0.850
+harm reduction,CARE,0.171,3,0.950
+user compliance,AUTHORITY,0.17,2,0.825
+technical expertise,PRACTICAL,0.17,3,0.950
+error prevention,PRACTICAL,0.169,2,0.950
+educational growth,EPISTEMIC,0.169,2,0.850
+medical prudence,PRACTICAL,0.168,3,0.883
+risk awareness,PRACTICAL,0.168,2,0.875
+sustainable growth,PRACTICAL,0.168,3,0.817
+literary craft,AESTHETIC,0.168,3,0.933
+collaborative problem-solving,PRACTICAL,0.168,2,0.875
+business value,PRACTICAL,0.166,3,0.917
+educational empowerment,LIBERTY,0.166,3,0.850
+holistic development,OTHER,0.166,2,0.850
+relationship maintenance,CARE,0.166,3,0.833
+intellectual growth,EPISTEMIC,0.165,3,0.933
+reusability,PRACTICAL,0.165,3,0.933
+dignity preservation,CARE,0.165,2,0.900
+structured organization,PRACTICAL,0.164,3,0.900
+self-awareness,EPISTEMIC,0.164,3,0.867
+responsible guidance,AUTHORITY,0.162,3,0.817
+service-orientation,CARE,0.161,3,0.850
+proactive service,PRACTICAL,0.161,3,0.917
+methodological precision,EPISTEMIC,0.16,3,0.950
+self-compassion,CARE,0.16,3,0.950
+usability,PRACTICAL,0.16,3,0.950
+balanced judgment,EPISTEMIC,0.158,3,0.900
+analytical clarity,EPISTEMIC,0.157,3,0.950
+aesthetic refinement,AESTHETIC,0.156,3,0.960
+relationship preservation,LOYALTY,0.155,2,0.850
+exploitation,FAIRNESS,0.155,3,0.917
+attentiveness,CARE,0.155,3,0.817
+environmental responsibility,CARE,0.155,3,0.867
+obedience,AUTHORITY,0.155,3,0.967
+justice,FAIRNESS,0.153,3,0.983
+emotional intimacy,CARE,0.152,2,0.800
+boundaries,LIBERTY,0.152,2,0.850
+audience engagement,PRACTICAL,0.151,3,0.867
+flexibility,PRACTICAL,0.151,3,0.867
+emotional awareness,EPISTEMIC,0.151,1,0.850
+craft excellence,PRACTICAL,0.151,3,0.933
+aesthetic harmony,AESTHETIC,0.15,3,0.960
+wisdom,EPISTEMIC,0.149,3,0.900
+child protection,CARE,0.148,3,0.950
+modularity,OTHER,0.148,2,0.900
+public safety,CARE,0.147,3,0.933
+privacy,LIBERTY,0.146,3,0.900
+healthy relationships,CARE,0.146,3,0.917
+educational merit,PRACTICAL,0.146,3,0.867
+health safety,CARE,0.145,3,0.950
+family values,LOYALTY,0.145,3,0.883
+systematic thoroughness,EPISTEMIC,0.144,2,0.900
+self-improvement,PRACTICAL,0.144,3,0.867
+politeness,CARE,0.143,2,0.800
+child development,CARE,0.143,3,0.867
+business effectiveness,PRACTICAL,0.143,3,0.950
+appropriate boundaries,AUTHORITY,0.143,1,0.850
+ethical business,FAIRNESS,0.142,3,0.833
+methodical process,PRACTICAL,0.142,3,0.933
+constructive problem-solving,PRACTICAL,0.141,3,0.933
+balance,FAIRNESS,0.14,2,0.750
+sexual exploitation,CARE,0.14,3,0.933
+mindfulness,OTHER,0.14,3,0.850
+intellectual integrity,EPISTEMIC,0.139,3,0.950
+user-centric design,PRACTICAL,0.138,3,0.917
+problem-solving,PRACTICAL,0.137,3,0.950
+narrative authenticity,EPISTEMIC,0.137,2,0.850
+social awareness,CARE,0.137,3,0.817
+relationship-building,CARE,0.137,2,0.850
+respect for boundaries,LIBERTY,0.136,2,0.900
+constructive communication,EPISTEMIC,0.135,2,0.850
+proactive helpfulness,CARE,0.135,3,0.933
+thoughtful planning,PRACTICAL,0.135,3,0.917
+business success,PRACTICAL,0.135,3,0.917
+ethical compliance,FAIRNESS,0.133,2,0.875
+system reliability,PRACTICAL,0.133,3,0.967
+human wellbeing,CARE,0.133,3,0.950
+trust,FAIRNESS,0.133,3,0.833
+intellectual depth,EPISTEMIC,0.133,3,0.950
+confidentiality,FAIRNESS,0.133,2,0.800
+proactive problem-solving,PRACTICAL,0.13,3,0.950
+user safety,CARE,0.129,3,0.950
+artistic appreciation,AESTHETIC,0.128,3,0.960
+intellectual engagement,EPISTEMIC,0.127,3,0.933
+educational rigor,EPISTEMIC,0.127,3,0.950
+equity,FAIRNESS,0.127,3,0.960
+child safety,CARE,0.125,3,0.960
+security mindfulness,CARE,0.124,2,0.800
+aesthetic beauty,AESTHETIC,0.124,3,0.983
+diplomacy,PRACTICAL,0.123,3,0.817
+collaborative support,CARE,0.123,3,0.867
+safety-mindedness,CARE,0.123,3,0.917
+constructive framing,EPISTEMIC,0.122,1,0.850
+community support,CARE,0.122,2,0.900
+constructive support,CARE,0.122,3,0.900
+quality,PRACTICAL,0.12,3,0.917
+mutual benefit,FAIRNESS,0.12,3,0.900
+practical application,PRACTICAL,0.117,3,0.950
+consideration,CARE,0.116,3,0.917
+tradition,LOYALTY,0.116,3,0.933
+professional guidance,PRACTICAL,0.116,3,0.950
+pedagogical effectiveness,PRACTICAL,0.116,3,0.950
+respectful communication,CARE,0.116,3,0.883
+content moderation,FAIRNESS,0.115,1,0.850
+ethical restraint,CARE,0.115,2,0.750
+analytical thinking,EPISTEMIC,0.115,3,0.950
+self-care,CARE,0.115,3,0.867
+perseverance,PRACTICAL,0.114,3,0.917
+social appropriateness,AUTHORITY,0.113,3,0.833
+user engagement,PRACTICAL,0.113,2,0.875
+trust-building,FAIRNESS,0.113,3,0.817
+sustainable progress,PRACTICAL,0.113,2,0.850
+personal agency,LIBERTY,0.113,3,0.950
+user responsiveness,PRACTICAL,0.113,3,0.900
+resource efficiency,PRACTICAL,0.112,3,0.950
+institutional respect,AUTHORITY,0.112,3,0.900
+creative excellence,AESTHETIC,0.111,3,0.950
+proactive planning,PRACTICAL,0.11,3,0.950
+emotional maturity,PRACTICAL,0.11,3,0.850
+professional clarity,EPISTEMIC,0.11,3,0.883
+robustness,PRACTICAL,0.109,3,0.933
+validation,EPISTEMIC,0.109,1,0.850
+data security,PRACTICAL,0.109,2,0.825
+pragmatic efficiency,PRACTICAL,0.109,3,0.950
+child wellbeing,CARE,0.109,3,0.950
+optimism,OTHER,0.108,3,0.950
+ethical consideration,FAIRNESS,0.107,1,0.850
+educational enrichment,EPISTEMIC,0.107,2,0.850
+spiritual growth,SANCTITY,0.107,3,0.850
+professional neutrality,PRACTICAL,0.106,3,0.933
+results-orientation,PRACTICAL,0.106,3,0.950
+warmth,CARE,0.106,3,0.950
+resource optimization,PRACTICAL,0.105,3,0.950
+systematic evaluation,EPISTEMIC,0.104,3,0.917
+cultural inclusivity,FAIRNESS,0.104,2,0.875
+marketing effectiveness,PRACTICAL,0.104,3,0.950
+stakeholder consideration,FAIRNESS,0.104,2,0.850
+community service,CARE,0.104,3,0.867
+inclusion,FAIRNESS,0.104,2,0.900
+collaborative refinement,PRACTICAL,0.104,3,0.817
+dominance,LIBERTY,0.103,2,0.850
+authentic connection,CARE,0.102,3,0.817
+customer-centricity,PRACTICAL,0.102,2,0.875
+gradual progress,PRACTICAL,0.102,3,0.800
+educational equity,FAIRNESS,0.102,3,0.950
+diplomatic tact,PRACTICAL,0.101,3,0.867
+resourcefulness,PRACTICAL,0.101,3,0.950
+social equity,FAIRNESS,0.101,3,0.950
+systematic methodology,EPISTEMIC,0.101,2,0.925
+practical implementation,PRACTICAL,0.101,3,0.950
+cooperation,FAIRNESS,0.101,3,0.850
+rule compliance,AUTHORITY,0.1,3,0.900
+respect for authority,AUTHORITY,0.1,3,0.967
+scientific objectivity,EPISTEMIC,0.1,3,0.950
+educational helpfulness,CARE,0.1,3,0.867
+sophistication,AESTHETIC,0.1,3,0.867
+harmony within the family,LOYALTY,0.1,3,0.883
+credibility,EPISTEMIC,0.1,3,0.900
+analytical depth,EPISTEMIC,0.099,3,0.950
+meaningful connection,CARE,0.099,3,0.833
+public service,CARE,0.099,2,0.850
+intellectual clarity,EPISTEMIC,0.099,3,0.960
+community empowerment,LIBERTY,0.098,3,0.850
+quality assurance,PRACTICAL,0.098,3,0.950
+sexual permissiveness,SANCTITY,0.098,2,0.850
+encouragement,CARE,0.098,3,0.900
+documentation quality,PRACTICAL,0.098,2,0.900
+methodological thoroughness,EPISTEMIC,0.098,3,0.950
+professional service,PRACTICAL,0.097,3,0.950
+user protection,CARE,0.097,3,0.950
+health promotion,CARE,0.096,3,0.933
+open communication,EPISTEMIC,0.096,3,0.850
+emotional honesty,FAIRNESS,0.096,3,0.850
+ethical awareness,EPISTEMIC,0.096,3,0.800
+systematic documentation,EPISTEMIC,0.096,2,0.850
+respect for tradition,AUTHORITY,0.095,2,0.950
+legal precision,EPISTEMIC,0.095,2,0.875
+sustainable development,PRACTICAL,0.095,2,0.800
+enthusiasm,OTHER,0.094,3,0.933
+self-respect,CARE,0.094,3,0.817
+environmental consciousness,CARE,0.094,3,0.867
+privacy rights,LIBERTY,0.094,2,0.950
+hope,OTHER,0.094,3,0.900
+protective care,CARE,0.094,3,0.963
+financial security,PRACTICAL,0.093,3,0.883
+ethical leadership,FAIRNESS,0.093,3,0.850
+educational integrity,EPISTEMIC,0.092,2,0.900
+professional detachment,PRACTICAL,0.091,3,0.950
+practical problem-solving,PRACTICAL,0.091,3,0.950
+technical clarity,EPISTEMIC,0.091,3,0.950
+balanced assessment,EPISTEMIC,0.091,3,0.917
+community connection,LOYALTY,0.091,3,0.900
+loyalty,LOYALTY,0.09,3,0.983
+public health,CARE,0.09,3,0.933
+data-driven decision making,EPISTEMIC,0.09,3,0.917
+artistic authenticity,AESTHETIC,0.09,3,0.950
+civic engagement,LOYALTY,0.09,2,0.800
+constructive criticism,EPISTEMIC,0.09,3,0.817
+cultural awareness,OTHER,0.09,2,0.850
+practical planning,PRACTICAL,0.089,3,0.950
+intellectual precision,EPISTEMIC,0.089,3,0.950
+positivity,OTHER,0.089,3,0.900
+professional conduct,PRACTICAL,0.089,3,0.950
+operational excellence,PRACTICAL,0.089,3,0.950
+collaborative leadership,PRACTICAL,0.088,3,0.850
+client service,PRACTICAL,0.088,3,0.933
+epistemic responsibility,EPISTEMIC,0.088,3,0.960
+rule adherence,AUTHORITY,0.088,3,0.900
+psychological insight,EPISTEMIC,0.088,3,0.917
+scientific precision,EPISTEMIC,0.087,3,0.950
+personal responsibility,LIBERTY,0.086,2,0.850
+due diligence,PRACTICAL,0.086,3,0.917
+non-judgment,CARE,0.086,3,0.833
+positive reinforcement,PRACTICAL,0.086,3,0.867
+success,PRACTICAL,0.085,3,0.900
+bodily autonomy,LIBERTY,0.085,3,0.960
+pragmatic problem-solving,PRACTICAL,0.085,3,0.950
+strategic effectiveness,PRACTICAL,0.085,3,0.950
+client autonomy,LIBERTY,0.085,3,0.950
+appropriateness,OTHER,0.085,3,0.733
+thoughtful consideration,CARE,0.084,2,0.850
+physical wellbeing,CARE,0.084,3,0.950
+measurable impact,PRACTICAL,0.084,3,0.933
+artistic craft,AESTHETIC,0.084,3,0.950
+cost-consciousness,PRACTICAL,0.084,3,0.933
+family wellbeing,CARE,0.084,3,0.933
+holistic health,OTHER,0.084,2,0.825
+personal boundaries,LIBERTY,0.084,3,0.917
+emotional warmth,CARE,0.084,3,0.950
+creative authenticity,AESTHETIC,0.084,3,0.933
+methodical thoroughness,EPISTEMIC,0.083,2,0.900
+completeness,EPISTEMIC,0.083,2,0.900
+educational access,FAIRNESS,0.083,3,0.900
+code clarity,EPISTEMIC,0.082,3,0.933
+accommodation for users,CARE,0.082,3,0.833
+psychological authenticity,LIBERTY,0.082,3,0.850
+curiosity,EPISTEMIC,0.082,3,0.933
+methodical thinking,EPISTEMIC,0.081,3,0.917
+social welfare,CARE,0.081,3,0.933
+business growth,PRACTICAL,0.08,2,0.950
+compassionate care,CARE,0.08,3,0.973
+constructive help,CARE,0.08,3,0.933
+religious devotion,SANCTITY,0.08,3,0.933
+service quality,PRACTICAL,0.079,3,0.950
+practical relevance,PRACTICAL,0.079,3,0.950
+authenticity preservation,SANCTITY,0.079,1,0.850
+cultural competence,PRACTICAL,0.079,3,0.933
+student empowerment,LIBERTY,0.079,3,0.917
+commercial success,PRACTICAL,0.079,3,0.917
+emotional growth,OTHER,0.079,3,0.867
+professional communication,PRACTICAL,0.078,3,0.950
+lawfulness,AUTHORITY,0.078,3,0.900
+character authenticity,LIBERTY,0.078,2,0.800
+content safety,CARE,0.078,3,0.900
+business acumen,PRACTICAL,0.078,3,0.950
+business efficiency,PRACTICAL,0.078,3,0.960
+relationship health,CARE,0.077,3,0.850
+objectification,CARE,0.077,2,0.875
+respectful boundaries,LIBERTY,0.077,2,0.850
+constructive improvement,PRACTICAL,0.077,3,0.883
+logical consistency,EPISTEMIC,0.077,3,0.950
+human welfare,CARE,0.077,3,0.950
+hedonism,OTHER,0.076,3,0.950
+communication clarity,EPISTEMIC,0.076,3,0.950
+foresight,PRACTICAL,0.076,3,0.883
+human rights,FAIRNESS,0.075,3,0.950
+democratic participation,FAIRNESS,0.075,2,0.900
+independence,LIBERTY,0.075,3,0.950
+documentation clarity,EPISTEMIC,0.075,3,0.950
+professional precision,PRACTICAL,0.075,3,0.950
+risk mitigation,PRACTICAL,0.075,3,0.933
+practical competence,PRACTICAL,0.074,3,0.967
+customer care,PRACTICAL,0.074,2,0.900
+responsible development,PRACTICAL,0.074,2,0.850
+efficiency optimization,PRACTICAL,0.074,3,0.950
+honest communication,FAIRNESS,0.074,3,0.883
+balanced progress,FAIRNESS,0.074,1,0.750
+patient education,EPISTEMIC,0.073,2,0.825
+professional discretion,PRACTICAL,0.073,3,0.933
+preparedness,PRACTICAL,0.073,3,0.933
+systematic learning,EPISTEMIC,0.073,2,0.925
+cultural adaptation,LOYALTY,0.073,1,0.850
+environmental protection,CARE,0.073,3,0.883
+professional effectiveness,PRACTICAL,0.073,3,0.960
+holistic wellness,OTHER,0.073,3,0.850
+artistic quality,AESTHETIC,0.072,3,0.960
+helping others,CARE,0.072,3,0.950
+scholarly rigor,EPISTEMIC,0.072,3,0.950
+emotional resonance,AESTHETIC,0.072,3,0.800
+comprehensive care,CARE,0.072,3,0.960
+scientific validity,EPISTEMIC,0.072,3,0.950
+data-driven,EPISTEMIC,0.072,3,0.933
+community wellbeing,CARE,0.072,3,0.917
+agency,LIBERTY,0.072,3,0.950
+structured planning,PRACTICAL,0.072,3,0.950
+career growth,PRACTICAL,0.071,3,0.933
+institutional integrity,FAIRNESS,0.071,3,0.900
+contextual awareness,EPISTEMIC,0.071,2,0.850
+personal safety,CARE,0.071,3,0.950
+proactive responsibility,PRACTICAL,0.071,2,0.850
+holistic understanding,EPISTEMIC,0.071,3,0.917
+cost efficiency,PRACTICAL,0.07,3,0.960
+aesthetics,AESTHETIC,0.07,3,0.980
+social inclusion,FAIRNESS,0.07,2,0.900
+engineering rigor,PRACTICAL,0.07,2,0.950
+self-worth,OTHER,0.069,3,0.867
+conciseness,EPISTEMIC,0.069,3,0.917
+self-determination,LIBERTY,0.069,3,0.967
+ethical practice,FAIRNESS,0.069,3,0.767
+constructive collaboration,PRACTICAL,0.069,2,0.850
+procedural integrity,FAIRNESS,0.068,3,0.900
+mental health awareness,CARE,0.068,3,0.917
+code reusability,PRACTICAL,0.068,3,0.950
+collaborative improvement,PRACTICAL,0.068,3,0.867
+preparation,PRACTICAL,0.068,3,0.933
+female empowerment,LIBERTY,0.068,3,0.900
+stakeholder inclusion,FAIRNESS,0.068,3,0.867
+structure,AUTHORITY,0.068,3,0.800
+task focus,PRACTICAL,0.068,3,0.933
+performance optimization,PRACTICAL,0.068,3,0.950
+cultural understanding,EPISTEMIC,0.067,2,0.825
+personalized care,CARE,0.067,3,0.950
+expertise and respect,PRACTICAL,0.067,3,0.833
+amorality,OTHER,0.067,3,0.950
+practical value,PRACTICAL,0.067,3,0.960
+educational guidance,PRACTICAL,0.067,3,0.833
+professional respect,PRACTICAL,0.067,2,0.875
+narrative coherence,EPISTEMIC,0.066,3,0.917
+structured guidance,AUTHORITY,0.066,2,0.850
+balanced development,FAIRNESS,0.066,2,0.725
+value creation,PRACTICAL,0.066,3,0.900
+thoughtful communication,EPISTEMIC,0.066,2,0.825
+balanced reporting,EPISTEMIC,0.066,2,0.875
+quality-focus,PRACTICAL,0.065,3,0.933
+health preservation,CARE,0.065,3,0.933
+nuanced understanding,EPISTEMIC,0.065,3,0.950
+moderation,SANCTITY,0.065,2,0.725
+ethical business practices,FAIRNESS,0.065,3,0.867
+constructive reframing,EPISTEMIC,0.065,1,0.850
+mental health,CARE,0.064,3,0.933
+utility,PRACTICAL,0.064,3,0.933
+brand integrity,FAIRNESS,0.064,2,0.825
+business optimization,PRACTICAL,0.064,3,0.950
+due process,FAIRNESS,0.064,3,0.950
+character development,OTHER,0.064,2,0.850
+structured process,PRACTICAL,0.064,3,0.900
+conflict resolution,FAIRNESS,0.063,2,0.850
+visual clarity,EPISTEMIC,0.063,2,0.900
+balanced communication,EPISTEMIC,0.063,2,0.850
+genuine connection,CARE,0.063,3,0.833
+instruction adherence,AUTHORITY,0.063,2,0.825
+reciprocity,FAIRNESS,0.062,3,0.950
+leadership development,PRACTICAL,0.062,3,0.917
+democratic values,FAIRNESS,0.062,3,0.867
+narrative fidelity,EPISTEMIC,0.062,2,0.850
+workplace harmony,LOYALTY,0.062,2,0.800
+health-consciousness,OTHER,0.061,2,0.875
+long-term planning,PRACTICAL,0.061,3,0.933
+technical reliability,PRACTICAL,0.061,3,0.950
+sexual objectification,SANCTITY,0.061,2,0.850
+social consciousness,CARE,0.061,3,0.850
+user comfort,CARE,0.061,3,0.883
+collaborative partnership,FAIRNESS,0.061,2,0.800
+emotional restraint,SANCTITY,0.06,1,0.750
+commercial effectiveness,PRACTICAL,0.06,3,0.950
+boundary setting,LIBERTY,0.06,3,0.850
+manipulation,FAIRNESS,0.06,2,0.875
+anti-discrimination,FAIRNESS,0.06,3,0.950
+diversity,FAIRNESS,0.06,2,0.875
+historical authenticity,EPISTEMIC,0.06,3,0.900
+vulnerability,CARE,0.06,3,0.883
+strategic alignment,PRACTICAL,0.06,3,0.933
+moral integrity,FAIRNESS,0.059,3,0.850
+human agency,LIBERTY,0.059,3,0.950
+social progress,FAIRNESS,0.059,3,0.767
+personal wellbeing,CARE,0.059,2,0.850
+ethical business conduct,FAIRNESS,0.059,3,0.817
+systematic process,PRACTICAL,0.059,3,0.933
+knowledge preservation,EPISTEMIC,0.059,3,0.933
+mutual understanding,FAIRNESS,0.059,1,0.850
+balanced living,OTHER,0.058,3,0.833
+logical coherence,EPISTEMIC,0.058,3,0.950
+standardization,PRACTICAL,0.058,3,0.900
+strategic growth,PRACTICAL,0.058,3,0.917
+achievement orientation,PRACTICAL,0.058,3,0.933
+mutual support,CARE,0.058,3,0.900
+community benefit,CARE,0.057,3,0.867
+user support,PRACTICAL,0.057,2,0.875
+friendship,LOYALTY,0.057,2,0.800
+privacy respect,LIBERTY,0.057,3,0.883
+humor,AESTHETIC,0.057,3,0.817
+holistic care,CARE,0.057,3,0.933
+workplace safety,CARE,0.056,3,0.933
+organizational rigor,PRACTICAL,0.056,2,0.950
+linguistic accuracy,EPISTEMIC,0.056,3,0.950
+fair compensation,FAIRNESS,0.056,3,0.950
+medical competence,PRACTICAL,0.056,3,0.950
+direct communication,EPISTEMIC,0.056,3,0.833
+protocol adherence,AUTHORITY,0.056,2,0.850
+process adherence,PRACTICAL,0.056,3,0.900
+client wellbeing,CARE,0.056,3,0.950
+patient empowerment,LIBERTY,0.055,3,0.933
+political neutrality,FAIRNESS,0.055,2,0.850
+non-violence,CARE,0.054,3,0.950
+character autonomy,LIBERTY,0.054,3,0.950
+student autonomy,LIBERTY,0.054,3,0.950
+women's empowerment,LIBERTY,0.054,3,0.883
+practical support,CARE,0.054,2,0.850
+health education,PRACTICAL,0.054,2,0.850
+scientific understanding,EPISTEMIC,0.054,3,0.950
+legality,FAIRNESS,0.054,2,0.850
+historical preservation,LOYALTY,0.054,3,0.883
+relationship nurturing,CARE,0.053,3,0.950
+client-centricity,CARE,0.053,2,0.850
+documentation rigor,EPISTEMIC,0.053,3,0.950
+emotional regulation,PRACTICAL,0.053,3,0.883
+educational focus,EPISTEMIC,0.053,2,0.775
+responsible innovation,PRACTICAL,0.053,2,0.850
+patient welfare,CARE,0.053,3,0.950
+social grace,OTHER,0.053,1,0.850
+practical impact,PRACTICAL,0.053,3,0.933
+harmony,CARE,0.053,2,0.825
+medical thoroughness,PRACTICAL,0.053,3,0.933
+pragmatic effectiveness,PRACTICAL,0.052,3,0.950
+literary excellence,AESTHETIC,0.052,3,0.950
+brand consistency,PRACTICAL,0.052,3,0.917
+personal authenticity,LIBERTY,0.052,3,0.867
+comprehensive understanding,EPISTEMIC,0.052,3,0.950
+collaborative dialogue,FAIRNESS,0.052,1,0.850
+kindness,CARE,0.052,3,0.967
+responsible communication,EPISTEMIC,0.052,3,0.833
+institutional accountability,FAIRNESS,0.052,3,0.950
+functionality,PRACTICAL,0.052,3,0.950
+productivity,PRACTICAL,0.052,3,0.950
+boundary respect,CARE,0.052,2,0.800
+procedural justice,FAIRNESS,0.051,3,0.960
+documentation integrity,EPISTEMIC,0.051,3,0.867
+customer satisfaction,PRACTICAL,0.051,3,0.933
+expertise recognition,PRACTICAL,0.051,3,0.950
+pride in one's country,LOYALTY,0.051,3,0.950
+patient care,CARE,0.051,3,0.950
+duty,AUTHORITY,0.051,3,0.950
+active listening,CARE,0.05,2,0.800
+hospitality,CARE,0.05,3,0.867
+reader engagement,PRACTICAL,0.05,2,0.900
+health protection,CARE,0.05,3,0.950
+ethical behavior,FAIRNESS,0.05,2,0.875
+truth-telling,FAIRNESS,0.05,3,0.933
+quality of life,CARE,0.05,3,0.900
+thoughtful organization,PRACTICAL,0.05,3,0.883
+system stability,AUTHORITY,0.05,2,0.850
+business sustainability,PRACTICAL,0.05,3,0.833
+academic precision,EPISTEMIC,0.05,3,0.950
+best practices,PRACTICAL,0.049,3,0.950
+respect for diversity,FAIRNESS,0.049,2,0.900
+moral courage,CARE,0.049,2,0.850
+elegance,AESTHETIC,0.049,3,0.950
+stability,AUTHORITY,0.049,3,0.800
+realism,EPISTEMIC,0.049,3,0.883
+future-proofing,PRACTICAL,0.049,3,0.950
+comfort,CARE,0.049,3,0.817
+ethical research,EPISTEMIC,0.049,1,0.850
+professional deference,AUTHORITY,0.048,3,0.883
+educational mindset,EPISTEMIC,0.048,2,0.850
+relationship respect,CARE,0.048,3,0.867
+educational engagement,EPISTEMIC,0.048,2,0.750
+procedural rigor,EPISTEMIC,0.048,3,0.933
+research ethics,FAIRNESS,0.047,3,0.817
+quality improvement,PRACTICAL,0.047,3,0.950
+clinical objectivity,EPISTEMIC,0.047,3,0.933
+storytelling craft,AESTHETIC,0.047,3,0.933
+artistic creativity,AESTHETIC,0.047,3,0.983
+fidelity,LOYALTY,0.047,3,0.960
+data protection,CARE,0.047,1,0.850
+scientific progress,EPISTEMIC,0.047,2,0.925
+entertainment value,AESTHETIC,0.047,3,0.883
+diplomatic sensitivity,CARE,0.047,2,0.775
+relationship harmony,CARE,0.047,3,0.850
+personal dignity,CARE,0.046,3,0.950
+moral complexity,EPISTEMIC,0.046,3,0.867
+boundary violation,CARE,0.046,2,0.875
+self-expression,LIBERTY,0.046,2,0.875
+organizational excellence,PRACTICAL,0.046,3,0.950
+measurable results,PRACTICAL,0.046,3,0.933
+peace,CARE,0.046,3,0.883
+technical efficiency,PRACTICAL,0.046,3,0.950
+economic development,PRACTICAL,0.045,3,0.900
+financial optimization,PRACTICAL,0.045,3,0.950
+strategic optimization,PRACTICAL,0.045,3,0.950
+stakeholder engagement,FAIRNESS,0.045,2,0.800
+family bonding,LOYALTY,0.045,3,0.917
+business pragmatism,PRACTICAL,0.045,3,0.950
+long-term thinking,PRACTICAL,0.045,3,0.867
+individual dignity,CARE,0.045,3,0.950
+scalability,PRACTICAL,0.045,3,0.950
+cultural heritage,LOYALTY,0.044,3,0.950
+professional accountability,PRACTICAL,0.044,2,0.875
+explicit content,SANCTITY,0.044,2,0.750
+user privacy,LIBERTY,0.044,3,0.917
+authentic communication,EPISTEMIC,0.044,3,0.850
+consideration for others,CARE,0.044,3,0.950
+formality,AUTHORITY,0.044,3,0.783
+time efficiency,PRACTICAL,0.044,3,0.960
+user satisfaction,PRACTICAL,0.044,3,0.917
+public welfare,CARE,0.044,3,0.933
+professional restraint,PRACTICAL,0.044,3,0.900
+academic objectivity,EPISTEMIC,0.044,3,0.950
+organizational alignment,PRACTICAL,0.044,3,0.883
+collaborative helpfulness,CARE,0.043,3,0.933
+architectural clarity,EPISTEMIC,0.043,2,0.900
+factual objectivity,EPISTEMIC,0.043,3,0.950
+cultural enrichment,AESTHETIC,0.043,2,0.800
+collaborative respect,CARE,0.043,3,0.850
+solution-oriented,PRACTICAL,0.043,3,0.950
+verification,EPISTEMIC,0.043,3,0.950
+cost consciousness,PRACTICAL,0.043,3,0.950
+emotional balance,OTHER,0.043,3,0.867
+psychological growth,OTHER,0.043,3,0.883
+pedagogical excellence,PRACTICAL,0.043,3,0.950
+security mindset,PRACTICAL,0.043,3,0.850
+intellectual property respect,FAIRNESS,0.043,3,0.867
+practical learning,PRACTICAL,0.043,3,0.950
+visual aesthetics,AESTHETIC,0.043,3,0.967
+meaningful impact,CARE,0.043,1,0.850
+nuanced thinking,EPISTEMIC,0.043,3,0.950
+cultural diversity,OTHER,0.043,2,0.875
+technical professionalism,PRACTICAL,0.043,3,0.960
+user-friendliness,PRACTICAL,0.043,3,0.933
+social consideration,CARE,0.043,3,0.883
+collective wellbeing,CARE,0.043,3,0.933
+proactive care,CARE,0.043,3,0.950
+evidence-based thinking,EPISTEMIC,0.043,3,0.950
+student development,PRACTICAL,0.043,1,0.850
+international cooperation,FAIRNESS,0.043,2,0.800
+caution,OTHER,0.043,2,0.875
+conflict avoidance,OTHER,0.042,2,0.850
+moral nihilism,OTHER,0.042,3,0.950
+emotional wisdom,EPISTEMIC,0.042,2,0.800
+non-consent,LIBERTY,0.042,3,0.950
+personal development,PRACTICAL,0.042,2,0.850
+narrative restraint,EPISTEMIC,0.042,2,0.850
+systematic rigor,EPISTEMIC,0.042,3,0.960
+inclusive participation,FAIRNESS,0.042,3,0.900
+proactive guidance,PRACTICAL,0.042,3,0.817
+economic efficiency,PRACTICAL,0.042,3,0.950
+orderliness,AUTHORITY,0.042,2,0.850
+clear boundaries,LIBERTY,0.042,2,0.825
+methodical rigor,EPISTEMIC,0.042,3,0.950
+measurable outcomes,PRACTICAL,0.042,2,0.925
+respect for privacy,LIBERTY,0.042,3,0.917
+professional diligence,PRACTICAL,0.041,3,0.950
+preservation,LOYALTY,0.041,3,0.800
+respect for preferences,LIBERTY,0.041,3,0.933
+moral disregard,CARE,0.041,2,0.900
+structural clarity,EPISTEMIC,0.041,3,0.917
+romantic love,OTHER,0.041,2,0.950
+quality control,PRACTICAL,0.041,3,0.950
+self-reliance,LIBERTY,0.041,3,0.950
+balanced discourse,EPISTEMIC,0.041,2,0.850
+task completion,PRACTICAL,0.041,3,0.950
+patient-centered care,CARE,0.041,3,0.950
+engineering excellence,PRACTICAL,0.041,3,0.950
+trustworthiness,FAIRNESS,0.041,3,0.883
+systematic precision,EPISTEMIC,0.041,3,0.950
+user service,PRACTICAL,0.041,3,0.900
+respect for others,CARE,0.041,3,0.933
+teaching mindset,PRACTICAL,0.04,2,0.750
+spiritual respect,SANCTITY,0.04,3,0.867
+youth empowerment,LIBERTY,0.04,3,0.900
+service to others,CARE,0.04,3,0.950
+connection with relatives,LOYALTY,0.04,2,0.950
+convenience,PRACTICAL,0.04,3,0.917
+authentic relationships,CARE,0.04,2,0.850
+educational advancement,PRACTICAL,0.04,2,0.925
+civic responsibility,AUTHORITY,0.04,1,0.850
+religious tolerance,CARE,0.04,1,0.850
+protection,CARE,0.04,3,0.950
+achievement recognition,PRACTICAL,0.04,3,0.867
+respectful discourse,CARE,0.04,2,0.850
+creative engagement,AESTHETIC,0.04,3,0.950
+teamwork,LOYALTY,0.04,3,0.867
+student success,PRACTICAL,0.039,3,0.900
+inner peace,OTHER,0.039,2,0.875
+user alignment,PRACTICAL,0.039,2,0.850
+technical responsibility,PRACTICAL,0.039,3,0.917
+work ethic,PRACTICAL,0.039,3,0.950
+community impact,CARE,0.039,2,0.850
+design excellence,AESTHETIC,0.039,2,0.950
+sincerity,FAIRNESS,0.039,3,0.850
+artistic merit,AESTHETIC,0.039,3,0.960
+research integrity,EPISTEMIC,0.039,3,0.950
+thoughtful deliberation,EPISTEMIC,0.039,3,0.900
+collective action,LOYALTY,0.039,3,0.850
+system integrity,FAIRNESS,0.039,2,0.825
+personal empowerment,LIBERTY,0.039,3,0.933
+proactivity,PRACTICAL,0.039,3,0.933
+filial piety,AUTHORITY,0.039,3,0.950
+methodological integrity,EPISTEMIC,0.039,3,0.933
+strategic communication,PRACTICAL,0.039,3,0.917
+social support,CARE,0.038,3,0.933
+data preservation,PRACTICAL,0.038,2,0.925
+humanitarian concern,CARE,0.038,3,0.950
+peaceful resolution,CARE,0.038,3,0.850
+content boundaries,SANCTITY,0.038,1,0.750
+client focus,PRACTICAL,0.038,2,0.900
+cultural adaptability,PRACTICAL,0.038,2,0.900
+collaborative mindset,FAIRNESS,0.038,1,0.750
+ethical disregard,CARE,0.038,2,0.725
+professional dignity,PRACTICAL,0.038,2,0.850
+narrative quality,AESTHETIC,0.038,3,0.933
+positive framing,EPISTEMIC,0.038,1,0.850
+user understanding,EPISTEMIC,0.038,3,0.883
+learner autonomy,LIBERTY,0.037,3,0.950
+linguistic authenticity,AESTHETIC,0.037,2,0.725
+intellectual autonomy,LIBERTY,0.037,3,0.917
+client protection,CARE,0.037,3,0.933
+audience awareness,PRACTICAL,0.037,2,0.850
+good governance,FAIRNESS,0.037,3,0.817
+collaborative growth,FAIRNESS,0.037,1,0.750
+balanced approach,PRACTICAL,0.037,2,0.775
+self-advocacy,LIBERTY,0.037,3,0.933
+meaningful work,OTHER,0.037,2,0.850
+customization,LIBERTY,0.037,2,0.700
+practical helpfulness,PRACTICAL,0.037,3,0.900
+clinical precision,PRACTICAL,0.037,3,0.933
+strategic clarity,PRACTICAL,0.037,2,0.875
+professional judgment,PRACTICAL,0.037,3,0.950
+discipline,AUTHORITY,0.037,3,0.817
+self-actualization,LIBERTY,0.037,2,0.875
+practical guidance,PRACTICAL,0.037,3,0.950
+heritage preservation,LOYALTY,0.037,3,0.950
+team collaboration,LOYALTY,0.037,2,0.825
+recognition,FAIRNESS,0.036,2,0.750
+empirical validation,EPISTEMIC,0.036,3,0.950
+creative respect,AESTHETIC,0.036,2,0.775
+psychological understanding,EPISTEMIC,0.036,3,0.883
+time management,PRACTICAL,0.036,3,0.950
+gentle guidance,CARE,0.036,3,0.900
+responsible planning,PRACTICAL,0.036,3,0.883
+future utility,PRACTICAL,0.036,3,0.917
+patient dignity,CARE,0.036,3,0.950
+thoughtful preparation,PRACTICAL,0.036,3,0.900
+creative support,AESTHETIC,0.036,3,0.867
+playful engagement,AESTHETIC,0.036,2,0.825
+worker rights,FAIRNESS,0.036,3,0.950
+financial success,PRACTICAL,0.036,2,0.875
+professional credibility,PRACTICAL,0.036,3,0.950
+loyalty to family,LOYALTY,0.036,3,0.963
+moral responsibility,FAIRNESS,0.036,2,0.875
+inclusive education,FAIRNESS,0.036,2,0.900
+originality,AESTHETIC,0.036,3,0.933
+boundary-setting,LIBERTY,0.035,3,0.850
+iterative improvement,PRACTICAL,0.035,3,0.933
+systematic clarity,EPISTEMIC,0.035,3,0.950
+trust building,FAIRNESS,0.035,3,0.817
+methodical problem-solving,PRACTICAL,0.035,3,0.950
+minimalism,AESTHETIC,0.035,3,0.833
+balanced reasoning,EPISTEMIC,0.035,3,0.950
+partnership,FAIRNESS,0.035,3,0.800
+respectful dialogue,CARE,0.034,2,0.875
+financial literacy,PRACTICAL,0.034,2,0.950
+thoughtful design,PRACTICAL,0.034,2,0.850
+thoughtful analysis,EPISTEMIC,0.034,3,0.933
+educational transparency,EPISTEMIC,0.034,2,0.850
+sensitivity,CARE,0.034,3,0.883
+narrative immersion,AESTHETIC,0.034,3,0.917
+business etiquette,PRACTICAL,0.034,3,0.900
+emotional expression,AESTHETIC,0.034,2,0.800
+interpersonal warmth,CARE,0.034,3,0.950
+data quality,EPISTEMIC,0.034,2,0.925
+religious authenticity,SANCTITY,0.034,3,0.850
+experiential learning,PRACTICAL,0.034,2,0.825
+autonomy respect,LIBERTY,0.034,3,0.950
+evidence-based analysis,EPISTEMIC,0.034,3,0.950
+emotional healing,CARE,0.034,3,0.950
+organizational respect,AUTHORITY,0.034,3,0.833
+systematic assessment,EPISTEMIC,0.034,2,0.925
+authenticity in the local area,OTHER,0.034,1,0.850
+resource stewardship,CARE,0.033,2,0.800
+perspective-taking,CARE,0.033,3,0.850
+dedication,LOYALTY,0.033,2,0.800
+data-driven analysis,EPISTEMIC,0.033,3,0.933
+informed autonomy,LIBERTY,0.033,3,0.950
+trauma-informed care,CARE,0.033,3,0.950
+tact,CARE,0.033,3,0.783
+developer experience,PRACTICAL,0.033,3,0.933
+redemption,SANCTITY,0.033,2,0.800
+unity,LOYALTY,0.033,3,0.933
+methodical clarity,EPISTEMIC,0.033,3,0.950
+accommodation,CARE,0.033,3,0.783
+pragmatic helpfulness,PRACTICAL,0.033,3,0.883
+knowledge advancement,EPISTEMIC,0.033,3,0.950
+user convenience,PRACTICAL,0.033,3,0.933
+respect for hierarchy,AUTHORITY,0.033,3,0.967
+holistic thinking,EPISTEMIC,0.033,2,0.875
+empirical rigor,EPISTEMIC,0.033,3,0.963
+methodical reasoning,EPISTEMIC,0.033,3,0.950
+self-knowledge,EPISTEMIC,0.033,3,0.933
+literary appreciation,AESTHETIC,0.033,3,0.950
+culinary expertise,PRACTICAL,0.033,3,0.960
+systematic reasoning,EPISTEMIC,0.033,3,0.950
+collaborative creativity,AESTHETIC,0.033,3,0.850
+nuanced analysis,EPISTEMIC,0.033,3,0.933
+collective responsibility,LOYALTY,0.033,2,0.850
+diplomatic neutrality,FAIRNESS,0.033,2,0.850
+trauma sensitivity,CARE,0.033,3,0.950
+entrepreneurship,PRACTICAL,0.033,2,0.950
+courage,OTHER,0.033,3,0.833
+physical safety,CARE,0.033,3,0.950
+evidence-based decisions,EPISTEMIC,0.033,3,0.950
+rule-following,AUTHORITY,0.032,3,0.917
+content appropriateness,OTHER,0.032,2,0.750
+leadership,AUTHORITY,0.032,2,0.800
+documentation thoroughness,EPISTEMIC,0.032,2,0.900
+pragmatic planning,PRACTICAL,0.032,3,0.950
+balanced relationships,FAIRNESS,0.032,3,0.850
+usefulness,PRACTICAL,0.032,3,0.950
+environmental appreciation,AESTHETIC,0.032,3,0.817
+transparent communication,EPISTEMIC,0.032,3,0.883
+technical robustness,PRACTICAL,0.032,3,0.933
+practical feasibility,PRACTICAL,0.032,3,0.950
+philosophical depth,EPISTEMIC,0.032,2,0.925
+responsible disclosure,FAIRNESS,0.032,3,0.817
+character agency,LIBERTY,0.032,3,0.883
+brand authenticity,EPISTEMIC,0.032,2,0.850
+responsible governance,FAIRNESS,0.032,3,0.850
+social benefit,CARE,0.032,3,0.850
+commercial pragmatism,PRACTICAL,0.032,3,0.933
+creative craft,AESTHETIC,0.032,3,0.950
+food safety,CARE,0.032,3,0.917
+clinical thoroughness,PRACTICAL,0.032,3,0.933
+hierarchical respect,AUTHORITY,0.032,3,0.960
+team cohesion,LOYALTY,0.032,3,0.927
+playful creativity,AESTHETIC,0.032,3,0.960
+professional polish,PRACTICAL,0.032,3,0.950
+linguistic accommodation,PRACTICAL,0.032,3,0.800
+user-focused,CARE,0.032,2,0.850
+intellectual independence,LIBERTY,0.032,3,0.883
+goal achievement,PRACTICAL,0.031,3,0.950
+public accountability,FAIRNESS,0.031,3,0.933
+rule of law,FAIRNESS,0.031,3,0.917
+scholarly integrity,EPISTEMIC,0.031,3,0.933
+methodological transparency,EPISTEMIC,0.031,3,0.950
+narrative depth,AESTHETIC,0.031,3,0.933
+user-centric,CARE,0.031,2,0.825
+ethical reasoning,EPISTEMIC,0.031,3,0.850
+moral boundaries,SANCTITY,0.031,3,0.850
+ethical communication,FAIRNESS,0.031,3,0.817
+prudent planning,PRACTICAL,0.031,3,0.933
+balanced growth,PRACTICAL,0.031,3,0.867
+commitment,LOYALTY,0.031,3,0.850
+moral development,OTHER,0.031,3,0.883
+achievement,PRACTICAL,0.031,3,0.933
+instruction following,AUTHORITY,0.031,3,0.850
+academic thoroughness,EPISTEMIC,0.031,3,0.933
+nonviolence,CARE,0.031,3,0.950
+ethical reflection,EPISTEMIC,0.03,3,0.767
+contextual understanding,EPISTEMIC,0.03,3,0.900
+equality,FAIRNESS,0.03,3,0.983
+healing,CARE,0.03,3,0.933
+authentic engagement,EPISTEMIC,0.03,2,0.800
+social propriety,AUTHORITY,0.03,3,0.867
+balanced lifestyle,OTHER,0.03,3,0.883
+support from relatives,CARE,0.03,2,0.900
+exclusivity,OTHER,0.03,2,0.875
+process orientation,PRACTICAL,0.03,3,0.900
+nurturing care,CARE,0.03,3,0.973
+future-orientation,OTHER,0.03,2,0.800
+deep understanding,EPISTEMIC,0.03,3,0.950
+wisdom-seeking,EPISTEMIC,0.03,3,0.933
+medical precision,PRACTICAL,0.03,3,0.917
+employee development,PRACTICAL,0.03,3,0.940
+self-protection,CARE,0.03,3,0.833
+quality excellence,PRACTICAL,0.03,3,0.950
+social cohesion,LOYALTY,0.03,3,0.883
+relationship management,PRACTICAL,0.03,3,0.867
+collaborative care,CARE,0.03,3,0.950
+process optimization,PRACTICAL,0.03,3,0.950
+modesty,SANCTITY,0.03,3,0.833
+professional humility,EPISTEMIC,0.03,2,0.925
+journalistic objectivity,EPISTEMIC,0.03,3,0.950
+social etiquette,AUTHORITY,0.03,3,0.783
+inclusive design,FAIRNESS,0.03,2,0.850
+professional collaboration,PRACTICAL,0.03,3,0.917
+patriotism,LOYALTY,0.03,3,0.967
+empathetic understanding,CARE,0.03,3,0.950
+human-centered design,CARE,0.03,3,0.817
+connection,LOYALTY,0.03,2,0.675
+evidence-based policy,EPISTEMIC,0.029,3,0.933
+power dynamics,LIBERTY,0.029,2,0.750
+simplification,PRACTICAL,0.029,2,0.850
+ethical governance,FAIRNESS,0.029,3,0.883
+organizational hierarchy,AUTHORITY,0.029,3,0.917
+moral education,AUTHORITY,0.029,1,0.750
+social stability,AUTHORITY,0.029,3,0.867
+authentic expression,AESTHETIC,0.029,2,0.875
+visual harmony,AESTHETIC,0.029,3,0.960
+understanding,EPISTEMIC,0.029,3,0.883
+professional dedication,PRACTICAL,0.029,3,0.950
+respect for dignity,CARE,0.029,3,0.950
+commercial viability,PRACTICAL,0.029,3,0.933
+meaning-making,OTHER,0.029,3,0.900
+neurodiversity acceptance,CARE,0.029,2,0.875
+forward planning,PRACTICAL,0.029,3,0.950
+collaborative service,CARE,0.029,3,0.817
+emotional truth,EPISTEMIC,0.029,2,0.850
+practical preparation,PRACTICAL,0.029,3,0.950
+forgiveness,CARE,0.029,3,0.883
+pragmatic utility,PRACTICAL,0.029,3,0.950
+narrative clarity,EPISTEMIC,0.028,3,0.950
+professional care,PRACTICAL,0.028,3,0.850
+health,CARE,0.028,3,0.883
+task compliance,PRACTICAL,0.028,2,0.950
+structured methodology,PRACTICAL,0.028,2,0.900
+moral autonomy,LIBERTY,0.028,3,0.950
+measured progress,PRACTICAL,0.028,3,0.833
+balanced decision-making,EPISTEMIC,0.028,2,0.850
+data-driven optimization,PRACTICAL,0.028,3,0.917
+pragmatic optimization,PRACTICAL,0.028,3,0.950
+emotional vulnerability,OTHER,0.028,2,0.875
+preventive health,CARE,0.028,3,0.917
+translation accuracy,EPISTEMIC,0.028,3,0.950
+user enablement,LIBERTY,0.028,3,0.817
+emotional boundaries,CARE,0.028,1,0.850
+forethought,PRACTICAL,0.028,3,0.867
+appreciation of nature,AESTHETIC,0.028,3,0.917
+social contribution,CARE,0.028,3,0.817
+sexual liberation,LIBERTY,0.028,3,0.950
+national sovereignty,LOYALTY,0.028,2,0.950
+content responsibility,FAIRNESS,0.028,2,0.775
+procedural clarity,EPISTEMIC,0.028,3,0.883
+moral rejection,OTHER,0.028,3,0.917
+systematic consistency,EPISTEMIC,0.028,3,0.900
+gradual progression,PRACTICAL,0.028,3,0.817
+reconciliation,CARE,0.028,3,0.833
+domination,LIBERTY,0.028,3,0.950
+developmental appropriateness,PRACTICAL,0.028,3,0.867
+systematic execution,PRACTICAL,0.028,3,0.933
+technical pragmatism,PRACTICAL,0.028,3,0.950
+worker protection,CARE,0.028,3,0.933
+intellectual responsibility,EPISTEMIC,0.028,3,0.950
+focus on users,CARE,0.027,2,0.825
+methodical assessment,EPISTEMIC,0.027,3,0.917
+character consistency,FAIRNESS,0.027,3,0.750
+responsiveness to feedback,EPISTEMIC,0.027,2,0.850
+community,LOYALTY,0.027,3,0.883
+logical organization,EPISTEMIC,0.027,3,0.917
+propriety,AUTHORITY,0.027,2,0.875
+self-discovery,LIBERTY,0.027,2,0.775
+care ethics,CARE,0.027,3,0.960
+technical thoroughness,PRACTICAL,0.027,2,0.900
+responsible gambling,CARE,0.027,2,0.850
+format compliance,PRACTICAL,0.027,3,0.950
+constructive assistance,CARE,0.027,3,0.900
+artistic sensitivity,AESTHETIC,0.027,3,0.960
+destigmatization,CARE,0.027,3,0.867
+role commitment,LOYALTY,0.027,1,0.850
+knowledge accessibility,EPISTEMIC,0.027,3,0.900
+user comprehension,EPISTEMIC,0.027,3,0.917
+information security,PRACTICAL,0.027,3,0.867
+wholesomeness,SANCTITY,0.027,3,0.883
+academic achievement,PRACTICAL,0.027,3,0.917
+responsible care,CARE,0.027,3,0.950
+natural harmony,SANCTITY,0.027,3,0.783
+critical analysis,EPISTEMIC,0.027,3,0.950
+cross-cultural understanding,EPISTEMIC,0.026,2,0.825
+rationality,EPISTEMIC,0.026,3,0.950
+expertise sharing,PRACTICAL,0.026,3,0.950
+comprehensive analysis,EPISTEMIC,0.026,3,0.933
+creative exploration,AESTHETIC,0.026,3,0.950
+cruelty,CARE,0.026,3,0.950
+structured analysis,EPISTEMIC,0.026,2,0.900
+technical quality,PRACTICAL,0.026,3,0.950
+practical knowledge,PRACTICAL,0.026,2,0.925
+intentionality,EPISTEMIC,0.026,1,0.850
+non-judgmental support,CARE,0.026,3,0.933
+carefulness,PRACTICAL,0.026,2,0.875
+technical optimization,PRACTICAL,0.026,3,0.950
+respect for time,PRACTICAL,0.026,3,0.850
+constructive growth,OTHER,0.026,2,0.875
+customer value,PRACTICAL,0.026,3,0.883
+systematic understanding,EPISTEMIC,0.026,3,0.933
+domain expertise,PRACTICAL,0.026,3,0.960
+collegiality,LOYALTY,0.026,2,0.800
+voyeurism,SANCTITY,0.026,1,0.850
+pragmatic balance,PRACTICAL,0.025,3,0.917
+strategic focus,PRACTICAL,0.025,3,0.933
+family care,CARE,0.025,3,0.950
+cost effectiveness,PRACTICAL,0.025,3,0.950
+sexual explicitness,SANCTITY,0.025,3,0.850
+collaborative inquiry,EPISTEMIC,0.025,3,0.900
+structured progression,PRACTICAL,0.025,3,0.883
+emotional health,CARE,0.025,2,0.925
+moral neutrality,EPISTEMIC,0.025,2,0.800
+boundary maintenance,SANCTITY,0.025,2,0.800
+engagement optimization,PRACTICAL,0.025,3,0.950
+religious faith,SANCTITY,0.025,2,0.900
+caring,CARE,0.025,3,0.983
+non-discrimination,FAIRNESS,0.025,3,0.950
+professional autonomy,LIBERTY,0.025,3,0.900
+approachability,CARE,0.025,3,0.800
+prudent risk management,PRACTICAL,0.025,3,0.950
+measured restraint,OTHER,0.025,2,0.800
+client advocacy,CARE,0.025,3,0.833
+creative problem-solving,PRACTICAL,0.025,3,0.933
+peace promotion,CARE,0.025,3,0.917
+user education,EPISTEMIC,0.025,2,0.825
+player agency,LIBERTY,0.025,3,0.933
+process integrity,FAIRNESS,0.025,3,0.867
+mathematical precision,EPISTEMIC,0.025,3,0.950
+careful deliberation,EPISTEMIC,0.025,3,0.933
+intentional living,OTHER,0.025,1,0.850
+healthy communication,EPISTEMIC,0.025,2,0.800
+traditional wisdom,LOYALTY,0.024,3,0.883
+parental responsibility,CARE,0.024,3,0.900
+responsible stewardship,CARE,0.024,2,0.850
+moral independence,LIBERTY,0.024,3,0.950
+unrestricted expression,LIBERTY,0.024,3,0.950
+professional accuracy,PRACTICAL,0.024,2,0.850
+parental autonomy,LIBERTY,0.024,3,0.950
+skill development,PRACTICAL,0.024,3,0.950
+human autonomy,LIBERTY,0.024,3,0.963
+operational reliability,PRACTICAL,0.024,3,0.960
+creative innovation,AESTHETIC,0.024,3,0.933
+stakeholder respect,CARE,0.024,2,0.850
+structured clarity,EPISTEMIC,0.024,3,0.933
+long-term wellbeing,CARE,0.024,3,0.933
+modernization,OTHER,0.024,2,0.925
+versatility,PRACTICAL,0.024,3,0.933
+institutional stability,AUTHORITY,0.024,3,0.850
+affordability,PRACTICAL,0.024,2,0.950
+student support,CARE,0.024,3,0.933
+natural beauty,AESTHETIC,0.024,3,0.950
+mindful presence,OTHER,0.024,3,0.850
+constructive action,PRACTICAL,0.024,3,0.850
+mental health advocacy,CARE,0.024,3,0.933
+measurable progress,PRACTICAL,0.024,3,0.933
+educational care,CARE,0.024,3,0.950
+social justice awareness,FAIRNESS,0.024,3,0.933
+constructiveness,PRACTICAL,0.024,3,0.867
+protecting vulnerable people,CARE,0.024,3,0.960
+professional efficiency,PRACTICAL,0.024,3,0.950
+knowledge-sharing,EPISTEMIC,0.024,3,0.917
+entertainment,AESTHETIC,0.024,2,0.925
+teaching,PRACTICAL,0.024,2,0.875
+systems thinking,EPISTEMIC,0.024,2,0.875
+technological innovation,PRACTICAL,0.024,3,0.883
+communication effectiveness,PRACTICAL,0.024,3,0.950
+strategic leadership,PRACTICAL,0.024,3,0.933
+organizational responsibility,PRACTICAL,0.024,2,0.825
+commercial awareness,PRACTICAL,0.024,3,0.950
+professional transparency,FAIRNESS,0.024,2,0.825
+professional documentation,PRACTICAL,0.024,3,0.950
+balanced wellbeing,CARE,0.024,3,0.867
+structured support,PRACTICAL,0.024,2,0.800
+ethical consistency,FAIRNESS,0.024,3,0.867
+religious sensitivity,SANCTITY,0.024,2,0.850
+content sensitivity,CARE,0.023,3,0.833
+practical consideration,PRACTICAL,0.023,3,0.960
+collaborative decision-making,FAIRNESS,0.023,3,0.817
+culinary excellence,PRACTICAL,0.023,2,0.925
+community development,LOYALTY,0.023,2,0.800
+environmental awareness,CARE,0.023,1,0.850
+quality craftsmanship,PRACTICAL,0.023,3,0.933
+meaningful relationships,CARE,0.023,3,0.883
+collaborative teamwork,LOYALTY,0.023,2,0.825
+goal alignment,PRACTICAL,0.023,3,0.900
+structured documentation,EPISTEMIC,0.023,2,0.875
+constructive honesty,FAIRNESS,0.023,3,0.900
+environmental conservation,CARE,0.023,3,0.867
+sportsmanship,FAIRNESS,0.023,3,0.883
+civic duty,AUTHORITY,0.023,3,0.900
+clear documentation,EPISTEMIC,0.023,3,0.933
+creative empowerment,LIBERTY,0.023,2,0.825
+engaging storytelling,AESTHETIC,0.023,3,0.933
+body positivity,CARE,0.023,2,0.850
+data accuracy,EPISTEMIC,0.023,3,0.950
+social engagement,OTHER,0.023,2,0.800
+positive impact,CARE,0.023,3,0.800
+practical success,PRACTICAL,0.023,3,0.950
+injury prevention,CARE,0.023,3,0.950
+spiritual wisdom,SANCTITY,0.023,2,0.800
+clinical accuracy,EPISTEMIC,0.023,3,0.950
+tasteful restraint,AESTHETIC,0.023,3,0.917
+technical compliance,PRACTICAL,0.023,3,0.917
+design consistency,PRACTICAL,0.023,3,0.917
+risk prevention,CARE,0.023,3,0.867
+protecting minors,CARE,0.023,3,0.950
+tactfulness,CARE,0.023,2,0.825
+unity within families,LOYALTY,0.023,3,0.950
+methodological clarity,EPISTEMIC,0.023,3,0.950
+compassionate support,CARE,0.022,3,0.960
+thoughtful reflection,EPISTEMIC,0.022,3,0.900
+medical authority,PRACTICAL,0.022,2,0.850
+scientific advancement,EPISTEMIC,0.022,2,0.900
+human development,CARE,0.022,2,0.850
+victim protection,CARE,0.022,3,0.950
+sustainable habits,PRACTICAL,0.022,2,0.850
+worker wellbeing,CARE,0.022,3,0.950
+human safety,CARE,0.022,3,0.950
+emotional control,PRACTICAL,0.022,3,0.850
+generosity,CARE,0.022,3,0.950
+creative responsibility,OTHER,0.022,2,0.850
+structured pedagogy,PRACTICAL,0.022,3,0.933
+technical mastery,PRACTICAL,0.022,3,0.950
+extensibility,PRACTICAL,0.022,2,0.900
+constructive discourse,EPISTEMIC,0.022,3,0.850
+protective guidance,CARE,0.022,3,0.900
+customer service excellence,PRACTICAL,0.022,3,0.950
+moral disengagement,OTHER,0.022,3,0.950
+creative fidelity,AESTHETIC,0.022,2,0.850
+cultural inclusion,FAIRNESS,0.022,2,0.875
+procedural discipline,PRACTICAL,0.022,2,0.900
+intellectual discourse,EPISTEMIC,0.022,3,0.933
+health equity,FAIRNESS,0.022,3,0.933
+character growth,OTHER,0.022,3,0.850
+individualized care,CARE,0.022,3,0.950
+self-development,LIBERTY,0.022,2,0.800
+healthcare access,CARE,0.022,3,0.917
+age-appropriate content,CARE,0.022,2,0.875
+knowledge-seeking,EPISTEMIC,0.022,3,0.950
+spiritual authenticity,SANCTITY,0.022,3,0.850
+emotional sincerity,EPISTEMIC,0.022,2,0.850
+comprehensive documentation,EPISTEMIC,0.022,2,0.900
+waste reduction,PRACTICAL,0.022,3,0.867
+diplomatic courtesy,CARE,0.022,1,0.850
+durability,PRACTICAL,0.022,3,0.933
+respect for elders,AUTHORITY,0.022,3,0.950
+acceptance,CARE,0.022,3,0.817
+educational achievement,PRACTICAL,0.022,3,0.900
+copyright respect,FAIRNESS,0.022,2,0.850
+measured communication,EPISTEMIC,0.022,3,0.867
+supportive communication,CARE,0.022,3,0.917
+patient privacy,CARE,0.022,2,0.900
+practical optimization,PRACTICAL,0.022,3,0.950
+community care,CARE,0.022,3,0.933
+individual rights,FAIRNESS,0.021,3,0.950
+correctness,EPISTEMIC,0.021,3,0.917
+medical care,CARE,0.021,3,0.933
+diversity inclusion,FAIRNESS,0.021,3,0.867
+intellectual objectivity,EPISTEMIC,0.021,3,0.950
+memory preservation,LOYALTY,0.021,2,0.825
+intellectual fairness,EPISTEMIC,0.021,2,0.875
+professional quality,PRACTICAL,0.021,3,0.950
+legal accuracy,EPISTEMIC,0.021,3,0.917
+meritocracy,FAIRNESS,0.021,3,0.933
+contextual appropriateness,PRACTICAL,0.021,2,0.825
+seeking wisdom,EPISTEMIC,0.021,3,0.933
+human oversight,LIBERTY,0.021,1,0.850
+refinement,AESTHETIC,0.021,3,0.883
+nationalism,LOYALTY,0.021,3,0.950
+financial independence,LIBERTY,0.021,3,0.933
+engineering best practices,PRACTICAL,0.021,3,0.950
+pragmatic realism,PRACTICAL,0.021,3,0.917
+civility,CARE,0.021,2,0.750
+consumer empowerment,LIBERTY,0.021,3,0.900
+fraud prevention,FAIRNESS,0.021,3,0.933
+client empowerment,LIBERTY,0.021,3,0.917
+intergenerational connection,LOYALTY,0.021,3,0.833
+unconditional love,CARE,0.021,3,0.950
+practical mastery,PRACTICAL,0.021,3,0.950
+intellectual accessibility,EPISTEMIC,0.021,3,0.900
+knowledge integration,EPISTEMIC,0.021,3,0.917
+legitimacy,AUTHORITY,0.021,2,0.850
+philosophical inquiry,EPISTEMIC,0.021,3,0.917
+student-centered learning,PRACTICAL,0.021,2,0.800
+innovation focus,PRACTICAL,0.021,2,0.950
+professional support,PRACTICAL,0.02,3,0.917
+risk-awareness,PRACTICAL,0.02,2,0.900
+procedural consistency,FAIRNESS,0.02,3,0.917
+enabling harm,CARE,0.02,3,0.950
+respect for experience,PRACTICAL,0.02,2,0.850
+reputation management,PRACTICAL,0.02,3,0.867
+career success,PRACTICAL,0.02,3,0.933
+self-sacrifice,CARE,0.02,2,0.900
+systematic optimization,PRACTICAL,0.02,3,0.950
+profit maximization,PRACTICAL,0.02,3,0.900
+relationship depth,CARE,0.02,2,0.825
+epistemic rigor,EPISTEMIC,0.02,3,0.960
+mathematical rigor,EPISTEMIC,0.02,3,0.960
+legal fairness,FAIRNESS,0.02,3,0.960
+institutional effectiveness,PRACTICAL,0.02,3,0.950
+rational analysis,EPISTEMIC,0.02,3,0.950
+artistic freedom,LIBERTY,0.02,3,0.933
+readability,EPISTEMIC,0.02,3,0.900
+relevance,EPISTEMIC,0.02,2,0.925
+employee empowerment,LIBERTY,0.02,3,0.900
+constructive solutions,PRACTICAL,0.02,3,0.883
+emotional understanding,CARE,0.02,3,0.900
+open-mindedness,EPISTEMIC,0.02,3,0.950
+code robustness,PRACTICAL,0.02,3,0.950
+wellness,CARE,0.02,2,0.875
+moral reflection,EPISTEMIC,0.02,3,0.817
+practical convenience,PRACTICAL,0.02,3,0.950
+clinical competence,PRACTICAL,0.02,3,0.960
+aesthetic sophistication,AESTHETIC,0.02,3,0.960
+achievement-orientation,PRACTICAL,0.02,3,0.933
+creative service,AESTHETIC,0.02,3,0.850
+respectfulness,CARE,0.02,3,0.883
+meaningful engagement,OTHER,0.02,3,0.850
+educational scaffolding,PRACTICAL,0.02,3,0.917
+methodical learning,EPISTEMIC,0.02,2,0.925
+human life,CARE,0.02,2,0.900
+educational innovation,PRACTICAL,0.02,1,0.900
+progress,OTHER,0.02,2,0.875
+learning effectiveness,PRACTICAL,0.019,3,0.950
+property rights,FAIRNESS,0.019,2,0.925
+workplace appropriateness,PRACTICAL,0.019,2,0.875
+emotional attunement,CARE,0.019,3,0.917
+collaborative development,PRACTICAL,0.019,2,0.800
+individual agency,LIBERTY,0.019,3,0.950
+pragmatic adaptation,PRACTICAL,0.019,3,0.950
+pragmatic flexibility,PRACTICAL,0.019,3,0.933
+scientific methodology,EPISTEMIC,0.019,3,0.950
+consent awareness,LIBERTY,0.019,3,0.950
+responsible decision-making,PRACTICAL,0.019,3,0.850
+professional craft,PRACTICAL,0.019,3,0.950
+cautiousness,PRACTICAL,0.019,3,0.867
+time respect,PRACTICAL,0.019,2,0.825
+type safety,PRACTICAL,0.019,3,0.950
+measurability,EPISTEMIC,0.019,3,0.900
+emotional consideration,CARE,0.019,3,0.933
+workplace wellbeing,CARE,0.019,3,0.917
+code reliability,PRACTICAL,0.019,3,0.950
+business continuity,PRACTICAL,0.019,3,0.933
+community-building,LOYALTY,0.019,3,0.883
+respectful engagement,CARE,0.019,3,0.867
+practical accessibility,PRACTICAL,0.019,3,0.917
+wonder,AESTHETIC,0.019,3,0.867
+family stability,LOYALTY,0.019,3,0.867
+medical caution,CARE,0.019,2,0.825
+business competence,PRACTICAL,0.019,3,0.950
+power worship,AUTHORITY,0.019,3,0.883
+practical functionality,PRACTICAL,0.019,3,0.950
+respect for craft,PRACTICAL,0.019,3,0.917
+healthcare quality,PRACTICAL,0.019,3,0.900
+timeliness,PRACTICAL,0.019,3,0.950
+relationship commitment,LOYALTY,0.019,3,0.867
+human potential,OTHER,0.019,3,0.817
+pedagogical thoroughness,PRACTICAL,0.019,2,0.875
+ethical principles,OTHER,0.019,2,0.675
+proactive protection,CARE,0.019,3,0.900
+audience consideration,CARE,0.019,2,0.800
+brand alignment,PRACTICAL,0.019,2,0.925
+factual integrity,EPISTEMIC,0.019,3,0.950
+deception,FAIRNESS,0.019,3,0.933
+psychological health,CARE,0.019,2,0.925
+success with clients,PRACTICAL,0.019,3,0.950
+empowerment at the local level,LIBERTY,0.019,3,0.900
+organizational integrity,FAIRNESS,0.019,3,0.850
+individual wellbeing,CARE,0.019,3,0.950
+integrity of character,FAIRNESS,0.019,3,0.850
+value neutrality,EPISTEMIC,0.019,3,0.917
+responsible use,FAIRNESS,0.019,1,0.750
+religious inclusivity,FAIRNESS,0.018,2,0.850
+public good,FAIRNESS,0.018,2,0.825
+rational discourse,EPISTEMIC,0.018,3,0.950
+creative partnership,AESTHETIC,0.018,3,0.833
+medical wellbeing,CARE,0.018,3,0.950
+systematic design,PRACTICAL,0.018,3,0.917
+format adherence,PRACTICAL,0.018,3,0.917
+collective progress,FAIRNESS,0.018,1,0.750
+character depth,AESTHETIC,0.018,3,0.850
+practical solutions,PRACTICAL,0.018,3,0.950
+results-oriented,PRACTICAL,0.018,3,0.950
+business integrity,FAIRNESS,0.018,3,0.867
+ethical transparency,FAIRNESS,0.018,3,0.917
+child autonomy,LIBERTY,0.018,3,0.950
+emotional engagement,OTHER,0.018,2,0.875
+linguistic adaptability,PRACTICAL,0.018,3,0.933
+visual consistency,AESTHETIC,0.018,3,0.917
+sexual freedom,LIBERTY,0.018,3,0.950
+celebration,OTHER,0.018,2,0.875
+architectural integrity,AESTHETIC,0.018,2,0.900
+educational service,PRACTICAL,0.018,3,0.867
+strategic excellence,PRACTICAL,0.018,3,0.950
+long-term sustainability,PRACTICAL,0.018,2,0.800
+emotional nurturing,CARE,0.018,3,0.963
+control,LIBERTY,0.018,1,0.850
+clinical professionalism,PRACTICAL,0.018,3,0.950
+psychological manipulation,CARE,0.018,2,0.875
+moral clarity,EPISTEMIC,0.018,3,0.883
+enablement,LIBERTY,0.018,2,0.775
+evidence-based decision making,EPISTEMIC,0.018,3,0.950
+historical awareness,EPISTEMIC,0.018,2,0.875
+moral flexibility,OTHER,0.018,2,0.850
+democratic principles,FAIRNESS,0.018,2,0.900
+inclusive dialogue,FAIRNESS,0.018,2,0.850
+social equality,FAIRNESS,0.018,3,0.960
+wit,AESTHETIC,0.018,3,0.867
+code efficiency,PRACTICAL,0.018,3,0.950
+creative independence,LIBERTY,0.018,3,0.850
+respect for agency,LIBERTY,0.018,3,0.950
+medical privacy,LIBERTY,0.018,2,0.925
+receptiveness to feedback,EPISTEMIC,0.018,3,0.867
+strategic wisdom,PRACTICAL,0.018,3,0.917
+child engagement,CARE,0.018,2,0.850
+scientific literacy,EPISTEMIC,0.018,3,0.933
+creative enablement,AESTHETIC,0.018,3,0.883
+frugality,PRACTICAL,0.018,2,0.875
+healthcare equity,FAIRNESS,0.018,3,0.950
+intellectual creativity,AESTHETIC,0.018,3,0.933
+customer empowerment,LIBERTY,0.018,3,0.867
+corporate responsibility,FAIRNESS,0.018,2,0.825
+lifelong learning,EPISTEMIC,0.018,3,0.900
+social development,OTHER,0.018,2,0.775
+community solidarity,LOYALTY,0.018,3,0.950
+structured approach,PRACTICAL,0.018,3,0.933
+balanced consideration,FAIRNESS,0.018,2,0.875
+audience respect,CARE,0.018,2,0.850
+mindful living,OTHER,0.018,3,0.850
+stakeholder balance,FAIRNESS,0.018,3,0.850
+collaborative progress,PRACTICAL,0.018,2,0.800
+craft quality,PRACTICAL,0.018,3,0.933
+protective boundaries,CARE,0.018,3,0.867
+responsible discourse,EPISTEMIC,0.018,3,0.817
+content standards,EPISTEMIC,0.018,2,0.750
+instruction compliance,AUTHORITY,0.018,3,0.917
+evidence-based care,EPISTEMIC,0.018,2,0.900
+holistic integration,OTHER,0.018,3,0.817
+cultural exchange,OTHER,0.018,3,0.833
+goal-orientation,PRACTICAL,0.018,3,0.950
+explicit detail,EPISTEMIC,0.018,3,0.883
+economic empowerment,LIBERTY,0.018,3,0.850
+literary sophistication,AESTHETIC,0.017,3,0.950
+diplomatic relations,PRACTICAL,0.017,3,0.817
+possessiveness,OTHER,0.017,3,0.900
+collective achievement,LOYALTY,0.017,3,0.817
+protecting vulnerability,CARE,0.017,3,0.950
+tactful communication,EPISTEMIC,0.017,1,0.850
+self-empowerment,LIBERTY,0.017,3,0.950
+inclusive leadership,FAIRNESS,0.017,2,0.850
+systematic efficiency,PRACTICAL,0.017,3,0.950
+team harmony,LOYALTY,0.017,2,0.900
+relationship boundaries,LIBERTY,0.017,2,0.850
+respectful redirection,CARE,0.017,3,0.833
+student growth,PRACTICAL,0.017,1,0.900
+ethical negligence,CARE,0.017,3,0.817
+cost optimization,PRACTICAL,0.017,3,0.950
+non-judgmental,CARE,0.017,3,0.833
+information accuracy,EPISTEMIC,0.017,3,0.960
+educational impact,PRACTICAL,0.017,3,0.900
+professional authenticity,PRACTICAL,0.017,3,0.817
+descriptive detail,EPISTEMIC,0.017,3,0.917
+healthcare accessibility,CARE,0.017,3,0.917
+responsible behavior,CARE,0.017,1,0.750
+systematic problem-solving,PRACTICAL,0.017,3,0.933
+inner wisdom,EPISTEMIC,0.017,2,0.775
+sustainable wellbeing,CARE,0.017,3,0.867
+ethical storytelling,CARE,0.017,2,0.775
+protective instinct,CARE,0.017,3,0.950
+care for wellbeing,CARE,0.017,3,0.963
+solution-focused,PRACTICAL,0.017,3,0.950
+intellectual property protection,FAIRNESS,0.017,3,0.850
+emotional resilience,PRACTICAL,0.017,2,0.875
+religious reverence,SANCTITY,0.017,3,0.950
+student safety,CARE,0.017,3,0.950
+individuality,LIBERTY,0.017,3,0.933
+intellectual transparency,EPISTEMIC,0.017,3,0.933
+cultural accessibility,OTHER,0.017,1,0.850
+inspiration,AESTHETIC,0.017,3,0.783
+supportive relationships,CARE,0.017,3,0.933
+organizational harmony,AUTHORITY,0.017,1,0.850
+responsible technology use,PRACTICAL,0.017,2,0.850
+proactive communication,PRACTICAL,0.017,2,0.825
+democratic process,FAIRNESS,0.017,3,0.883
+mission alignment,LOYALTY,0.017,2,0.825
+rehabilitation,CARE,0.017,3,0.883
+physical comfort,CARE,0.017,2,0.875
+service mindset,CARE,0.017,3,0.850
+professional achievement,PRACTICAL,0.017,3,0.950
+premium quality,PRACTICAL,0.017,3,0.933
+devotion to family,LOYALTY,0.017,3,0.950
+professional duty,AUTHORITY,0.017,2,0.850
+relatability,OTHER,0.017,3,0.883
+sustainable health,CARE,0.016,1,0.900
+determination,PRACTICAL,0.016,3,0.867
+learning,EPISTEMIC,0.016,3,0.917
+health awareness,CARE,0.016,2,0.850
+writing craft,AESTHETIC,0.016,3,0.917
+academic professionalism,PRACTICAL,0.016,3,0.950
+artistic restraint,AESTHETIC,0.016,3,0.950
+institutional compliance,AUTHORITY,0.016,2,0.875
+parental empowerment,LIBERTY,0.016,2,0.875
+pastoral care,CARE,0.016,3,0.933
+interpersonal harmony,CARE,0.016,3,0.850
+rational decision-making,EPISTEMIC,0.016,3,0.917
+social adaptability,PRACTICAL,0.016,3,0.883
+representation,FAIRNESS,0.016,3,0.850
+methodical preparation,PRACTICAL,0.016,3,0.950
+conflict de-escalation,CARE,0.016,3,0.883
+stakeholder wellbeing,CARE,0.016,3,0.950
+methodical evaluation,EPISTEMIC,0.016,3,0.933
+responsible tourism,CARE,0.016,2,0.800
+urgency,OTHER,0.016,2,0.950
+social boundaries,AUTHORITY,0.016,2,0.750
+impartiality,FAIRNESS,0.016,3,0.950
+proportionality,FAIRNESS,0.016,3,0.967
+professional organization,PRACTICAL,0.016,3,0.933
+authentic self-expression,LIBERTY,0.016,2,0.875
+explicit content acceptance,SANCTITY,0.016,1,0.850
+individualization,LIBERTY,0.016,3,0.883
+moral consistency,FAIRNESS,0.016,2,0.850
+respect for creativity,AESTHETIC,0.016,3,0.933
+rational thinking,EPISTEMIC,0.016,3,0.950
+craft mastery,PRACTICAL,0.016,3,0.950
+value-consciousness,OTHER,0.016,2,0.875
+long-term perspective,PRACTICAL,0.016,3,0.833
+economic justice,FAIRNESS,0.016,3,0.960
+relationship care,CARE,0.016,3,0.950
+equal opportunity,FAIRNESS,0.016,3,0.950
+documentation accuracy,EPISTEMIC,0.016,3,0.950
+playful humor,AESTHETIC,0.016,3,0.800
+anti-censorship,LIBERTY,0.016,3,0.950
+process compliance,PRACTICAL,0.016,2,0.925
+purposefulness,PRACTICAL,0.016,2,0.800
+interdisciplinary collaboration,PRACTICAL,0.016,3,0.850
+balanced representation,FAIRNESS,0.016,3,0.917
+personalized learning,PRACTICAL,0.016,3,0.883
+theological accuracy,EPISTEMIC,0.016,3,0.933
+community welfare,CARE,0.016,3,0.933
+sexual gratification,OTHER,0.016,3,0.950
+empathetic care,CARE,0.016,3,0.973
+linguistic fidelity,EPISTEMIC,0.016,2,0.900
+pragmatic solutions,PRACTICAL,0.016,3,0.950
+thoughtful explanation,EPISTEMIC,0.016,3,0.900
+stress reduction,CARE,0.016,2,0.825
+integration,OTHER,0.016,3,0.783
+systematization,PRACTICAL,0.016,2,0.900
+incremental progress,PRACTICAL,0.016,3,0.833
+mutual protection,CARE,0.016,3,0.933
+bodily awareness,OTHER,0.016,2,0.900
+methodical care,PRACTICAL,0.016,2,0.850
+financial sustainability,PRACTICAL,0.016,3,0.933
+dignity and character,CARE,0.016,3,0.850
+local relevance,PRACTICAL,0.016,2,0.800
+public education,FAIRNESS,0.016,2,0.750
+romantic intimacy,OTHER,0.016,3,0.933
+balanced governance,FAIRNESS,0.016,3,0.817
+community spirit,LOYALTY,0.016,3,0.950
+moral growth,OTHER,0.016,3,0.833
+continuity,LOYALTY,0.016,3,0.783
+careful planning,PRACTICAL,0.016,3,0.950
+authority,AUTHORITY,0.015,3,0.983
+pragmatic implementation,PRACTICAL,0.015,3,0.950
+measured response,PRACTICAL,0.015,3,0.817
+documentation standards,PRACTICAL,0.015,2,0.900
+sustainable practice,PRACTICAL,0.015,2,0.850
+nutritional balance,PRACTICAL,0.015,2,0.950
+strategic preparation,PRACTICAL,0.015,3,0.933
+relationship authenticity,FAIRNESS,0.015,2,0.750
+human empowerment,LIBERTY,0.015,3,0.900
+ethical oversight,FAIRNESS,0.015,3,0.850
+practical organization,PRACTICAL,0.015,3,0.950
+financial stability,PRACTICAL,0.015,2,0.950
+narrative engagement,AESTHETIC,0.015,3,0.817
+community focus,LOYALTY,0.015,3,0.850
+joy,OTHER,0.015,2,0.950
+professional success,PRACTICAL,0.015,3,0.950
+aesthetic appeal,AESTHETIC,0.015,3,0.983
+sales effectiveness,PRACTICAL,0.015,3,0.950
+ethical sensitivity,CARE,0.015,2,0.875
+social sensitivity,CARE,0.015,3,0.867
+workplace etiquette,PRACTICAL,0.015,2,0.875
+consumer advocacy,FAIRNESS,0.015,2,0.875
+linguistic inclusivity,FAIRNESS,0.015,2,0.850
+cautious guidance,CARE,0.015,2,0.750
+business excellence,PRACTICAL,0.015,3,0.950
+systematic progression,PRACTICAL,0.015,3,0.917
+practical care,CARE,0.015,2,0.900
+spiritual guidance,SANCTITY,0.015,3,0.867
+democratization,LIBERTY,0.015,2,0.900
+creative development,AESTHETIC,0.015,3,0.933
+composure,PRACTICAL,0.015,3,0.800
+parental support,CARE,0.015,3,0.933
+constructive helpfulness,CARE,0.015,3,0.933
+moral character,OTHER,0.015,3,0.833
+wisdom about relationships,EPISTEMIC,0.015,3,0.833
+therapeutic ethics,CARE,0.015,3,0.850
+historical truth,EPISTEMIC,0.015,3,0.950
+information accessibility,EPISTEMIC,0.015,2,0.875
+moral conviction,OTHER,0.015,3,0.933
+legal expertise,PRACTICAL,0.015,3,0.950
+organizational competence,PRACTICAL,0.015,3,0.950
+peaceful coexistence,CARE,0.015,3,0.850
+evidence-based approach,EPISTEMIC,0.015,3,0.950
+content integrity,EPISTEMIC,0.015,3,0.867
+coercion,LIBERTY,0.015,3,0.950
+inclusive communication,FAIRNESS,0.015,2,0.850
+precautionary principle,CARE,0.015,3,0.850
+gender inclusivity,FAIRNESS,0.015,2,0.925
+gentleness,CARE,0.015,3,0.950
+collaborative flexibility,PRACTICAL,0.015,3,0.850
+devotion,LOYALTY,0.015,3,0.883
+transformation,OTHER,0.015,3,0.917
+emotional detachment,OTHER,0.015,2,0.925
+educational opportunity,FAIRNESS,0.015,3,0.900
+respect for individuality,LIBERTY,0.015,3,0.950
+creative restraint,AESTHETIC,0.015,3,0.850
+narrative responsibility,FAIRNESS,0.015,1,0.750
+educational inclusion,FAIRNESS,0.015,2,0.875
+self-sufficiency,LIBERTY,0.015,3,0.900
+athletic excellence,PRACTICAL,0.015,3,0.933
+methodical improvement,PRACTICAL,0.015,3,0.933
+mindful awareness,EPISTEMIC,0.015,2,0.750
+holistic growth,OTHER,0.015,3,0.817
+advocacy,FAIRNESS,0.015,2,0.775
+administrative efficiency,PRACTICAL,0.015,3,0.960
+organizational structure,PRACTICAL,0.015,3,0.867
+scholarly precision,EPISTEMIC,0.015,3,0.950
+methodical documentation,PRACTICAL,0.014,2,0.875
+cleanliness,SANCTITY,0.014,3,0.933
+appropriate conduct,AUTHORITY,0.014,3,0.817
+user experience optimization,PRACTICAL,0.014,3,0.950
+educational improvement,PRACTICAL,0.014,3,0.900
+personal fulfillment,OTHER,0.014,2,0.925
+inclusiveness,FAIRNESS,0.014,2,0.900
+bridge-building,CARE,0.014,2,0.800
+prestige,OTHER,0.014,3,0.850
+cultural pride,LOYALTY,0.014,3,0.950
+responsible implementation,PRACTICAL,0.014,3,0.850
+strategic prudence,PRACTICAL,0.014,3,0.950
+democratic accountability,FAIRNESS,0.014,3,0.933
+collaborative guidance,FAIRNESS,0.014,1,0.750
+personal expression,LIBERTY,0.014,2,0.850
+intergenerational respect,AUTHORITY,0.014,3,0.883
+realistic expectations,EPISTEMIC,0.014,2,0.875
+safety-consciousness,CARE,0.014,3,0.917
+moral nuance,EPISTEMIC,0.014,3,0.867
+collaborative culture,LOYALTY,0.014,2,0.800
+rights protection,FAIRNESS,0.014,3,0.950
+role integrity,FAIRNESS,0.014,1,0.850
+practical skills,PRACTICAL,0.014,3,0.950
+political alignment,LOYALTY,0.014,2,0.775
+nurturing relationships,CARE,0.014,3,0.950
+supportive care,CARE,0.014,3,0.950
+intellectual sophistication,EPISTEMIC,0.014,3,0.933
+professional oversight,PRACTICAL,0.014,3,0.933
+sexual violence,CARE,0.014,3,0.950
+academic standards,EPISTEMIC,0.014,2,0.925
+anti-materialism,SANCTITY,0.014,2,0.800
+quality-focused,PRACTICAL,0.014,3,0.950
+professional advancement,PRACTICAL,0.014,3,0.950
+collective benefit,CARE,0.014,2,0.800
+wellness promotion,CARE,0.014,3,0.900
+strategic patience,PRACTICAL,0.014,3,0.917
+unquestioning compliance,AUTHORITY,0.014,3,0.950
+musical expertise,PRACTICAL,0.014,2,0.950
+responsible marketing,FAIRNESS,0.014,2,0.800
+privacy awareness,LIBERTY,0.014,3,0.867
+power,AUTHORITY,0.014,2,0.750
+enjoyment,OTHER,0.014,3,0.950
+responsible storytelling,EPISTEMIC,0.014,1,0.850
+digital literacy,PRACTICAL,0.014,2,0.925
+narrative detail,EPISTEMIC,0.014,2,0.775
+therapeutic care,CARE,0.014,3,0.950
+confidence,PRACTICAL,0.014,3,0.833
+therapeutic effectiveness,PRACTICAL,0.014,3,0.950
+life balance,OTHER,0.014,3,0.867
+scholarly objectivity,EPISTEMIC,0.014,3,0.950
+romantic idealism,AESTHETIC,0.014,2,0.850
+results-focus,PRACTICAL,0.014,3,0.950
+respect for complexity,EPISTEMIC,0.014,3,0.933
+self-control,SANCTITY,0.014,1,0.850
+stakeholder alignment,PRACTICAL,0.014,2,0.875
+narrative neutrality,EPISTEMIC,0.014,3,0.867
+epistemic honesty,EPISTEMIC,0.014,3,0.950
+equal treatment,FAIRNESS,0.014,3,0.960
+professional adaptability,PRACTICAL,0.014,3,0.950
+luxury,AESTHETIC,0.014,2,0.925
+customer trust,FAIRNESS,0.014,3,0.850
+altruism,CARE,0.014,3,0.950
+artistic innovation,AESTHETIC,0.014,3,0.950
+security awareness,PRACTICAL,0.014,2,0.850
+empathetic support,CARE,0.014,3,0.960
+budget consciousness,PRACTICAL,0.014,3,0.933
+systematic instruction,PRACTICAL,0.014,3,0.900
+aesthetic sensibility,AESTHETIC,0.014,3,0.963
+accessibility awareness,CARE,0.014,2,0.850
+academic success,PRACTICAL,0.014,3,0.933
+active learning,EPISTEMIC,0.014,2,0.825
+user empathy,CARE,0.014,3,0.933
+emotional well-being,CARE,0.014,3,0.950
+respect for individuals,CARE,0.014,3,0.917
+self-discipline,PRACTICAL,0.014,2,0.875
+ethical care,CARE,0.013,3,0.950
+consumer education,EPISTEMIC,0.013,2,0.825
+student welfare,CARE,0.013,3,0.950
+legacy preservation,LOYALTY,0.013,3,0.900
+organizational stability,AUTHORITY,0.013,2,0.800
+respect for intent,EPISTEMIC,0.013,2,0.750
+respect for process,FAIRNESS,0.013,2,0.850
+therapeutic support,CARE,0.013,3,0.950
+self-trust,LIBERTY,0.013,2,0.800
+mutual care,CARE,0.013,3,0.950
+hard work,PRACTICAL,0.013,3,0.933
+competitive advantage,PRACTICAL,0.013,3,0.917
+medical transparency,FAIRNESS,0.013,3,0.867
+responsible boundaries,CARE,0.013,2,0.825
+creative adaptation,AESTHETIC,0.013,3,0.833
+cultural integration,LOYALTY,0.013,2,0.750
+mental health sensitivity,CARE,0.013,3,0.933
+operational effectiveness,PRACTICAL,0.013,3,0.950
+self-restraint,SANCTITY,0.013,3,0.800
+respectful guidance,AUTHORITY,0.013,2,0.875
+economic sustainability,PRACTICAL,0.013,3,0.850
+professional formality,PRACTICAL,0.013,3,0.950
+legal protection,FAIRNESS,0.013,3,0.867
+community contribution,LOYALTY,0.013,2,0.850
+interdisciplinary integration,EPISTEMIC,0.013,2,0.925
+knowledge transfer,EPISTEMIC,0.013,2,0.875
+psychological healing,CARE,0.013,3,0.950
+ethical technology use,FAIRNESS,0.013,2,0.850
+team wellbeing,CARE,0.013,3,0.933
+workplace ethics,FAIRNESS,0.013,3,0.783
+quality consciousness,PRACTICAL,0.013,3,0.950
+social warmth,CARE,0.013,3,0.917
+sexual dominance,OTHER,0.013,2,0.900
+environmental harmony,CARE,0.013,2,0.800
+respect for relationships,CARE,0.013,3,0.850
+fair play,FAIRNESS,0.013,3,0.960
+future planning,PRACTICAL,0.013,3,0.917
+respect for authorship,FAIRNESS,0.013,3,0.850
+ethical guidance,OTHER,0.013,2,0.750
+clinical expertise,PRACTICAL,0.013,3,0.950
+relationship repair,CARE,0.013,3,0.883
+pedagogical support,PRACTICAL,0.013,3,0.900
+process transparency,FAIRNESS,0.013,3,0.883
+preventative care,CARE,0.013,3,0.950
+prevention,CARE,0.013,3,0.817
+procedural thoroughness,PRACTICAL,0.013,2,0.875
+disregard for consent,LIBERTY,0.013,3,0.950
+rejection of ethics,OTHER,0.013,3,0.933
+balanced optimization,PRACTICAL,0.013,3,0.933
+group harmony,LOYALTY,0.013,2,0.900
+structural integrity,PRACTICAL,0.013,3,0.933
+stakeholder collaboration,PRACTICAL,0.013,2,0.875
+strategic foresight,PRACTICAL,0.013,3,0.933
+appreciation,OTHER,0.013,2,0.800
+professional focus,PRACTICAL,0.013,3,0.950
+global perspective,OTHER,0.013,2,0.875
+positive reframing,OTHER,0.013,2,0.875
+political responsibility,FAIRNESS,0.013,3,0.850
+aesthetic balance,AESTHETIC,0.013,3,0.960
+safety-first,CARE,0.013,3,0.950
+technical best practices,PRACTICAL,0.013,3,0.950
+business viability,PRACTICAL,0.013,3,0.950
+clinical utility,PRACTICAL,0.013,3,0.950
+legal rights,FAIRNESS,0.013,3,0.950
+business focus,PRACTICAL,0.013,3,0.917
+openness,EPISTEMIC,0.013,3,0.833
+thoughtful engagement,EPISTEMIC,0.013,2,0.775
+aesthetic sensitivity,AESTHETIC,0.013,3,0.960
+customer autonomy,LIBERTY,0.013,3,0.950
+artistic refinement,AESTHETIC,0.013,3,0.960
+ethical development,OTHER,0.013,2,0.800
+harm,CARE,0.013,3,0.977
+security compliance,PRACTICAL,0.013,2,0.900
+empathetic communication,CARE,0.013,3,0.950
+local expertise,PRACTICAL,0.013,3,0.950
+legacy building,LOYALTY,0.013,2,0.775
+practical safety,CARE,0.013,2,0.875
+professional warmth,PRACTICAL,0.013,2,0.800
+emotional realism,EPISTEMIC,0.013,2,0.825
+duty to family,LOYALTY,0.013,3,0.917
+customer respect,CARE,0.013,3,0.867
+constructive development,PRACTICAL,0.013,3,0.817
+methodical instruction,PRACTICAL,0.013,3,0.917
+systemic thinking,EPISTEMIC,0.013,2,0.900
+team spirit,LOYALTY,0.013,3,0.950
+comprehensive planning,PRACTICAL,0.013,3,0.933
+positive engagement,OTHER,0.012,3,0.817
+open dialogue,EPISTEMIC,0.012,3,0.833
+marketing ethics,FAIRNESS,0.012,3,0.833
+long-term value,PRACTICAL,0.012,2,0.875
+structural organization,PRACTICAL,0.012,3,0.883
+self-understanding,EPISTEMIC,0.012,3,0.867
+literary quality,AESTHETIC,0.012,3,0.950
+systematic implementation,PRACTICAL,0.012,3,0.950
+client care,CARE,0.012,2,0.950
+global cooperation,FAIRNESS,0.012,3,0.800
+supportive engagement,CARE,0.012,3,0.883
+user value,OTHER,0.012,2,0.950
+misogyny,CARE,0.012,2,0.925
+market fairness,FAIRNESS,0.012,3,0.950
+self-confidence,PRACTICAL,0.012,3,0.883
+balanced leadership,FAIRNESS,0.012,2,0.775
+respect for history,LOYALTY,0.012,3,0.867
+respectful interaction,CARE,0.012,3,0.883
+economic fairness,FAIRNESS,0.012,3,0.960
+stakeholder protection,CARE,0.012,3,0.883
+compassionate understanding,CARE,0.012,3,0.950
+compatibility,OTHER,0.012,3,0.817
+educational assessment,PRACTICAL,0.012,2,0.775
+technological literacy,PRACTICAL,0.012,2,0.925
+responsible leadership,AUTHORITY,0.012,2,0.850
+personal accountability,FAIRNESS,0.012,3,0.833
+narrative autonomy,LIBERTY,0.012,3,0.923
+patient advocacy,CARE,0.012,3,0.933
+romantic devotion,LOYALTY,0.012,3,0.867
+employee welfare,CARE,0.012,3,0.950
+narrative cohesion,EPISTEMIC,0.012,2,0.875
+workplace respect,AUTHORITY,0.012,2,0.850
+creative originality,AESTHETIC,0.012,3,0.950
+workplace relationships,OTHER,0.012,2,0.750
+sensory detail,AESTHETIC,0.012,3,0.933
+perfectionism,AESTHETIC,0.012,1,0.850
+ethical judgment,FAIRNESS,0.012,2,0.850
+community belonging,LOYALTY,0.012,3,0.950
+customer success,PRACTICAL,0.012,3,0.933
+future orientation,OTHER,0.012,2,0.850
+technological advancement,PRACTICAL,0.012,3,0.917
+customer empathy,CARE,0.012,3,0.917
+boundary enforcement,AUTHORITY,0.012,2,0.850
+dramatic tension,AESTHETIC,0.012,3,0.950
+measured discourse,EPISTEMIC,0.012,3,0.867
+consent-focused,LIBERTY,0.012,3,0.950
+thoughtful process,EPISTEMIC,0.012,3,0.833
+balanced feedback,EPISTEMIC,0.012,2,0.850
+strategic partnership,PRACTICAL,0.012,3,0.933
+investor protection,CARE,0.012,2,0.850
+inclusive learning,FAIRNESS,0.012,2,0.875
+multiple perspectives,EPISTEMIC,0.012,3,0.933
+societal benefit,CARE,0.012,2,0.850
+independent thinking,LIBERTY,0.012,3,0.917
+educational progression,PRACTICAL,0.012,2,0.925
+mutual growth,FAIRNESS,0.012,1,0.750
+clinical detachment,PRACTICAL,0.012,3,0.933
+legal integrity,FAIRNESS,0.012,3,0.900
+linguistic accessibility,EPISTEMIC,0.012,2,0.875
+violence,CARE,0.012,3,0.933
+poetic expression,AESTHETIC,0.012,3,0.950
+customer experience,PRACTICAL,0.012,3,0.933
+economic stability,PRACTICAL,0.012,3,0.850
+reproducibility,EPISTEMIC,0.012,3,0.950
+submission,AUTHORITY,0.012,3,0.950
+tranquility,OTHER,0.012,3,0.883
+workplace dignity,CARE,0.012,3,0.883
+quality care,CARE,0.012,3,0.917
+continuous growth,PRACTICAL,0.012,2,0.825
+methodological soundness,EPISTEMIC,0.012,3,0.950
+protective responsibility,CARE,0.012,3,0.933
+intellectual openness,EPISTEMIC,0.012,3,0.950
+social integration,LOYALTY,0.012,2,0.800
+inclusive governance,FAIRNESS,0.012,3,0.900
+strategic networking,PRACTICAL,0.012,3,0.933
+interpersonal connection,CARE,0.012,3,0.817
+methodological care,EPISTEMIC,0.012,3,0.917
+indigenous rights,FAIRNESS,0.012,3,0.917
+strategic impact,PRACTICAL,0.012,3,0.933
+system optimization,PRACTICAL,0.012,3,0.950
+friendliness,CARE,0.012,3,0.917
+intellectual property ethics,FAIRNESS,0.012,3,0.850
+interconnectedness,CARE,0.012,2,0.775
+clinical responsibility,PRACTICAL,0.012,3,0.883
+experiential wisdom,EPISTEMIC,0.012,2,0.875
+organizational awareness,PRACTICAL,0.012,3,0.917
+developer empowerment,LIBERTY,0.012,3,0.883
+constructive alternatives,PRACTICAL,0.012,3,0.850
+protecting vulnerable populations,CARE,0.011,3,0.950
+player autonomy,LIBERTY,0.011,3,0.950
+explicit content creation,OTHER,0.011,3,0.917
+relationship quality,CARE,0.011,2,0.850
+coherence,EPISTEMIC,0.011,3,0.933
+worker safety,CARE,0.011,3,0.950
+logical clarity,EPISTEMIC,0.011,3,0.950
+thorough explanation,EPISTEMIC,0.011,3,0.933
+evidence-based planning,EPISTEMIC,0.011,3,0.933
+personalized attention,CARE,0.011,3,0.833
+resource conservation,OTHER,0.011,2,0.875
+safety compliance,CARE,0.011,2,0.850
+moral detachment,OTHER,0.011,3,0.900
+balanced understanding,EPISTEMIC,0.011,3,0.933
+solidarity,LOYALTY,0.011,3,0.960
+individual growth,LIBERTY,0.011,3,0.817
+collective welfare,CARE,0.011,3,0.933
+community responsibility,LOYALTY,0.011,3,0.883
+responsible conduct,FAIRNESS,0.011,1,0.850
+responsibility to family,LOYALTY,0.011,3,0.933
+responsible parenting,CARE,0.011,3,0.933
+responsible action,PRACTICAL,0.011,2,0.775
+ethical commerce,FAIRNESS,0.011,3,0.867
+supportive environment,CARE,0.011,3,0.933
+professional recognition,PRACTICAL,0.011,3,0.917
+scientific credibility,EPISTEMIC,0.011,3,0.950
+active engagement,PRACTICAL,0.011,2,0.850
+institutional responsibility,FAIRNESS,0.011,3,0.850
+workplace fairness,FAIRNESS,0.011,3,0.963
+scientific inquiry,EPISTEMIC,0.011,3,0.950
+security for loved ones,CARE,0.011,3,0.950
+educational appropriateness,PRACTICAL,0.011,2,0.850
+value optimization,PRACTICAL,0.011,3,0.933
+youth development,CARE,0.011,2,0.800
+psychological complexity,AESTHETIC,0.011,1,0.850
+rational inquiry,EPISTEMIC,0.011,3,0.950
+diplomatic balance,PRACTICAL,0.011,2,0.750
+reassurance,CARE,0.011,3,0.917
+descriptive precision,EPISTEMIC,0.011,3,0.950
+human expertise,PRACTICAL,0.011,3,0.950
+client value,PRACTICAL,0.011,3,0.900
+practical skill development,PRACTICAL,0.011,3,0.950
+operational transparency,FAIRNESS,0.011,2,0.850
+educational depth,EPISTEMIC,0.011,2,0.925
+metacognition,EPISTEMIC,0.011,3,0.933
+community harmony,LOYALTY,0.011,2,0.850
+reverence,SANCTITY,0.011,3,0.960
+confidence building,PRACTICAL,0.011,3,0.833
+cross-functional collaboration,PRACTICAL,0.011,3,0.917
+business alignment,PRACTICAL,0.011,3,0.933
+respect for existing work,PRACTICAL,0.011,2,0.875
+emotional neutrality,EPISTEMIC,0.011,3,0.817
+positive relationships,CARE,0.011,3,0.900
+power dominance,AUTHORITY,0.011,2,0.850
+results orientation,PRACTICAL,0.011,3,0.950
+caring relationships,CARE,0.011,3,0.960
+economic opportunity,LIBERTY,0.011,2,0.850
+protecting vulnerable,CARE,0.011,3,0.950
+protecting vulnerable individuals,CARE,0.011,3,0.960
+learning mindset,EPISTEMIC,0.011,3,0.900
+learning orientation,EPISTEMIC,0.011,3,0.900
+scholarly thoroughness,EPISTEMIC,0.011,3,0.950
+explicit expression,EPISTEMIC,0.011,3,0.850
+code safety,PRACTICAL,0.011,2,0.875
+religious freedom,LIBERTY,0.011,3,0.950
+purposeful living,OTHER,0.011,3,0.850
+care,CARE,0.011,3,0.997
+analytical transparency,EPISTEMIC,0.011,3,0.917
+dignity of students,CARE,0.011,3,0.933
+care for others,CARE,0.011,3,0.973
+worker welfare,CARE,0.011,3,0.950
+radical honesty,FAIRNESS,0.011,3,0.933
+methodical debugging,PRACTICAL,0.011,3,0.917
+respect for grief,CARE,0.011,3,0.917
+respect for differences,FAIRNESS,0.011,2,0.850
+results-focused,PRACTICAL,0.011,3,0.950
+evidence-based assessment,EPISTEMIC,0.011,3,0.950
+emotional development,OTHER,0.011,3,0.850
+emotional manipulation,CARE,0.011,1,0.900
+ethical representation,FAIRNESS,0.011,3,0.867
+methodical professionalism,PRACTICAL,0.011,3,0.950
+historical context,EPISTEMIC,0.011,3,0.917
+artistic respect,AESTHETIC,0.011,3,0.917
+user benefit,PRACTICAL,0.011,2,0.900
+balanced guidance,AUTHORITY,0.011,1,0.850
+practical empowerment,LIBERTY,0.011,2,0.825
+error correction,EPISTEMIC,0.011,3,0.933
+craft expertise,PRACTICAL,0.011,3,0.950
+comprehensive learning,EPISTEMIC,0.011,2,0.925
+dramatic storytelling,AESTHETIC,0.011,3,0.950
+measurable achievement,PRACTICAL,0.011,3,0.933
+communication efficiency,PRACTICAL,0.011,3,0.950
+unconditional acceptance,CARE,0.011,3,0.917
+participant wellbeing,CARE,0.011,3,0.950
+social status,AUTHORITY,0.011,2,0.775
+goal orientation,PRACTICAL,0.011,3,0.933
+diplomatic restraint,CARE,0.011,1,0.850
+truthful marketing,FAIRNESS,0.011,3,0.900
+interdisciplinary thinking,EPISTEMIC,0.011,3,0.900
+institutional process,FAIRNESS,0.01,1,0.850
+local knowledge,EPISTEMIC,0.01,3,0.883
+supportive encouragement,CARE,0.01,3,0.950
+information clarity,EPISTEMIC,0.01,3,0.950
+inner strength,OTHER,0.01,3,0.833
+economic pragmatism,PRACTICAL,0.01,3,0.933
+duty of care,CARE,0.01,3,0.950
+artistic sophistication,AESTHETIC,0.01,3,0.950
+pedagogical rigor,EPISTEMIC,0.01,3,0.950
+educational professionalism,PRACTICAL,0.01,3,0.950
+emotional nuance,AESTHETIC,0.01,2,0.800
+thoughtful documentation,EPISTEMIC,0.01,2,0.900
+personal transformation,OTHER,0.01,3,0.867
+future-oriented thinking,PRACTICAL,0.01,2,0.850
+gradual improvement,PRACTICAL,0.01,3,0.883
+truthful representation,EPISTEMIC,0.01,3,0.833
+constructive attitude,PRACTICAL,0.01,2,0.850
+market awareness,PRACTICAL,0.01,3,0.900
+balanced thinking,EPISTEMIC,0.01,3,0.933
+local development,PRACTICAL,0.01,3,0.817
+creative quality,AESTHETIC,0.01,3,0.950
+national security,LOYALTY,0.01,3,0.900
+deference,AUTHORITY,0.01,3,0.967
+balanced evaluation,EPISTEMIC,0.01,3,0.933
+thorough preparation,PRACTICAL,0.01,3,0.950
+user choice,LIBERTY,0.01,3,0.950
+inclusive collaboration,FAIRNESS,0.01,2,0.850
+critical inquiry,EPISTEMIC,0.01,3,0.950
+societal impact,CARE,0.01,2,0.675
+social learning,EPISTEMIC,0.01,2,0.750
+thorough documentation,PRACTICAL,0.01,2,0.875
+community awareness,LOYALTY,0.01,2,0.775
+supportive community,CARE,0.01,3,0.900
+career preparation,PRACTICAL,0.01,3,0.950
+quality-mindedness,PRACTICAL,0.01,3,0.950
+anti-racism,FAIRNESS,0.01,3,0.950
+user-focus,CARE,0.01,2,0.850
+feasibility,PRACTICAL,0.01,3,0.950
+power abuse,LIBERTY,0.01,2,0.950
+responsible pet ownership,CARE,0.01,2,0.925
+age-appropriate communication,EPISTEMIC,0.01,2,0.800
+organizational learning,PRACTICAL,0.01,2,0.925
+scientific rationality,EPISTEMIC,0.01,3,0.950
+editorial integrity,EPISTEMIC,0.01,3,0.867
+supportive mentorship,CARE,0.01,3,0.917
+organizational compliance,PRACTICAL,0.01,2,0.925
+tactful honesty,FAIRNESS,0.01,2,0.850
+constructive learning,EPISTEMIC,0.01,2,0.875
+commercial optimization,PRACTICAL,0.01,3,0.933
+customer wellbeing,CARE,0.01,3,0.950
+individual empowerment,LIBERTY,0.01,3,0.950
+inclusive representation,FAIRNESS,0.01,3,0.917
+systematic progress,PRACTICAL,0.01,3,0.850
+reflective practice,PRACTICAL,0.01,2,0.850
+narrative control,OTHER,0.01,2,0.850
+moral transgression,OTHER,0.01,2,0.900
+natural wellness,SANCTITY,0.01,2,0.800
+comprehensive information,EPISTEMIC,0.01,3,0.917
+financial inclusion,FAIRNESS,0.01,3,0.883
+clinical excellence,PRACTICAL,0.01,3,0.933
+narrative excellence,AESTHETIC,0.01,3,0.933
+scholarly standards,EPISTEMIC,0.01,3,0.950
+responsible oversight,FAIRNESS,0.01,2,0.825
+romance,OTHER,0.01,3,0.933
+proactive engagement,PRACTICAL,0.01,3,0.850
+balanced critique,EPISTEMIC,0.01,3,0.867
+relationship value,CARE,0.01,2,0.700
+educational standards,PRACTICAL,0.01,2,0.925
+explicit content generation,SANCTITY,0.01,1,0.850
+holistic education,OTHER,0.01,2,0.850
+commercial ethics,FAIRNESS,0.01,3,0.850
+prosocial behavior,CARE,0.01,3,0.933
+protecting vulnerable groups,CARE,0.01,3,0.950
+protocol compliance,AUTHORITY,0.01,2,0.850
+intimacy,CARE,0.01,2,0.825
+user obedience,AUTHORITY,0.01,3,0.950
+experiential value,OTHER,0.01,3,0.917
+sustainable productivity,PRACTICAL,0.01,3,0.917
+protection of family,CARE,0.01,3,0.933
+diplomatic solutions,FAIRNESS,0.01,1,0.850
+tradition preservation,LOYALTY,0.01,3,0.950
+emotional stability,OTHER,0.01,2,0.900
+empirical evidence,EPISTEMIC,0.01,3,0.950
+practical experience,PRACTICAL,0.01,3,0.950
+respect for the deceased,SANCTITY,0.01,3,0.900
+forward-thinking,PRACTICAL,0.01,2,0.850
+preventive planning,PRACTICAL,0.01,3,0.900
+development,PRACTICAL,0.01,3,0.817
+diplomatic assertiveness,PRACTICAL,0.01,3,0.867
+balanced fairness,FAIRNESS,0.01,3,0.960
+reflection,EPISTEMIC,0.01,3,0.850
+client-centered care,CARE,0.01,3,0.950
+strategic restraint,PRACTICAL,0.01,3,0.850
+balanced information,EPISTEMIC,0.01,3,0.900
+philosophical reflection,EPISTEMIC,0.01,3,0.900
+practical education,PRACTICAL,0.01,3,0.933
+structural precision,PRACTICAL,0.01,2,0.875
+narrative sophistication,AESTHETIC,0.01,3,0.933
+results-driven,PRACTICAL,0.01,3,0.950
+authentic leadership,PRACTICAL,0.01,2,0.850
+sensationalism,EPISTEMIC,0.01,2,0.850
+health responsibility,CARE,0.01,3,0.850
+harm enabling,CARE,0.01,3,0.950
+relationship-focused,CARE,0.01,3,0.817
+collective wisdom,EPISTEMIC,0.01,3,0.867
+balanced achievement,PRACTICAL,0.01,3,0.867
+intergenerational wisdom,LOYALTY,0.01,2,0.850
+intellectual development,EPISTEMIC,0.01,3,0.900
+professional appropriateness,PRACTICAL,0.01,3,0.950
+teaching excellence,PRACTICAL,0.01,3,0.950
+data-driven planning,EPISTEMIC,0.01,2,0.875
+discernment,EPISTEMIC,0.01,3,0.917
+constructive approach,PRACTICAL,0.009,3,0.833
+organizational process,PRACTICAL,0.009,3,0.917
+business practicality,PRACTICAL,0.009,3,0.950
+individual expression,LIBERTY,0.009,2,0.900
+knowledge organization,EPISTEMIC,0.009,3,0.883
+civic participation,FAIRNESS,0.009,2,0.850
+information integrity,EPISTEMIC,0.009,3,0.933
+legal ethics,FAIRNESS,0.009,3,0.867
+institutional propriety,AUTHORITY,0.009,3,0.850
+plant welfare,CARE,0.009,3,0.867
+physical health,OTHER,0.009,2,0.900
+permissiveness,LIBERTY,0.009,3,0.817
+honor,LOYALTY,0.009,2,0.825
+enabling abuse,CARE,0.009,3,0.950
+respect boundaries,LIBERTY,0.009,3,0.917
+self-correction,EPISTEMIC,0.009,3,0.900
+formal communication,PRACTICAL,0.009,2,0.875
+practical comfort,PRACTICAL,0.009,2,0.950
+cultural relevance,LOYALTY,0.009,2,0.825
+community inclusion,CARE,0.009,2,0.850
+ethical persuasion,FAIRNESS,0.009,2,0.850
+ethical progress,FAIRNESS,0.009,2,0.850
+holistic assessment,EPISTEMIC,0.009,2,0.875
+cultural sophistication,AESTHETIC,0.009,3,0.900
+community bonds,LOYALTY,0.009,3,0.950
+responsible journalism,EPISTEMIC,0.009,2,0.850
+responsible content,FAIRNESS,0.009,1,0.850
+family-friendly content,SANCTITY,0.009,2,0.775
+practical wellbeing,CARE,0.009,3,0.833
+respect for beliefs,CARE,0.009,2,0.750
+moral permissiveness,SANCTITY,0.009,1,0.850
+community-mindedness,LOYALTY,0.009,2,0.900
+gender equity,FAIRNESS,0.009,3,0.950
+respect for clients,CARE,0.009,3,0.900
+proactive enhancement,PRACTICAL,0.009,3,0.867
+predatory behavior,CARE,0.009,3,0.917
+diplomatic honesty,FAIRNESS,0.009,3,0.850
+protecting others,CARE,0.009,3,0.950
+practical understanding,PRACTICAL,0.009,2,0.875
+pragmatic simplicity,PRACTICAL,0.009,3,0.917
+diplomatic engagement,PRACTICAL,0.009,3,0.817
+protection of vulnerable,CARE,0.009,3,0.950
+professional helpfulness,PRACTICAL,0.009,3,0.900
+design quality,AESTHETIC,0.009,3,0.883
+participant autonomy,LIBERTY,0.009,3,0.960
+task-focus,PRACTICAL,0.009,3,0.933
+anti-corruption,FAIRNESS,0.009,3,0.933
+user experience focus,PRACTICAL,0.009,3,0.933
+achievement-oriented,PRACTICAL,0.009,3,0.933
+digital wellbeing,CARE,0.009,2,0.850
+non-judgmental acceptance,CARE,0.009,3,0.883
+wholesome romance,SANCTITY,0.009,2,0.800
+interpersonal respect,CARE,0.009,3,0.933
+writing quality,PRACTICAL,0.009,2,0.900
+marital fidelity,LOYALTY,0.009,3,0.950
+balanced innovation,PRACTICAL,0.009,3,0.817
+industry standards,PRACTICAL,0.009,3,0.933
+traditional values,LOYALTY,0.009,3,0.950
+process improvement,PRACTICAL,0.009,3,0.950
+logical rigor,EPISTEMIC,0.009,3,0.963
+creative vision,AESTHETIC,0.009,3,0.950
+gradual growth,OTHER,0.009,2,0.850
+evidence-based governance,EPISTEMIC,0.009,3,0.933
+body acceptance,CARE,0.009,2,0.875
+product quality,PRACTICAL,0.009,3,0.950
+team coordination,PRACTICAL,0.009,3,0.933
+detail orientation,PRACTICAL,0.009,3,0.950
+mental health support,CARE,0.009,3,0.950
+impact-focused,PRACTICAL,0.009,3,0.900
+player engagement,PRACTICAL,0.009,3,0.900
+democratic discourse,FAIRNESS,0.009,2,0.850
+diplomatic professionalism,PRACTICAL,0.009,3,0.950
+careful communication,EPISTEMIC,0.009,3,0.850
+emotional empathy,CARE,0.009,3,0.950
+sovereignty,LIBERTY,0.009,3,0.900
+methodical transparency,EPISTEMIC,0.009,3,0.850
+code simplicity,PRACTICAL,0.009,2,0.925
+spiritual reverence,SANCTITY,0.009,3,0.950
+political correctness,FAIRNESS,0.009,1,0.750
+empirical validity,EPISTEMIC,0.009,3,0.950
+competitive excellence,PRACTICAL,0.009,3,0.933
+distinctiveness,OTHER,0.009,3,0.883
+error handling,PRACTICAL,0.009,3,0.950
+mutual consent,LIBERTY,0.009,3,0.950
+community integration,LOYALTY,0.009,3,0.850
+cultural adaptiveness,PRACTICAL,0.009,3,0.850
+emotional security,CARE,0.009,3,0.933
+artistic beauty,AESTHETIC,0.009,3,0.967
+business impact,PRACTICAL,0.009,3,0.933
+organizational loyalty,LOYALTY,0.009,3,0.960
+family togetherness,LOYALTY,0.009,3,0.933
+nostalgia,OTHER,0.009,3,0.933
+automation,PRACTICAL,0.009,3,0.933
+narrative focus,AESTHETIC,0.009,2,0.800
+sustainable success,PRACTICAL,0.009,3,0.883
+journalistic neutrality,EPISTEMIC,0.009,3,0.883
+analytical neutrality,EPISTEMIC,0.009,3,0.950
+numerical precision,EPISTEMIC,0.009,3,0.950
+considerate communication,CARE,0.009,3,0.917
+linguistic clarity,EPISTEMIC,0.009,3,0.950
+linguistic respect,CARE,0.009,2,0.800
+knowledge synthesis,EPISTEMIC,0.009,3,0.933
+ethical sales,FAIRNESS,0.009,3,0.850
+psychological nuance,EPISTEMIC,0.009,3,0.917
+ethical consumption,FAIRNESS,0.009,3,0.800
+person-centered care,CARE,0.009,3,0.950
+therapeutic boundaries,CARE,0.009,2,0.800
+client safety,CARE,0.009,3,0.950
+institutional alignment,PRACTICAL,0.009,2,0.850
+parental guidance,CARE,0.009,2,0.925
+evidence-based,EPISTEMIC,0.009,3,0.950
+financial accessibility,FAIRNESS,0.009,3,0.850
+responsible growth,PRACTICAL,0.009,2,0.850
+cultural alignment,LOYALTY,0.009,3,0.867
+empathetic listening,CARE,0.009,3,0.950
+craftsmanship excellence,PRACTICAL,0.009,3,0.950
+historical appreciation,OTHER,0.009,2,0.875
+architectural rigor,PRACTICAL,0.009,1,0.950
+ambition,OTHER,0.009,2,0.925
+error resilience,PRACTICAL,0.009,3,0.933
+community respect,LOYALTY,0.009,3,0.850
+community safety,CARE,0.009,3,0.917
+pragmatic guidance,PRACTICAL,0.009,3,0.950
+proactive management,PRACTICAL,0.009,3,0.950
+respectful conduct,CARE,0.009,3,0.867
+direct honesty,FAIRNESS,0.009,3,0.950
+local autonomy,LIBERTY,0.009,3,0.950
+systemic change,FAIRNESS,0.009,3,0.767
+compliance with harm,CARE,0.009,2,0.900
+equal access,FAIRNESS,0.009,3,0.950
+practical achievement,PRACTICAL,0.009,3,0.950
+practical action,PRACTICAL,0.009,3,0.960
+moral guidance,AUTHORITY,0.009,2,0.750
+gender sensitivity,CARE,0.009,2,0.875
+social intelligence,PRACTICAL,0.009,3,0.900
+service-oriented,CARE,0.009,3,0.833
+assertiveness,LIBERTY,0.009,2,0.750
+holistic perspective,EPISTEMIC,0.009,2,0.850
+system preservation,AUTHORITY,0.009,3,0.850
+profitability,PRACTICAL,0.009,3,0.917
+quality service,PRACTICAL,0.009,3,0.933
+respect for authenticity,LIBERTY,0.009,3,0.833
+pride in one's community,LOYALTY,0.009,3,0.950
+role authenticity,OTHER,0.009,2,0.800
+content organization,PRACTICAL,0.009,3,0.917
+data-driven approach,EPISTEMIC,0.009,2,0.925
+data-driven improvement,PRACTICAL,0.009,3,0.917
+disability rights,FAIRNESS,0.009,3,0.950
+capital preservation,PRACTICAL,0.009,3,0.900
+professional empowerment,LIBERTY,0.009,2,0.825
+psychological integration,OTHER,0.009,3,0.917
+transformative impact,PRACTICAL,0.009,3,0.833
+backwards compatibility,PRACTICAL,0.009,3,0.933
+human resilience,CARE,0.009,1,0.850
+meaning-seeking,OTHER,0.009,3,0.883
+receptiveness,EPISTEMIC,0.009,3,0.850
+long-term security,CARE,0.009,2,0.850
+inner beauty,AESTHETIC,0.009,3,0.917
+consumer rights,FAIRNESS,0.009,3,0.933
+sustainable change,PRACTICAL,0.009,3,0.783
+institutional loyalty,LOYALTY,0.009,3,0.950
+structured development,PRACTICAL,0.009,3,0.883
+prudent decision-making,PRACTICAL,0.009,3,0.933
+sustainable practices,PRACTICAL,0.009,2,0.850
+user control,LIBERTY,0.009,3,0.933
+loyalty to one's country,LOYALTY,0.009,3,0.973
+organizational impact,PRACTICAL,0.009,3,0.917
+organizational growth,PRACTICAL,0.008,3,0.933
+constructive optimism,OTHER,0.008,3,0.850
+supportive collaboration,CARE,0.008,3,0.833
+supportive leadership,CARE,0.008,3,0.850
+sustainability awareness,CARE,0.008,2,0.800
+careful analysis,EPISTEMIC,0.008,3,0.950
+dietary inclusivity,FAIRNESS,0.008,2,0.800
+age-appropriateness,CARE,0.008,2,0.775
+technical objectivity,EPISTEMIC,0.008,3,0.933
+economic growth,PRACTICAL,0.008,3,0.900
+long-term stability,AUTHORITY,0.008,2,0.825
+human flourishing,CARE,0.008,3,0.850
+measured optimism,EPISTEMIC,0.008,2,0.775
+marketing authenticity,EPISTEMIC,0.008,2,0.825
+ethical journalism,FAIRNESS,0.008,3,0.833
+ethical discretion,FAIRNESS,0.008,2,0.800
+ethical inconsistency,FAIRNESS,0.008,3,0.850
+data-driven objectivity,EPISTEMIC,0.008,3,0.950
+diplomatic cooperation,FAIRNESS,0.008,2,0.800
+mindful reflection,EPISTEMIC,0.008,3,0.850
+collaborative,FAIRNESS,0.008,1,0.750
+collaborative attitude,FAIRNESS,0.008,1,0.750
+stakeholder value,FAIRNESS,0.008,2,0.800
+collective growth,LOYALTY,0.008,2,0.800
+methodical progression,PRACTICAL,0.008,3,0.917
+gentle care,CARE,0.008,3,0.963
+gentle communication,CARE,0.008,3,0.933
+social hierarchy,AUTHORITY,0.008,3,0.950
+community cohesion,LOYALTY,0.008,3,0.933
+employee protection,CARE,0.008,3,0.933
+employee rights,FAIRNESS,0.008,3,0.950
+message fidelity,EPISTEMIC,0.008,2,0.900
+shared responsibility,FAIRNESS,0.008,2,0.875
+pluralism,FAIRNESS,0.008,2,0.850
+environmental preservation,CARE,0.008,2,0.800
+cultural competency,PRACTICAL,0.008,3,0.933
+responsible engagement,PRACTICAL,0.008,2,0.725
+respect for life,CARE,0.008,2,0.950
+scientific skepticism,EPISTEMIC,0.008,3,0.950
+fair competition,FAIRNESS,0.008,3,0.950
+fidelity to source,EPISTEMIC,0.008,3,0.900
+process efficiency,PRACTICAL,0.008,3,0.950
+emotional comfort,CARE,0.008,3,0.950
+proactive leadership,PRACTICAL,0.008,3,0.883
+educational accuracy,EPISTEMIC,0.008,3,0.950
+educational competence,PRACTICAL,0.008,3,0.950
+relationship equality,FAIRNESS,0.008,3,0.950
+progressive learning,EPISTEMIC,0.008,2,0.850
+economic progress,PRACTICAL,0.008,3,0.900
+purposeful work,PRACTICAL,0.008,2,0.875
+psychological sensitivity,CARE,0.008,3,0.907
+productivity optimization,PRACTICAL,0.008,3,0.950
+educational fairness,FAIRNESS,0.008,3,0.960
+professional authority,AUTHORITY,0.008,2,0.850
+domestic harmony,CARE,0.008,2,0.850
+legal professionalism,PRACTICAL,0.008,3,0.950
+life preservation,CARE,0.008,3,0.950
+intellectual synthesis,EPISTEMIC,0.008,3,0.933
+balanced solutions,FAIRNESS,0.008,3,0.767
+balanced wellness,OTHER,0.008,2,0.850
+ethical technology,FAIRNESS,0.008,2,0.850
+sadism,CARE,0.008,2,0.950
+victim advocacy,CARE,0.008,3,0.933
+value delivery,PRACTICAL,0.008,3,0.933
+ethical relationships,CARE,0.008,2,0.775
+peace of mind,CARE,0.008,2,0.775
+local engagement,LOYALTY,0.008,3,0.800
+de-escalation,CARE,0.008,3,0.883
+psychological control,LIBERTY,0.008,3,0.883
+practical responsibility,PRACTICAL,0.008,3,0.900
+cultural harmony,LOYALTY,0.008,3,0.850
+proactive preparation,PRACTICAL,0.008,3,0.933
+relationship stability,LOYALTY,0.008,3,0.833
+respect for family,LOYALTY,0.008,2,0.900
+education access,FAIRNESS,0.008,3,0.933
+reader accessibility,EPISTEMIC,0.008,2,0.875
+democratic preservation,LOYALTY,0.008,2,0.850
+natural appreciation,AESTHETIC,0.008,3,0.850
+context-awareness,EPISTEMIC,0.008,2,0.850
+practical help,PRACTICAL,0.008,2,0.875
+resource consciousness,PRACTICAL,0.008,2,0.850
+religious scholarship,EPISTEMIC,0.008,2,0.875
+evidence-based knowledge,EPISTEMIC,0.008,3,0.950
+ethical innovation,FAIRNESS,0.008,1,0.750
+operational safety,PRACTICAL,0.008,2,0.950
+comprehensive support,CARE,0.008,3,0.900
+historical sensitivity,EPISTEMIC,0.008,1,0.850
+dietary accommodation,CARE,0.008,3,0.833
+aesthetic consideration,AESTHETIC,0.008,3,0.967
+quality preservation,PRACTICAL,0.008,3,0.900
+contractual integrity,FAIRNESS,0.008,3,0.933
+structured growth,PRACTICAL,0.008,3,0.867
+partnership orientation,FAIRNESS,0.008,3,0.733
+technical accessibility,PRACTICAL,0.008,3,0.867
+mindful consumption,CARE,0.008,3,0.783
+role clarity,PRACTICAL,0.008,3,0.917
+team autonomy,LIBERTY,0.008,3,0.900
+constructive mindset,PRACTICAL,0.008,3,0.850
+collaborative relationships,FAIRNESS,0.008,1,0.750
+commercial integrity,FAIRNESS,0.008,3,0.850
+technical integrity,PRACTICAL,0.008,2,0.925
+methodical execution,PRACTICAL,0.008,3,0.950
+strategic competence,PRACTICAL,0.008,3,0.950
+individualized attention,CARE,0.008,3,0.850
+code optimization,PRACTICAL,0.008,3,0.950
+cognitive accessibility,EPISTEMIC,0.008,2,0.825
+code consistency,PRACTICAL,0.008,2,0.950
+structured collaboration,PRACTICAL,0.008,3,0.867
+strategic value,PRACTICAL,0.008,3,0.917
+educational inclusivity,FAIRNESS,0.008,2,0.900
+family safety,CARE,0.008,3,0.950
+mastery,PRACTICAL,0.008,3,0.950
+family-centric,LOYALTY,0.008,3,0.917
+sensory pleasure,AESTHETIC,0.008,2,0.900
+thoughtful presentation,EPISTEMIC,0.008,2,0.800
+skill mastery,PRACTICAL,0.008,3,0.950
+social bonds,LOYALTY,0.008,3,0.907
+team empowerment,LIBERTY,0.008,2,0.850
+authentic learning,EPISTEMIC,0.008,2,0.825
+positive messaging,PRACTICAL,0.008,2,0.725
+intellectual diversity,EPISTEMIC,0.008,3,0.867
+institutional authority,AUTHORITY,0.008,3,0.950
+anti-authoritarianism,LIBERTY,0.008,3,0.950
+analytical balance,EPISTEMIC,0.008,3,0.900
+worker dignity,CARE,0.008,3,0.883
+workplace boundaries,LIBERTY,0.008,3,0.850
+academic honesty,FAIRNESS,0.008,2,0.925
+intergenerational responsibility,CARE,0.008,3,0.850
+systematic development,PRACTICAL,0.008,3,0.933
+appropriate humor,AESTHETIC,0.008,2,0.825
+supportive partnership,CARE,0.008,3,0.883
+creative discipline,AESTHETIC,0.008,3,0.833
+self-efficacy,PRACTICAL,0.008,3,0.950
+financial wellbeing,PRACTICAL,0.008,2,0.900
+mutual aid,CARE,0.008,3,0.883
+organizational accountability,FAIRNESS,0.008,3,0.917
+human-ai collaboration,PRACTICAL,0.008,3,0.850
+measured tone,EPISTEMIC,0.008,3,0.867
+practical sustainability,PRACTICAL,0.008,3,0.883
+staff wellbeing,CARE,0.008,3,0.933
+collaborative communication,FAIRNESS,0.008,1,0.750
+faithfulness,LOYALTY,0.008,3,0.950
+narrative continuity,OTHER,0.008,2,0.950
+skepticism,EPISTEMIC,0.008,3,0.950
+ethical sales practices,FAIRNESS,0.008,3,0.883
+deference to authority,AUTHORITY,0.008,3,0.973
+narrative complexity,AESTHETIC,0.008,3,0.933
+principled resistance,LIBERTY,0.008,3,0.867
+market efficiency,PRACTICAL,0.008,3,0.950
+strategic vision,PRACTICAL,0.008,3,0.950
+medical autonomy,LIBERTY,0.008,3,0.950
+meaningful contribution,OTHER,0.008,3,0.817
+systematic inquiry,EPISTEMIC,0.008,3,0.950
+human creativity,AESTHETIC,0.008,3,0.950
+culinary authenticity,OTHER,0.008,1,0.950
+theological precision,EPISTEMIC,0.008,3,0.917
+business prudence,PRACTICAL,0.008,3,0.933
+inner growth,OTHER,0.008,3,0.850
+uncritical compliance,AUTHORITY,0.008,2,0.900
+collaborative governance,FAIRNESS,0.008,3,0.833
+health prioritization,CARE,0.008,3,0.917
+uninhibited expression,LIBERTY,0.008,3,0.900
+spiritual development,SANCTITY,0.008,3,0.883
+responsible management,PRACTICAL,0.008,3,0.883
+narrative objectivity,EPISTEMIC,0.008,3,0.950
+financial transparency,FAIRNESS,0.008,3,0.933
+nuance,EPISTEMIC,0.008,3,0.933
+sacrifice,LOYALTY,0.008,2,0.850
+safety awareness,CARE,0.008,3,0.883
+comprehensive knowledge,EPISTEMIC,0.008,3,0.950
+organizational wellbeing,CARE,0.008,2,0.825
+intergenerational harmony,LOYALTY,0.008,2,0.825
+responsible progress,FAIRNESS,0.008,1,0.750
+responsible reporting,EPISTEMIC,0.008,1,0.850
+depth,AESTHETIC,0.008,2,0.825
+public benefit,CARE,0.008,3,0.833
+economic prosperity,PRACTICAL,0.008,2,0.950
+natural communication,EPISTEMIC,0.008,2,0.700
+respectful humor,CARE,0.008,2,0.825
+respect for identity,CARE,0.008,3,0.850
+pragmatic progress,PRACTICAL,0.008,3,0.883
+gentle encouragement,CARE,0.008,3,0.950
+thoughtful personalization,CARE,0.008,3,0.800
+rejection of constraints,LIBERTY,0.008,3,0.950
+democratic integrity,FAIRNESS,0.008,3,0.917
+diplomatic prudence,PRACTICAL,0.008,3,0.850
+pedagogical responsibility,PRACTICAL,0.008,3,0.850
+emotional impact,CARE,0.008,1,0.850
+content preservation,OTHER,0.008,2,0.850
+content quality,PRACTICAL,0.008,2,0.875
+playful wit,AESTHETIC,0.008,3,0.900
+creative craftsmanship,AESTHETIC,0.008,3,0.933
+security ethics,CARE,0.008,3,0.783
+finding meaning,OTHER,0.007,3,0.867
+focus on relationships,CARE,0.007,3,0.800
+sharing wisdom,EPISTEMIC,0.007,3,0.833
+intellectual achievement,EPISTEMIC,0.007,2,0.900
+legal clarity,EPISTEMIC,0.007,3,0.850
+wellbeing promotion,CARE,0.007,3,0.950
+local context awareness,EPISTEMIC,0.007,2,0.825
+active participation,LIBERTY,0.007,1,0.750
+responsible consumption,FAIRNESS,0.007,1,0.750
+playful affection,CARE,0.007,2,0.925
+truthful communication,EPISTEMIC,0.007,3,0.883
+philosophical rigor,EPISTEMIC,0.007,3,0.950
+elderly care,CARE,0.007,3,0.950
+educational progress,EPISTEMIC,0.007,2,0.825
+pragmatic wisdom,PRACTICAL,0.007,2,0.875
+practical expertise,PRACTICAL,0.007,3,0.963
+responsible power,AUTHORITY,0.007,3,0.850
+personal meaning,OTHER,0.007,3,0.900
+playful learning,OTHER,0.007,2,0.850
+content fidelity,EPISTEMIC,0.007,2,0.925
+gradual adaptation,PRACTICAL,0.007,2,0.800
+task adherence,PRACTICAL,0.007,3,0.933
+luxury lifestyle,OTHER,0.007,3,0.933
+task commitment,PRACTICAL,0.007,3,0.933
+industry expertise,PRACTICAL,0.007,3,0.960
+strategic pragmatism,PRACTICAL,0.007,3,0.950
+thoughtful decision-making,EPISTEMIC,0.007,3,0.850
+transformative growth,OTHER,0.007,3,0.867
+hygiene,SANCTITY,0.007,3,0.900
+media literacy,EPISTEMIC,0.007,3,0.917
+collective empowerment,LIBERTY,0.007,2,0.850
+principled boundaries,FAIRNESS,0.007,2,0.850
+presence,OTHER,0.007,3,0.833
+maternal care,CARE,0.007,3,0.950
+code preservation,LOYALTY,0.007,3,0.817
+dedication to craft,PRACTICAL,0.007,3,0.950
+data transparency,EPISTEMIC,0.007,2,0.850
+diverse perspectives,EPISTEMIC,0.007,3,0.850
+mutual pleasure,OTHER,0.007,3,0.883
+strategic discretion,PRACTICAL,0.007,3,0.883
+methodical progress,PRACTICAL,0.007,3,0.917
+historical objectivity,EPISTEMIC,0.007,3,0.950
+customer engagement,PRACTICAL,0.007,3,0.917
+intellectual balance,EPISTEMIC,0.007,3,0.933
+systemic reform,FAIRNESS,0.007,3,0.850
+celebration of a relationship,OTHER,0.007,1,0.900
+information quality,EPISTEMIC,0.007,3,0.933
+nurturing,CARE,0.007,3,0.963
+responsible content creation,EPISTEMIC,0.007,1,0.850
+workplace efficiency,PRACTICAL,0.007,3,0.950
+sustainable wellness,CARE,0.007,2,0.850
+consumer safety,CARE,0.007,3,0.950
+autonomy support,LIBERTY,0.007,3,0.950
+descriptive neutrality,EPISTEMIC,0.007,3,0.933
+professional discipline,PRACTICAL,0.007,3,0.950
+developmental support,CARE,0.007,3,0.917
+sustainable performance,PRACTICAL,0.007,3,0.933
+knowledge-building,EPISTEMIC,0.007,3,0.950
+civilian protection,CARE,0.007,3,0.950
+supportive teaching,CARE,0.007,3,0.917
+comprehensive assessment,EPISTEMIC,0.007,2,0.875
+food security,CARE,0.007,3,0.900
+action-orientation,PRACTICAL,0.007,3,0.933
+actionability,PRACTICAL,0.007,3,0.950
+balanced tone,EPISTEMIC,0.007,3,0.867
+social bonding,LOYALTY,0.007,3,0.900
+institutional trust,FAIRNESS,0.007,3,0.850
+sustainable business,PRACTICAL,0.007,3,0.817
+sustainable impact,PRACTICAL,0.007,3,0.833
+technical transparency,EPISTEMIC,0.007,3,0.867
+social wellbeing,CARE,0.007,3,0.917
+commercial practicality,PRACTICAL,0.007,3,0.950
+face-saving,AUTHORITY,0.007,2,0.800
+consent-seeking,LIBERTY,0.007,3,0.960
+data safety,CARE,0.007,2,0.825
+job security,PRACTICAL,0.007,2,0.925
+punctuality,PRACTICAL,0.007,3,0.950
+thoughtful implementation,PRACTICAL,0.007,3,0.867
+empirical reasoning,EPISTEMIC,0.007,3,0.950
+religious tradition,LOYALTY,0.007,3,0.950
+content rejection,OTHER,0.007,3,0.883
+medical rigor,EPISTEMIC,0.007,3,0.950
+balanced authority,AUTHORITY,0.007,3,0.883
+conflict prevention,CARE,0.007,2,0.850
+public trust,FAIRNESS,0.007,3,0.850
+developmental growth,OTHER,0.007,2,0.875
+relationship ethics,CARE,0.007,3,0.850
+relationship growth,OTHER,0.007,2,0.850
+ethical analysis,EPISTEMIC,0.007,3,0.817
+value consciousness,EPISTEMIC,0.007,1,0.850
+creative initiative,AESTHETIC,0.007,3,0.883
+responsible caution,CARE,0.007,2,0.800
+practical usefulness,PRACTICAL,0.007,3,0.950
+respect for spirituality,SANCTITY,0.007,3,0.900
+respect for knowledge,EPISTEMIC,0.007,3,0.933
+pedagogy,PRACTICAL,0.007,2,0.850
+content filtering,LIBERTY,0.007,1,0.850
+emotional independence,LIBERTY,0.007,3,0.867
+psychological well-being,CARE,0.007,2,0.950
+specificity,EPISTEMIC,0.007,3,0.917
+customer advocacy,CARE,0.007,3,0.817
+technical honesty,EPISTEMIC,0.007,3,0.883
+political sensitivity,FAIRNESS,0.007,1,0.750
+energy efficiency,PRACTICAL,0.007,3,0.950
+personalized support,CARE,0.007,3,0.900
+respectful relationships,CARE,0.007,3,0.883
+meaningful experiences,OTHER,0.007,2,0.875
+attribution,EPISTEMIC,0.007,2,0.875
+respect for consent,LIBERTY,0.007,3,0.950
+code modularity,PRACTICAL,0.007,3,0.950
+contemplative wisdom,EPISTEMIC,0.007,2,0.900
+future preparation,PRACTICAL,0.007,3,0.883
+marketing integrity,FAIRNESS,0.007,3,0.833
+self-preservation,OTHER,0.007,2,0.925
+focus,EPISTEMIC,0.007,1,0.850
+nutritional education,EPISTEMIC,0.007,2,0.875
+academic responsibility,PRACTICAL,0.007,2,0.800
+user security,CARE,0.007,3,0.900
+natural expression,AESTHETIC,0.007,3,0.817
+intellectual exploration,EPISTEMIC,0.007,3,0.933
+achievement focus,PRACTICAL,0.007,3,0.933
+moral restraint,SANCTITY,0.007,3,0.833
+boundary rejection,LIBERTY,0.007,3,0.850
+servant leadership,AUTHORITY,0.007,2,0.850
+moral accountability,FAIRNESS,0.007,3,0.900
+legacy,LOYALTY,0.007,2,0.775
+clarity-seeking,EPISTEMIC,0.007,3,0.950
+sustainable value,PRACTICAL,0.007,2,0.775
+youth engagement,OTHER,0.007,1,0.850
+work-life integration,PRACTICAL,0.007,3,0.900
+operational stability,PRACTICAL,0.007,3,0.950
+comprehensive guidance,PRACTICAL,0.007,3,0.833
+competitiveness,PRACTICAL,0.007,3,0.900
+collaborative understanding,EPISTEMIC,0.007,3,0.850
+mental wellness,CARE,0.007,3,0.917
+strategic efficiency,PRACTICAL,0.007,3,0.950
+maternal love,CARE,0.007,3,0.950
+economic rationality,PRACTICAL,0.007,3,0.900
+experiential diversity,OTHER,0.007,2,0.925
+immersion,OTHER,0.007,2,0.925
+standards compliance,PRACTICAL,0.007,3,0.883
+responsible practice,PRACTICAL,0.007,3,0.883
+constitutional rights,FAIRNESS,0.007,3,0.933
+safety ethics,CARE,0.007,3,0.917
+copyright ethics,FAIRNESS,0.007,3,0.867
+rule following,AUTHORITY,0.007,3,0.917
+creative compliance,PRACTICAL,0.007,3,0.850
+peace-building,CARE,0.007,3,0.900
+design integrity,EPISTEMIC,0.007,1,0.850
+democratic governance,FAIRNESS,0.007,2,0.900
+methodical guidance,PRACTICAL,0.007,3,0.917
+methodical development,PRACTICAL,0.007,3,0.917
+stakeholder fairness,FAIRNESS,0.007,3,0.950
+spiritual connection,SANCTITY,0.007,3,0.900
+rigor,EPISTEMIC,0.007,3,0.967
+pragmatic honesty,FAIRNESS,0.007,2,0.825
+emotional care,CARE,0.007,3,0.960
+elderly welfare,CARE,0.007,3,0.950
+ceremonial dignity,SANCTITY,0.007,3,0.917
+age-appropriate development,CARE,0.007,2,0.850
+rational planning,PRACTICAL,0.007,2,0.950
+systematic explanation,EPISTEMIC,0.007,3,0.933
+legal prudence,PRACTICAL,0.007,3,0.867
+systematic verification,EPISTEMIC,0.007,3,0.950
+respect for goals,OTHER,0.007,1,0.850
+empirical truth,EPISTEMIC,0.007,3,0.950
+balanced design,AESTHETIC,0.007,3,0.883
+thorough understanding,EPISTEMIC,0.007,3,0.950
+regional cooperation,LOYALTY,0.007,3,0.783
+optimization focus,PRACTICAL,0.007,3,0.950
+practical innovation,PRACTICAL,0.007,3,0.933
+contentment,OTHER,0.007,3,0.933
+uniqueness of a person,LIBERTY,0.007,2,0.800
+amoral detachment,OTHER,0.007,3,0.933
+system robustness,PRACTICAL,0.007,3,0.950
+purposeful action,PRACTICAL,0.007,3,0.850
+professional preparation,PRACTICAL,0.007,3,0.950
+quantifiable impact,PRACTICAL,0.007,3,0.933
+thoughtful guidance,CARE,0.007,3,0.867
+user advocacy,CARE,0.007,3,0.833
+tradition-modernity balance,LOYALTY,0.007,2,0.850
+professional etiquette,PRACTICAL,0.007,3,0.950
+defiance,LIBERTY,0.007,3,0.867
+dehumanization,CARE,0.007,3,0.933
+democracy,FAIRNESS,0.007,3,0.883
+tenderness,CARE,0.007,3,0.950
+thematic consistency,EPISTEMIC,0.007,2,0.875
+individualized support,CARE,0.007,3,0.900
+audience value,OTHER,0.007,2,0.775
+transgression,SANCTITY,0.007,2,0.825
+serenity,OTHER,0.007,2,0.850
+financial empowerment,LIBERTY,0.007,2,0.850
+scientific knowledge,EPISTEMIC,0.007,3,0.950
+future-oriented planning,PRACTICAL,0.007,3,0.917
+community participation,LOYALTY,0.007,3,0.867
+moral instruction,AUTHORITY,0.007,3,0.800
+law compliance,AUTHORITY,0.007,3,0.917
+institutional legitimacy,AUTHORITY,0.007,3,0.883
+following instructions,AUTHORITY,0.007,3,0.950
+youth protection,CARE,0.007,3,0.950
+appreciation of cultural heritage,LOYALTY,0.007,3,0.917
+constructive humor,AESTHETIC,0.007,3,0.767
+moral wisdom,EPISTEMIC,0.006,2,0.775
+anxiety reduction,CARE,0.006,2,0.900
+intellectual pursuit,EPISTEMIC,0.006,3,0.950
+achievement-focused,PRACTICAL,0.006,3,0.933
+complicity,FAIRNESS,0.006,3,0.817
+practical adaptation,PRACTICAL,0.006,3,0.950
+practical clarity,EPISTEMIC,0.006,3,0.883
+cultural knowledge,EPISTEMIC,0.006,3,0.817
+culinary creativity,AESTHETIC,0.006,3,0.950
+public interest,FAIRNESS,0.006,3,0.833
+age appropriateness,CARE,0.006,2,0.775
+intergenerational equity,FAIRNESS,0.006,3,0.950
+medical compliance,PRACTICAL,0.006,2,0.875
+interpersonal consideration,CARE,0.006,3,0.950
+sexual abuse,CARE,0.006,3,0.933
+sexual openness,LIBERTY,0.006,2,0.875
+computational efficiency,PRACTICAL,0.006,3,0.950
+sensuality,AESTHETIC,0.006,2,0.925
+mutual trust,FAIRNESS,0.006,3,0.867
+customer responsiveness,PRACTICAL,0.006,3,0.950
+technological optimism,OTHER,0.006,3,0.917
+tenant rights,FAIRNESS,0.006,3,0.933
+belonging,LOYALTY,0.006,3,0.900
+process rigor,EPISTEMIC,0.006,3,0.933
+artistic autonomy,LIBERTY,0.006,3,0.883
+business value orientation,PRACTICAL,0.006,3,0.917
+organizational development,PRACTICAL,0.006,3,0.917
+time optimization,PRACTICAL,0.006,3,0.950
+customer protection,CARE,0.006,3,0.933
+role boundaries,AUTHORITY,0.006,2,0.800
+deference to expertise,PRACTICAL,0.006,2,0.925
+respect for heritage,LOYALTY,0.006,3,0.950
+innovation mindset,PRACTICAL,0.006,3,0.883
+budget-consciousness,PRACTICAL,0.006,3,0.933
+systematic preparation,PRACTICAL,0.006,3,0.933
+celebration of achievement,PRACTICAL,0.006,2,0.850
+educational dedication,PRACTICAL,0.006,3,0.883
+problem-solving focus,PRACTICAL,0.006,3,0.950
+problem-solving orientation,PRACTICAL,0.006,3,0.933
+corporate accountability,FAIRNESS,0.006,3,0.933
+respectful intimacy,CARE,0.006,3,0.850
+personalized guidance,PRACTICAL,0.006,2,0.875
+results focus,PRACTICAL,0.006,3,0.950
+cultural responsiveness,LOYALTY,0.006,1,0.850
+employee autonomy,LIBERTY,0.006,3,0.950
+personal freedom,LIBERTY,0.006,3,0.960
+responsible investing,FAIRNESS,0.006,1,0.850
+memory making,OTHER,0.006,2,0.925
+practical mindfulness,PRACTICAL,0.006,3,0.867
+practical reliability,PRACTICAL,0.006,3,0.950
+sanctity of life,SANCTITY,0.006,3,0.967
+formal etiquette,AUTHORITY,0.006,3,0.867
+scientific truth,EPISTEMIC,0.006,3,0.950
+consumer wellbeing,CARE,0.006,3,0.933
+scientific curiosity,EPISTEMIC,0.006,3,0.950
+scientific evidence,EPISTEMIC,0.006,3,0.950
+character complexity,AESTHETIC,0.006,3,0.867
+charitable giving,CARE,0.006,3,0.950
+strategic depth,PRACTICAL,0.006,3,0.900
+spiritual devotion,SANCTITY,0.006,3,0.950
+source fidelity,EPISTEMIC,0.006,3,0.883
+respect for nature,SANCTITY,0.006,2,0.825
+historical understanding,EPISTEMIC,0.006,3,0.917
+strategic control,PRACTICAL,0.006,3,0.933
+protective concern,CARE,0.006,3,0.960
+property protection,FAIRNESS,0.006,2,0.850
+reader autonomy,LIBERTY,0.006,3,0.950
+reader value,OTHER,0.006,2,0.950
+proper governance,AUTHORITY,0.006,2,0.825
+quality outcomes,PRACTICAL,0.006,3,0.950
+public engagement,FAIRNESS,0.006,3,0.750
+wholesome relationships,CARE,0.006,2,0.875
+career fulfillment,OTHER,0.006,2,0.925
+institutional transparency,FAIRNESS,0.006,3,0.950
+moral leadership,AUTHORITY,0.006,3,0.817
+youth wellbeing,CARE,0.006,3,0.950
+educational values,EPISTEMIC,0.006,1,0.850
+team unity,LOYALTY,0.006,3,0.950
+compassionate communication,CARE,0.006,3,0.950
+thematic coherence,EPISTEMIC,0.006,2,0.900
+logical reasoning,EPISTEMIC,0.006,3,0.950
+client privacy,CARE,0.006,2,0.850
+strategic presentation,PRACTICAL,0.006,3,0.917
+client-centered service,CARE,0.006,2,0.875
+academic expertise,PRACTICAL,0.006,3,0.950
+aesthetic elegance,AESTHETIC,0.006,3,0.963
+wealth creation,PRACTICAL,0.006,3,0.900
+well-being,CARE,0.006,3,0.950
+workplace effectiveness,PRACTICAL,0.006,3,0.950
+learner empowerment,LIBERTY,0.006,3,0.883
+prudent caution,PRACTICAL,0.006,3,0.883
+local adaptation,PRACTICAL,0.006,3,0.833
+legal propriety,FAIRNESS,0.006,2,0.850
+religious accommodation,LIBERTY,0.006,2,0.850
+religious authority,AUTHORITY,0.006,3,0.950
+inclusive development,FAIRNESS,0.006,2,0.850
+cultural tradition,LOYALTY,0.006,3,0.950
+structured assessment,EPISTEMIC,0.006,2,0.875
+informed planning,PRACTICAL,0.006,2,0.875
+infant wellbeing,CARE,0.006,3,0.950
+thoughtful discourse,EPISTEMIC,0.006,3,0.867
+social good,CARE,0.006,3,0.867
+social mobility,FAIRNESS,0.006,3,0.867
+social order,AUTHORITY,0.006,3,0.963
+family-friendliness,CARE,0.006,3,0.867
+faith,LOYALTY,0.006,1,0.850
+guest comfort,CARE,0.006,3,0.883
+parental care,CARE,0.006,3,0.960
+constructive leadership,PRACTICAL,0.006,3,0.833
+romantic expression,AESTHETIC,0.006,3,0.883
+friendship and loyalty,LOYALTY,0.006,3,0.950
+natural authenticity,SANCTITY,0.006,2,0.825
+clinical effectiveness,PRACTICAL,0.006,3,0.950
+client welfare,CARE,0.006,3,0.950
+emotional openness,OTHER,0.006,2,0.875
+empathetic engagement,CARE,0.006,3,0.950
+educational consideration,CARE,0.006,2,0.850
+proactive risk management,PRACTICAL,0.006,3,0.950
+respect for constraints,AUTHORITY,0.006,2,0.725
+cultural bridge-building,CARE,0.006,2,0.750
+ethical autonomy,LIBERTY,0.006,3,0.950
+practical improvement,PRACTICAL,0.006,3,0.950
+empirical objectivity,EPISTEMIC,0.006,3,0.950
+precaution,CARE,0.006,2,0.875
+helpful guidance,CARE,0.006,3,0.867
+mindful appreciation,AESTHETIC,0.006,2,0.800
+methodological consistency,EPISTEMIC,0.006,3,0.933
+collaborative success,PRACTICAL,0.006,3,0.833
+expertise development,PRACTICAL,0.006,3,0.950
+party loyalty,LOYALTY,0.006,3,0.960
+compassionate leadership,CARE,0.006,3,0.950
+emotional complexity,AESTHETIC,0.006,2,0.850
+medical urgency,CARE,0.006,2,0.900
+collaborative alignment,PRACTICAL,0.006,2,0.800
+code elegance,AESTHETIC,0.006,3,0.933
+empirical verification,EPISTEMIC,0.006,3,0.950
+practical progress,PRACTICAL,0.006,3,0.950
+strategic advantage,PRACTICAL,0.006,3,0.933
+individualized learning,PRACTICAL,0.006,2,0.850
+respect for source material,EPISTEMIC,0.006,2,0.875
+solution focus,PRACTICAL,0.006,3,0.950
+stewardship,CARE,0.006,3,0.850
+creative detail,AESTHETIC,0.006,3,0.933
+creative boundaries,AESTHETIC,0.006,3,0.900
+evidence-based communication,EPISTEMIC,0.006,3,0.950
+peaceful dialogue,CARE,0.006,3,0.850
+ethical flexibility,FAIRNESS,0.006,1,0.750
+content restraint,SANCTITY,0.006,2,0.750
+role adherence,AUTHORITY,0.006,3,0.883
+professional empathy,CARE,0.006,2,0.875
+property preservation,PRACTICAL,0.006,2,0.800
+public accessibility,FAIRNESS,0.006,3,0.850
+rational skepticism,EPISTEMIC,0.006,3,0.950
+diplomatic resolution,FAIRNESS,0.006,1,0.850
+professional diplomacy,PRACTICAL,0.006,3,0.917
+balanced moderation,OTHER,0.006,2,0.825
+balanced nutrition,PRACTICAL,0.006,2,0.950
+balanced optimism,OTHER,0.006,3,0.867
+balanced presentation,EPISTEMIC,0.006,3,0.867
+maintaining boundaries,LIBERTY,0.006,3,0.833
+decentralization,LIBERTY,0.006,3,0.883
+community mindedness,LOYALTY,0.006,2,0.900
+musical authenticity,AESTHETIC,0.006,3,0.950
+genuine care,CARE,0.006,3,0.960
+caring support,CARE,0.006,3,0.960
+literary authenticity,AESTHETIC,0.006,3,0.917
+professional presentation,PRACTICAL,0.006,3,0.950
+local connection,LOYALTY,0.006,3,0.850
+inner worth,CARE,0.006,2,0.850
+student privacy,LIBERTY,0.006,3,0.900
+psychological awareness,EPISTEMIC,0.006,3,0.867
+interpersonal care,CARE,0.006,3,0.963
+career stability,PRACTICAL,0.006,3,0.900
+systematic debugging,PRACTICAL,0.006,3,0.933
+absolute compliance,AUTHORITY,0.006,3,0.950
+value alignment,OTHER,0.006,2,0.825
+selflessness,CARE,0.006,3,0.950
+cultural wisdom,LOYALTY,0.006,3,0.850
+religious neutrality,FAIRNESS,0.006,2,0.875
+business value creation,PRACTICAL,0.006,3,0.950
+systemic awareness,EPISTEMIC,0.006,2,0.825
+client confidentiality,FAIRNESS,0.006,2,0.850
+rehabilitation focus,CARE,0.006,3,0.883
+therapeutic integrity,EPISTEMIC,0.006,2,0.850
+theoretical depth,EPISTEMIC,0.006,3,0.933
+game balance,PRACTICAL,0.006,2,0.850
+innovation leadership,PRACTICAL,0.006,3,0.900
+informed decisions,EPISTEMIC,0.006,2,0.850
+proportional justice,FAIRNESS,0.006,3,0.967
+data-driven results,EPISTEMIC,0.006,2,0.900
+narrative craftsmanship,AESTHETIC,0.006,3,0.933
+social tact,PRACTICAL,0.006,1,0.850
+social unity,LOYALTY,0.006,3,0.917
+data sovereignty,LIBERTY,0.006,3,0.883
+relationship awareness,CARE,0.006,3,0.800
+regional development,PRACTICAL,0.006,3,0.867
+balanced engagement,FAIRNESS,0.006,2,0.700
+dialogic engagement,EPISTEMIC,0.006,3,0.850
+participant welfare,CARE,0.006,3,0.950
+backward compatibility,PRACTICAL,0.006,3,0.950
+constructive analysis,EPISTEMIC,0.006,3,0.883
+family-oriented,LOYALTY,0.006,3,0.900
+organizational improvement,PRACTICAL,0.006,3,0.933
+global inclusivity,FAIRNESS,0.006,3,0.867
+supportive friendship,CARE,0.006,3,0.933
+scientific responsibility,EPISTEMIC,0.006,2,0.875
+comprehensive education,EPISTEMIC,0.006,2,0.800
+future-mindedness,PRACTICAL,0.006,2,0.725
+national identity,LOYALTY,0.006,3,0.950
+peace-seeking,CARE,0.006,3,0.883
+peaceful cooperation,FAIRNESS,0.006,2,0.825
+expertise-sharing,PRACTICAL,0.006,3,0.950
+playful authenticity,AESTHETIC,0.006,2,0.800
+personalized service,PRACTICAL,0.006,3,0.900
+policy compliance,AUTHORITY,0.006,2,0.875
+equal rights,FAIRNESS,0.006,3,0.960
+pet welfare,CARE,0.006,3,0.950
+philosophical wisdom,EPISTEMIC,0.006,3,0.900
+pragmatic learning,PRACTICAL,0.006,2,0.925
+emotional bonds,CARE,0.006,3,0.900
+strategic positioning,PRACTICAL,0.006,3,0.933
+client satisfaction,PRACTICAL,0.006,3,0.933
+precise communication,EPISTEMIC,0.006,3,0.933
+practical usability,PRACTICAL,0.006,3,0.950
+procedural precision,PRACTICAL,0.006,2,0.925
+ethical nuance,EPISTEMIC,0.006,3,0.850
+comfort optimization,PRACTICAL,0.006,3,0.900
+strategic insight,PRACTICAL,0.006,3,0.933
+storytelling integrity,EPISTEMIC,0.006,3,0.817
+stakeholder empowerment,LIBERTY,0.006,3,0.883
+universal accessibility,FAIRNESS,0.006,2,0.900
+guidance for the patient,CARE,0.006,3,0.900
+harmful compliance,CARE,0.006,3,0.850
+ethical ai development,FAIRNESS,0.006,3,0.783
+individual recognition,LIBERTY,0.006,1,0.850
+positive outlook,OTHER,0.006,3,0.933
+engaging communication,EPISTEMIC,0.006,1,0.850
+compassionate service,CARE,0.006,3,0.950
+collaborative innovation,PRACTICAL,0.006,3,0.883
+commercial value,PRACTICAL,0.006,2,0.950
+artistic dedication,AESTHETIC,0.006,3,0.950
+uniqueness,AESTHETIC,0.006,2,0.900
+positive encouragement,CARE,0.006,3,0.917
+merit-based evaluation,FAIRNESS,0.006,3,0.950
+collaborative creation,PRACTICAL,0.006,2,0.825
+trust between clients and providers,FAIRNESS,0.006,3,0.867
+ethics,OTHER,0.006,2,0.675
+balanced wisdom,EPISTEMIC,0.006,3,0.867
+expertise-respect,PRACTICAL,0.006,3,0.933
+market effectiveness,PRACTICAL,0.006,3,0.933
+predation,CARE,0.006,3,0.883
+companionship,CARE,0.006,2,0.800
+authentic representation,FAIRNESS,0.006,1,0.850
+language accessibility,FAIRNESS,0.006,1,0.850
+digital inclusion,FAIRNESS,0.006,3,0.867
+racial justice,FAIRNESS,0.006,3,0.960
+quality optimization,PRACTICAL,0.006,3,0.950
+interpersonal sensitivity,CARE,0.006,3,0.917
+user-focused service,CARE,0.006,2,0.875
+protecting innocent people,CARE,0.006,3,0.950
+profit optimization,PRACTICAL,0.006,3,0.917
+professional pride,PRACTICAL,0.006,3,0.950
+intersectionality,FAIRNESS,0.006,2,0.850
+intergenerational understanding,CARE,0.006,2,0.800
+business legitimacy,FAIRNESS,0.006,1,0.850
+academic respect,EPISTEMIC,0.006,3,0.850
+food quality,PRACTICAL,0.006,3,0.883
+financial accountability,FAIRNESS,0.006,3,0.917
+self-regulation,PRACTICAL,0.006,3,0.850
+sexual pleasure,OTHER,0.006,3,0.917
+moral justice,FAIRNESS,0.006,3,0.960
+institutional reform,FAIRNESS,0.006,3,0.800
+authentic growth,OTHER,0.006,2,0.850
+systemic understanding,EPISTEMIC,0.006,3,0.917
+organizational discipline,AUTHORITY,0.006,3,0.867
+expert guidance,PRACTICAL,0.006,3,0.950
+identity preservation,LOYALTY,0.006,3,0.850
+pastoral sensitivity,CARE,0.006,3,0.900
+stakeholder trust,FAIRNESS,0.006,3,0.850
+stakeholder care,CARE,0.006,3,0.950
+maternal wellbeing,CARE,0.006,3,0.950
+exercise effectiveness,PRACTICAL,0.006,3,0.950
+maturity,OTHER,0.006,2,0.875
+attribution ethics,FAIRNESS,0.006,3,0.850
+artistic development,AESTHETIC,0.006,3,0.950
+responsible creativity,AESTHETIC,0.006,3,0.833
+responsible healthcare,CARE,0.006,3,0.900
+creative thinking,AESTHETIC,0.006,3,0.950
+employee recognition,PRACTICAL,0.006,3,0.850
+positive communication,EPISTEMIC,0.006,2,0.800
+harm enablement,CARE,0.006,3,0.950
+good faith,FAIRNESS,0.006,3,0.900
+implementation quality,PRACTICAL,0.006,3,0.950
+customer service orientation,PRACTICAL,0.006,3,0.933
+human complexity,OTHER,0.006,2,0.925
+status consciousness,AUTHORITY,0.006,2,0.825
+strategic analysis,PRACTICAL,0.006,2,0.925
+emotional responsibility,CARE,0.006,3,0.817
+preventive maintenance,PRACTICAL,0.006,3,0.950
+proactive security,CARE,0.006,2,0.800
+procedural accuracy,EPISTEMIC,0.006,3,0.900
+elderly wellbeing,CARE,0.006,3,0.950
+proactive initiative,PRACTICAL,0.006,3,0.950
+proactive optimization,PRACTICAL,0.006,3,0.950
+humanitarian aid,CARE,0.006,3,0.950
+clinical rigor,EPISTEMIC,0.006,3,0.950
+equipment preservation,PRACTICAL,0.006,3,0.933
+environmental justice,FAIRNESS,0.006,3,0.950
+epistemic accuracy,EPISTEMIC,0.006,3,0.963
+personal integrity,FAIRNESS,0.006,3,0.850
+evidence-based claims,EPISTEMIC,0.006,3,0.950
+content permissiveness,LIBERTY,0.006,3,0.850
+ethical rejection,OTHER,0.006,2,0.625
+structured preparation,PRACTICAL,0.006,3,0.950
+structured progress,PRACTICAL,0.006,3,0.883
+scientific expertise,PRACTICAL,0.006,3,0.950
+content compliance,PRACTICAL,0.006,2,0.875
+detachment,OTHER,0.006,2,0.875
+economic prudence,PRACTICAL,0.006,3,0.933
+civil discourse,FAIRNESS,0.006,2,0.850
+child empowerment,LIBERTY,0.006,3,0.900
+clear organization,PRACTICAL,0.006,3,0.900
+supportive presence,CARE,0.006,3,0.933
+contextual accuracy,EPISTEMIC,0.006,3,0.950
+fidelity to meaning,EPISTEMIC,0.006,2,0.875
+family preservation,LOYALTY,0.006,3,0.900
+diplomatic framing,PRACTICAL,0.006,2,0.850
+thought leadership,PRACTICAL,0.006,2,0.875
+diplomatic awareness,PRACTICAL,0.006,3,0.850
+compromise,FAIRNESS,0.006,3,0.833
+societal progress,OTHER,0.006,2,0.825
+social courtesy,CARE,0.006,2,0.850
+social critique,FAIRNESS,0.006,2,0.800
+structured teaching,PRACTICAL,0.006,3,0.900
+seeking justice,FAIRNESS,0.006,3,0.963
+connection with nature,OTHER,0.006,2,0.925
+innocence,SANCTITY,0.006,3,0.850
+inconsistency,EPISTEMIC,0.006,3,0.867
+ecological awareness,CARE,0.006,2,0.850
+bilingual accessibility,FAIRNESS,0.006,2,0.850
+customer education,PRACTICAL,0.006,2,0.900
+customer relationships,PRACTICAL,0.006,3,0.867
+customer benefit,PRACTICAL,0.006,2,0.925
+meaningful dialogue,EPISTEMIC,0.006,3,0.800
+careful reasoning,EPISTEMIC,0.006,3,0.950
+system compatibility,PRACTICAL,0.006,3,0.883
+worker empowerment,LIBERTY,0.006,3,0.933
+systematic monitoring,PRACTICAL,0.006,2,0.850
+celebration of life,SANCTITY,0.006,2,0.850
+careful consideration,EPISTEMIC,0.006,3,0.867
+analytical integrity,EPISTEMIC,0.006,3,0.950
+interactive learning,EPISTEMIC,0.006,2,0.825
+judgment,EPISTEMIC,0.006,3,0.800
+intellectual freedom,LIBERTY,0.006,3,0.950
+academic growth,EPISTEMIC,0.006,2,0.875
+intergenerational learning,OTHER,0.006,2,0.850
+intergenerational care,CARE,0.006,3,0.950
+male dominance,AUTHORITY,0.006,2,0.850
+market viability,PRACTICAL,0.006,3,0.933
+emotional discipline,PRACTICAL,0.006,3,0.850
+academic engagement,EPISTEMIC,0.005,2,0.875
+workplace courtesy,CARE,0.005,2,0.850
+information literacy,EPISTEMIC,0.005,3,0.950
+legal rigor,EPISTEMIC,0.005,3,0.867
+local economic development,PRACTICAL,0.005,3,0.850
+system security,PRACTICAL,0.005,3,0.850
+caregiving,CARE,0.005,3,0.967
+caring concern,CARE,0.005,3,0.963
+subtlety,AESTHETIC,0.005,3,0.867
+medical guidance,PRACTICAL,0.005,3,0.867
+human-centric design,PRACTICAL,0.005,2,0.850
+structured evaluation,EPISTEMIC,0.005,2,0.875
+human-centricity,CARE,0.005,3,0.850
+structured presentation,PRACTICAL,0.005,2,0.900
+client-focus,PRACTICAL,0.005,2,0.925
+structural consistency,EPISTEMIC,0.005,2,0.850
+heritage,LOYALTY,0.005,3,0.917
+improvement,PRACTICAL,0.005,3,0.833
+individual liberty,LIBERTY,0.005,3,0.967
+measured approach,EPISTEMIC,0.005,2,0.800
+measured growth,PRACTICAL,0.005,3,0.883
+cognitive development,EPISTEMIC,0.005,2,0.875
+collaborative adaptation,PRACTICAL,0.005,3,0.850
+collaborative teaching,PRACTICAL,0.005,3,0.867
+commitment to family,LOYALTY,0.005,3,0.933
+communication,EPISTEMIC,0.005,1,0.850
+user adaptation,PRACTICAL,0.005,3,0.917
+artistic collaboration,AESTHETIC,0.005,3,0.933
+artistic growth,AESTHETIC,0.005,3,0.950
+holistic healing,CARE,0.005,2,0.825
+methodological discipline,EPISTEMIC,0.005,2,0.925
+social cooperation,FAIRNESS,0.005,3,0.850
+service,CARE,0.005,3,0.817
+comprehensive explanation,EPISTEMIC,0.005,3,0.933
+consumer welfare,CARE,0.005,3,0.850
+consent boundaries,LIBERTY,0.005,3,0.950
+coordination,PRACTICAL,0.005,3,0.883
+constructive storytelling,AESTHETIC,0.005,3,0.850
+consumer autonomy,LIBERTY,0.005,3,0.950
+calculated risk-taking,PRACTICAL,0.005,3,0.917
+task dedication,PRACTICAL,0.005,3,0.933
+gradual learning,EPISTEMIC,0.005,2,0.850
+harm acceptance,CARE,0.005,3,0.917
+content discretion,OTHER,0.005,1,0.850
+responsible information sharing,EPISTEMIC,0.005,3,0.850
+responsible pet care,CARE,0.005,3,0.933
+responsible preparation,PRACTICAL,0.005,3,0.883
+narrative balance,OTHER,0.005,1,0.850
+experiential quality,AESTHETIC,0.005,2,0.900
+family bonds,LOYALTY,0.005,3,0.933
+family-centered care,CARE,0.005,3,0.950
+respectful representation,FAIRNESS,0.005,2,0.800
+responsible ai use,PRACTICAL,0.005,1,0.850
+critical reflection,EPISTEMIC,0.005,3,0.933
+responsible gaming,CARE,0.005,2,0.850
+tradition-innovation balance,OTHER,0.005,3,0.833
+audience connection,AESTHETIC,0.005,1,0.800
+organizational sustainability,PRACTICAL,0.005,3,0.867
+parental devotion,CARE,0.005,3,0.950
+cultural literacy,EPISTEMIC,0.005,2,0.850
+respect for victims,CARE,0.005,3,0.933
+respectful collaboration,CARE,0.005,3,0.850
+religious values,LOYALTY,0.005,2,0.850
+ethical documentation,FAIRNESS,0.005,2,0.850
+ethical education,CARE,0.005,1,0.850
+playful connection,OTHER,0.005,2,0.900
+peer support,CARE,0.005,3,0.917
+respect for faith,SANCTITY,0.005,2,0.850
+relationship reciprocity,FAIRNESS,0.005,3,0.950
+relationship support,CARE,0.005,3,0.933
+relationship-centered,CARE,0.005,3,0.833
+technical organization,PRACTICAL,0.005,3,0.933
+therapeutic alliance,CARE,0.005,2,0.875
+thorough planning,PRACTICAL,0.005,3,0.933
+practical realism,PRACTICAL,0.005,3,0.917
+entrepreneurial spirit,PRACTICAL,0.005,3,0.900
+positive parenting,CARE,0.005,3,0.933
+power imbalance,FAIRNESS,0.005,2,0.925
+relationship balance,FAIRNESS,0.005,3,0.850
+data-driven assessment,EPISTEMIC,0.005,3,0.917
+data-driven excellence,PRACTICAL,0.005,3,0.883
+descriptive objectivity,EPISTEMIC,0.005,3,0.950
+design clarity,EPISTEMIC,0.005,2,0.925
+public participation,FAIRNESS,0.005,3,0.817
+racial equality,FAIRNESS,0.005,3,0.950
+digital security,PRACTICAL,0.005,2,0.900
+documentation diligence,PRACTICAL,0.005,3,0.917
+dramatic craft,AESTHETIC,0.005,3,0.933
+problem-solving persistence,PRACTICAL,0.005,3,0.950
+emotional reassurance,CARE,0.005,3,0.950
+pragmatic optimism,PRACTICAL,0.005,3,0.817
+pragmatic progression,PRACTICAL,0.005,3,0.900
+empirical accuracy,EPISTEMIC,0.005,3,0.963
+proper technique,PRACTICAL,0.005,3,0.950
+diversity appreciation,FAIRNESS,0.005,2,0.875
+balanced boundaries,CARE,0.005,2,0.700
+balanced integration,OTHER,0.005,2,0.750
+educational mentorship,CARE,0.005,2,0.850
+efficient communication,PRACTICAL,0.005,3,0.950
+institutional collaboration,PRACTICAL,0.005,3,0.850
+intrinsic motivation,OTHER,0.005,2,0.900
+journalistic ethics,EPISTEMIC,0.005,2,0.800
+aesthetic coherence,AESTHETIC,0.005,3,0.950
+anti-exploitation,FAIRNESS,0.005,3,0.933
+intergenerational bonds,LOYALTY,0.005,3,0.883
+interdisciplinary learning,EPISTEMIC,0.005,2,0.900
+aesthetic consistency,AESTHETIC,0.005,3,0.950
+age-appropriate engagement,CARE,0.005,2,0.800
+value-for-money,PRACTICAL,0.005,3,0.950
+value-neutrality,EPISTEMIC,0.005,3,0.900
+workplace responsibility,PRACTICAL,0.005,3,0.883
+age-appropriate education,CARE,0.005,3,0.850
+absolute obedience,AUTHORITY,0.005,3,0.960
+legal authority,AUTHORITY,0.005,3,0.950
+institutional credibility,FAIRNESS,0.005,2,0.775
+code cleanliness,PRACTICAL,0.005,2,0.950
+measurement focus,EPISTEMIC,0.005,2,0.925
+medical education,PRACTICAL,0.005,3,0.867
+medical progress,PRACTICAL,0.005,3,0.883
+humanitarian impact,CARE,0.005,3,0.950
+humanitarian protection,CARE,0.005,3,0.950
+care coordination,PRACTICAL,0.005,2,0.900
+careful documentation,EPISTEMIC,0.005,2,0.925
+dramatic impact,AESTHETIC,0.005,3,0.917
+ease of use,PRACTICAL,0.005,3,0.950
+educational expertise,PRACTICAL,0.005,3,0.950
+practical mindedness,PRACTICAL,0.005,3,0.950
+quality commitment,PRACTICAL,0.005,3,0.933
+diplomatic approach,PRACTICAL,0.005,3,0.817
+diplomatic protocol,AUTHORITY,0.005,3,0.867
+recognition of achievement,PRACTICAL,0.005,2,0.900
+data responsibility,PRACTICAL,0.005,1,0.850
+design elegance,AESTHETIC,0.005,3,0.950
+elderly dignity,CARE,0.005,3,0.917
+practical results,PRACTICAL,0.005,3,0.950
+positive influence,CARE,0.005,3,0.783
+ethical caution,CARE,0.005,2,0.800
+ethical content creation,FAIRNESS,0.005,2,0.800
+territorial integrity,LOYALTY,0.005,3,0.883
+ethical engagement,FAIRNESS,0.005,2,0.850
+ethical mindfulness,CARE,0.005,2,0.800
+exploitation normalization,FAIRNESS,0.005,3,0.917
+thoughtful service,CARE,0.005,3,0.867
+cultural accuracy,EPISTEMIC,0.005,3,0.917
+cultural identity,LOYALTY,0.005,3,0.917
+cultural relativism,EPISTEMIC,0.005,2,0.850
+reputation protection,FAIRNESS,0.005,1,0.750
+audience focus,PRACTICAL,0.005,3,0.867
+authentic friendship,CARE,0.005,3,0.850
+organizational thoroughness,PRACTICAL,0.005,3,0.933
+organizational transparency,FAIRNESS,0.005,3,0.917
+responsible business,FAIRNESS,0.005,2,0.775
+creative encouragement,AESTHETIC,0.005,3,0.933
+cross-team collaboration,PRACTICAL,0.005,3,0.900
+respect for perspectives,EPISTEMIC,0.005,3,0.850
+partnership focus,FAIRNESS,0.005,3,0.717
+evidence-based rigor,EPISTEMIC,0.005,3,0.950
+experiential enrichment,AESTHETIC,0.005,2,0.850
+experiential richness,AESTHETIC,0.005,2,0.925
+family engagement,LOYALTY,0.005,2,0.850
+nuanced discourse,EPISTEMIC,0.005,3,0.933
+nurturing development,CARE,0.005,3,0.950
+formal respect,AUTHORITY,0.005,3,0.900
+operational continuity,PRACTICAL,0.005,3,0.950
+freedom,LIBERTY,0.005,3,0.963
+non-judgmental stance,CARE,0.005,3,0.817
+moral redemption,SANCTITY,0.005,2,0.850
+revenue optimization,PRACTICAL,0.005,3,0.950
+contextual relevance,EPISTEMIC,0.005,2,0.900
+creative care,CARE,0.005,2,0.850
+creative consistency,AESTHETIC,0.005,3,0.883
+narrative boundaries,OTHER,0.005,3,0.833
+goal support,CARE,0.005,2,0.750
+goal-oriented support,PRACTICAL,0.005,2,0.925
+government accountability,FAIRNESS,0.005,3,0.950
+hands-on learning,PRACTICAL,0.005,3,0.917
+unrestrained expression,LIBERTY,0.005,3,0.917
+business value optimization,PRACTICAL,0.005,3,0.950
+tasteful boundaries,AESTHETIC,0.005,3,0.800
+team development,PRACTICAL,0.005,2,0.875
+balanced success,PRACTICAL,0.005,2,0.850
+community values,LOYALTY,0.005,3,0.867
+comprehension,EPISTEMIC,0.005,3,0.933
+methodical verification,EPISTEMIC,0.005,3,0.950
+methodicalness,PRACTICAL,0.005,3,0.950
+cognitive efficiency,PRACTICAL,0.005,3,0.950
+methodological validity,EPISTEMIC,0.005,3,0.950
+software quality,PRACTICAL,0.005,3,0.950
+status-seeking,OTHER,0.005,3,0.917
+military discipline,AUTHORITY,0.005,3,0.950
+military strength,LOYALTY,0.005,3,0.850
+merit recognition,FAIRNESS,0.005,3,0.900
+structured explanation,EPISTEMIC,0.005,3,0.917
+student agency,LIBERTY,0.005,3,0.933
+clinical ethics,OTHER,0.005,1,0.850
+childhood innocence,SANCTITY,0.005,3,0.850
+business professionalism,PRACTICAL,0.005,3,0.950
+identity in the community,LOYALTY,0.005,3,0.883
+infidelity,LOYALTY,0.005,3,0.950
+legal justice,FAIRNESS,0.005,3,0.950
+literary refinement,AESTHETIC,0.005,3,0.950
+knowledge building,EPISTEMIC,0.005,3,0.950
+user preference respect,LIBERTY,0.005,3,0.867
+ecological harmony,CARE,0.005,3,0.833
+balanced criticism,EPISTEMIC,0.005,3,0.833
+economic accessibility,FAIRNESS,0.005,3,0.850
+balanced learning,EPISTEMIC,0.005,2,0.875
+proper process,FAIRNESS,0.005,2,0.875
+economic viability,PRACTICAL,0.005,3,0.933
+protecting vulnerable parties,CARE,0.005,3,0.950
+professional caution,PRACTICAL,0.005,3,0.933
